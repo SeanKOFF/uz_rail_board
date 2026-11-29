@@ -1,5 +1,5 @@
 {
-"ts": "2026-11-29T04:39+05:00",
+"ts": "2026-11-29T05:17+05:00",
 "window": ["2026-11-29", "2026-11-30", "2026-12-01"],
 "trips": {
 "0:128219": {"d":"2026-11-29","dep":"2026-11-29 19:00","route":"Ташкент - Термез","carrier":"OOO AVTOSTAR BERKUTSK","platform":"8","status":10,"bus":"YUTONG 51","route_id":198,"seats":51,"sold":24,"api":0},
@@ -25,7 +25,7 @@
 "0:128667": {"d":"2026-11-29","dep":"2026-11-29 17:30","route":"Ташкент - Нукус","carrier":"\"NUKUS AVTOVOKZAL\" MCHJ","platform":"20","status":10,"bus":"ZHONG TONG 59","route_id":248,"seats":59,"sold":3,"api":0},
 "0:128668": {"d":"2026-11-30","dep":"2026-11-30 17:30","route":"Ташкент - Нукус","carrier":"\"NUKUS AVTOVOKZAL\" MCHJ","platform":"20","status":10,"bus":"ZHONG TONG 59","route_id":248,"seats":59,"sold":4,"api":0},
 "0:128683": {"d":"2026-11-30","dep":"2026-11-30 09:15","route":"Ташкент - Самарканд - Джума","carrier":"\"TITAN 2020\"","platform":"12","status":10,"bus":"YUTONG 51 T2020","route_id":165,"seats":51,"sold":5,"api":0},
-"0:128712": {"d":"2026-11-29","dep":"2026-11-29 07:00","route":"Ташкент - Зармитан","carrier":"\"BEST DILNURA LOGISTICS\" MCHJ","platform":"11","status":10,"bus":"YUTONG 51","route_id":169,"seats":51,"sold":45,"api":0},
+"0:128712": {"d":"2026-11-29","dep":"2026-11-29 07:00","route":"Ташкент - Зармитан","carrier":"\"BEST DILNURA LOGISTICS\" MCHJ","platform":"11","status":10,"bus":"YUTONG 51","route_id":169,"seats":51,"sold":48,"api":0},
 "0:128713": {"d":"2026-11-30","dep":"2026-11-30 07:00","route":"Ташкент - Зармитан","carrier":"\"BEST DILNURA LOGISTICS\" MCHJ","platform":"11","status":10,"bus":"YUTONG 51","route_id":169,"seats":51,"sold":9,"api":0},
 "0:128742": {"d":"2026-11-29","dep":"2026-11-29 08:00","route":"Ташкент - Нурата","carrier":"\"BEST DILNURA LOGISTICS\" MCHJ","platform":"11","status":10,"bus":"YUTONG (49)","route_id":222,"seats":49,"sold":39,"api":0},
 "0:128743": {"d":"2026-11-30","dep":"2026-11-30 08:00","route":"Ташкент - Нурата","carrier":"\"BEST DILNURA LOGISTICS\" MCHJ","platform":"11","status":10,"bus":"YUTONG (49)","route_id":222,"seats":49,"sold":3,"api":0},
@@ -128,7 +128,7 @@
 "1:12290": {"d":"2026-12-01","dep":"2026-12-01 20:00","route":"Ташкент-Навои","carrier":null,"platform":null,"status":null,"bus":"NavoBus Comfort Class","route_id":null,"seats":51,"sold":0,"api":1},
 "1:12320": {"d":"2026-12-01","dep":"2026-12-01 21:30","route":"Ташкент-Навои","carrier":null,"platform":null,"status":null,"bus":"NavoBus Comfort Class","route_id":null,"seats":51,"sold":0,"api":1},
 "1:12350": {"d":"2026-12-01","dep":"2026-12-01 22:30","route":"Ташкент-Навои","carrier":null,"platform":null,"status":null,"bus":"NavoBus Comfort Class","route_id":null,"seats":51,"sold":0,"api":1},
-"1:8994": {"d":"2026-11-29","dep":"2026-11-29 07:30","route":"Ташкент-Бухара","carrier":null,"platform":null,"status":null,"bus":"All Comfort Comfort Class","route_id":null,"seats":51,"sold":44,"api":1},
+"1:8994": {"d":"2026-11-29","dep":"2026-11-29 07:30","route":"Ташкент-Бухара","carrier":null,"platform":null,"status":null,"bus":"All Comfort Comfort Class","route_id":null,"seats":51,"sold":45,"api":1},
 "1:8995": {"d":"2026-11-30","dep":"2026-11-30 07:30","route":"Ташкент-Бухара","carrier":null,"platform":null,"status":null,"bus":"All Comfort Comfort Class","route_id":null,"seats":51,"sold":5,"api":1},
 "1:8996": {"d":"2026-12-01","dep":"2026-12-01 07:30","route":"Ташкент-Бухара","carrier":null,"platform":null,"status":null,"bus":"All Comfort Comfort Class","route_id":null,"seats":51,"sold":6,"api":1},
 "1:9054": {"d":"2026-11-29","dep":"2026-11-29 08:30","route":"Ташкент-Каракуль-Олот","carrier":null,"platform":null,"status":null,"bus":"AllComfort Comfort Olot","route_id":null,"seats":51,"sold":28,"api":1},
