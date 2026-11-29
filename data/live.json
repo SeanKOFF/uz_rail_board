@@ -285,26 +285,6 @@
  ],
  "samarkand": [
   {
-   "number": "765Ф",
-   "route": "САМАРКАНД - ТОШКЕНТ-ШИ",
-   "date": "29.11.2026",
-   "time_local": "18:15",
-   "platform": null,
-   "sold_out": false,
-   "planned": "18:15",
-   "deviation": null
-  },
-  {
-   "number": "773Ф",
-   "route": "САМАРКАНД - ТОШКЕНТ-ШИ",
-   "date": "29.11.2026",
-   "time_local": "18:49",
-   "platform": null,
-   "sold_out": false,
-   "planned": "18:49",
-   "deviation": null
-  },
-  {
    "number": "709Ф",
    "route": "САМАРКАНД - ТОШКЕНТ-ШИ",
    "date": "29.11.2026",
@@ -678,16 +658,6 @@
   }
  ],
  "bukhara": [
-  {
-   "number": "423Щ",
-   "route": "БУХАРА -МОСКВА ПАВ",
-   "date": "29.11.2026",
-   "time_local": "18:26",
-   "platform": null,
-   "sold_out": false,
-   "planned": null,
-   "deviation": null
-  },
   {
    "number": "071Ф",
    "route": "БУХАРА -ТОШКЕНТ ЖА",
