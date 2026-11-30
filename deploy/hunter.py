@@ -14,7 +14,7 @@ seats_windows.py (тот же опрос, те же события — отде�
        "dates": ["2026-10-25", "2026-10-27..2026-10-29"],
        "time": "06:00-12:00",     # необязательно: отправление со станции «from»
        "min": 1,                  # необязательно: сколько мест минимум (по умолчанию 1)
-       "cooldown": 600,           # необязательно: не повторять про тот же поезд раньше, сек
+       "cooldown": 120,           # необязательно: не повторять про тот же поезд раньше, сек (по умолчанию HUNT_COOL=120)
        "new": false}              # необязательно: сообщать об открытии продаж на любые даты
     ]}
 
@@ -83,6 +83,7 @@ socket.getaddrinfo = _ipv4_first
 SITE = "https://eticket.uzrailpass.uz"
 TZ = timezone(timedelta(hours=5))
 HUNT_EVERY = int(os.environ.get("HUNT_EVERY", 120))   # сек между опросами одной пары+даты (HUNT_EVERY в alert.env)
+COOL_DEFAULT = int(os.environ.get("HUNT_COOL", 120))   # сек: пауза между сообщениями про один поезд; мест ≥ 10 — без паузы
 STALE = 900               # сек: если прошлый опрос пары+даты был раньше — «было 0» не доверяем
 HORIZON = 59              # дней вперёд, где продажа открыта
 MAX_PER_CHAT = 8
@@ -192,7 +193,7 @@ def load_subs(path, codes):
             subs.append(dict(chat=int(s["chat"]), name=str(s.get("name", s["chat"])),
                              dep=dep, arv=arv, dates=parse_dates(s["dates"]),
                              tr=parse_time(s.get("time")), min=max(int(s.get("min", 1)), 1),
-                             cool=int(s.get("cooldown", 600)), new=bool(s.get("new", False))))
+                             cool=int(s.get("cooldown", COOL_DEFAULT)), new=bool(s.get("new", False))))
         except Exception as e:
             problems.append(f"subs.json: подписка №{i + 1} ({who_}) пропущена: "
                             f"{type(e).__name__} {e}")
