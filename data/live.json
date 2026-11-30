@@ -153,7 +153,7 @@
  ],
  "tashkent-south": [
   {
-   "number": "128Ф",
+   "number": "126Ч",
    "route": "ТАШКЕНТ ЮЖ -АНДИЖОН 1",
    "date": "01.12.2026",
    "time_local": "06:18",
@@ -163,7 +163,7 @@
    "deviation": null
   },
   {
-   "number": "126Ч",
+   "number": "128Ф",
    "route": "ТАШКЕНТ ЮЖ -АНДИЖОН 1",
    "date": "01.12.2026",
    "time_local": "06:18",
@@ -230,6 +230,16 @@
    "platform": null,
    "sold_out": true,
    "planned": "22:35",
+   "deviation": null
+  },
+  {
+   "number": "129Ф",
+   "route": "ТАШКЕНТ ЮЖ -ТЕРМИЗ",
+   "date": "01.12.2026",
+   "time_local": "23:43",
+   "platform": null,
+   "sold_out": false,
+   "planned": "23:43",
    "deviation": null
   },
   {
