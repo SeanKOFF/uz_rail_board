@@ -37,6 +37,9 @@ seats_windows.py (тот же опрос, те же события — отде�
   кнопка «Купил — снять эту дату» под сообщением — пара+дата снимается у этого
           человека (mutes.json в каталоге состояния), опрос по ней прекращается,
           если больше никому не нужна; остальные подписки и подписчики не затронуты
+  /class  класс мест, о появлении которых сообщать: любой (по умолчанию) / эконом / бизнес;
+          выбор хранится по чату (classes.json в каталоге состояния). С выбранным классом бот
+          пишет, когда именно в нём стало 0 → N, даже если в другом классе места уже были
   /start  отвечает человеку его id, владельцу (TG_CHAT) сообщает, кто пришёл
   /list   подписки человека и снятые даты
   /resume вернуть снятые даты
@@ -217,6 +220,45 @@ class Hunter:
         self.mutes_path = os.path.join(state_dir or os.environ.get("STATE_DIRECTORY") or HERE, "mutes.json")
         self.mutes = self._load_mutes()
         self.pay_path = os.path.join(state_dir or os.environ.get("STATE_DIRECTORY") or HERE, "payments.json")
+        self.cls_path = os.path.join(state_dir or os.environ.get("STATE_DIRECTORY") or HERE, "classes.json")
+        self.classes = self._load_classes()
+
+    # --- класс мест по чатам: нет записи = любой (прежнее поведение)
+    CLASS_CHOICES = (("any", "Любой"), ("2Е", "Эконом"), ("1С", "Бизнес"))
+
+    def _load_classes(self):
+        try:
+            with open(self.cls_path, encoding="utf-8") as f:
+                data = json.load(f)
+            ok = {c for c, _ in self.CLASS_CHOICES if c != "any"}
+            return {int(k): v for k, v in data.items() if v in ok}
+        except (OSError, ValueError, AttributeError):
+            return {}
+
+    def set_class(self, chat, cls):
+        with self.lock:
+            if cls in (None, "any"):
+                self.classes.pop(chat, None)
+            else:
+                self.classes[chat] = cls
+            try:
+                tmp = self.cls_path + ".tmp"
+                with open(tmp, "w", encoding="utf-8") as f:
+                    json.dump({str(k): v for k, v in self.classes.items()}, f, ensure_ascii=False)
+                os.replace(tmp, self.cls_path)
+            except OSError as e:
+                self.warn(f"classes.json не записан: {e}")
+
+    def _class_text(self, chat):
+        cur = self.classes.get(chat)
+        name = self.CLASS_NAMES.get(cur, "любой") if cur else "любой"
+        text = (f"Класс мест: {name}.\n"
+                "• Любой — сообщаю, когда на поезде, где мест не было, они появились (в любом классе).\n"
+                "• Эконом / Бизнес — сообщаю, когда мест именно в этом классе стало с нуля больше, "
+                "даже если в другом классе они уже были.")
+        row = [{"text": ("✓ " if (cur or "any") == c else "") + n, "callback_data": f"k|{c}"}
+               for c, n in self.CLASS_CHOICES]
+        return text, {"inline_keyboard": [row]}
 
     # --- снятые кнопкой даты: (чат, откуда, куда, дата)
     def _load_mutes(self):
@@ -313,9 +355,16 @@ class Hunter:
     def total(seats, key):
         return sum(v for k, v in seats.get(key, {}).items() if k.startswith("car:"))
 
+    class Snap(dict):
+        """Снимок «ключ поезда → всего мест» + разбивка по классам (.cls) для триггера по классу."""
+        cls = None
+
     def snapshot(self, seats, task):
         pre = task + "|"
-        return {k: self.total(seats, k) for k in seats if k.startswith(pre)}
+        snap = self.Snap((k, self.total(seats, k)) for k in seats if k.startswith(pre))
+        snap.cls = {k: {a[4:]: v for a, v in seats[k].items() if a.startswith("cls:") and v > 0}
+                    for k in snap}
+        return snap
 
     def _match(self, s, key, tot):
         if tot < s["min"]:
@@ -352,6 +401,11 @@ class Hunter:
                         prices.setdefault(str(tf.get("classServiceType", "?")), set()).add(p)
             cur[key] = prices
         self.__dict__.setdefault("_cur", {})[task] = cur
+
+    def _only_cls(self, key, cls, cur):
+        """«, эконом, 311 000 сум» для сообщения по выбранному классу (число мест уже только этого класса)."""
+        pr = cur.get(key, {}).get(cls)
+        return f", {self.CLASS_NAMES.get(cls, cls)}" + (f", {self._money(pr)}" if pr else "")
 
     def _cls_part(self, key, tot, seats, cur):
         """«, эконом, 311 000 сум» или « (бизнес 3 по 455 000 сум, эконом 33 по 311 000 сум)»; пусто, если
@@ -434,7 +488,7 @@ class Hunter:
             if isinstance(res, tuple) and not res[0]:
                 self.warn(f"в чат {b['chat']} отчёт не доставлен: {res[1]}")
 
-    def _text(self, task, items, seats, resumed=False, chat=None):
+    def _text(self, task, items, seats, resumed=False, chat=None, cls=None):
         """Одно сообщение на пару+дату: что случилось за этот опрос (полночная пачка — один абзац)."""
         dep, arv, d = task.split("|")
         dd = date.fromisoformat(d)
@@ -444,7 +498,8 @@ class Hunter:
         cur = self.__dict__.get("_cur", {}).get(task, {})
         hist = self.__dict__.get("_hist", {})
         now_ts = time.time()
-        out = [f"{self.names.get(dep, dep)} → {self.names.get(arv, arv)}, {WD[dd.weekday()]} {dd:%d.%m}"]
+        out = [f"{self.names.get(dep, dep)} → {self.names.get(arv, arv)}, {WD[dd.weekday()]} {dd:%d.%m}"
+               + (f" · {self.CLASS_NAMES.get(cls, cls)}" if cls else "")]
         shown = set()
         for kind in ("opened", "seats", "new", "now"):
             rows = [(k, tot) for kd, k, tot, prev in items if kd == kind]
@@ -454,7 +509,8 @@ class Hunter:
             for key, tot in sorted(rows, key=lambda r: r[0].split("|")[4]):
                 shown.add(key)
                 num, tm = key.split("|")[3:5]
-                row = f"  {num} {tm} — {seats_word(tot)}" + self._cls_part(key, tot, seats, cur)
+                row = f"  {num} {tm} — {seats_word(tot)}" + (
+                    self._only_cls(key, cls, cur) if cls else self._cls_part(key, tot, seats, cur))
                 if kind == "seats" and chat is not None:
                     n_ = 1 + sum(1 for t_ in hist.get((chat, key), []) if now_ts - t_ < 86400)
                     if n_ >= 2:
@@ -464,7 +520,8 @@ class Hunter:
             now_dt = datetime.now(TZ)
             gone = lambda k: d == now_dt.date().isoformat() and k.split("|")[4] < f"{now_dt:%H:%M}"
             more = sorted(((k, t) for k, t in self.snapshot(seats, task).items()
-                           if k in cur and k not in shown and t > 0 and not gone(k)),
+                           if k in cur and k not in shown and t > 0 and not gone(k)
+                           and (not cls or seats.get(k, {}).get("cls:" + cls, 0) > 0)),
                           key=lambda x: x[0].split("|")[4])
             if more:
                 out.append("Ещё на эту дату: " + "; ".join(
@@ -473,7 +530,7 @@ class Hunter:
         out.append(f"Замечено {datetime.now(TZ):%H:%M:%S}.")
         return "\n".join(out)
 
-    def _deliver(self, s, task, items, seats, resumed=False, cool=True, button=False):
+    def _deliver(self, s, task, items, seats, resumed=False, cool=True, button=False, cls=None):
         """-> число отправленных сообщений (0 или 1)."""
         if s["chat"] in self.dead:
             return 0
@@ -488,7 +545,7 @@ class Hunter:
             dep_, arv_, d_ = task.split("|")
             markup["inline_keyboard"].append([{"text": "Купил — снять эту дату",
                                             "callback_data": f"d|{dep_}|{arv_}|{d_}"}])
-        ok, why = self.send(s["chat"], self._text(task, items, seats, resumed, chat=s["chat"]), markup)
+        ok, why = self.send(s["chat"], self._text(task, items, seats, resumed, chat=s["chat"], cls=cls), markup)
         if ok:
             if any(i[0] in ("seats", "opened", "new") for i in items):    # 0 → N: оплаченная дата «нашла» место
                 self._mark_found(s["chat"], task)
@@ -511,34 +568,51 @@ class Hunter:
         dep, arv, d = task.split("|")
         now_t = self.snapshot(seats, task)
         had = bool(before)
-        ev = []                                  # (вид, ключ, всего, было)
-        for key, tot in sorted(now_t.items()):
-            pt = before.get(key)
-            if pt is None and was_empty and not had:
-                if tot > 0:
-                    ev.append(("opened", key, tot, None))
-            elif pt is None and had and tot > 0:
-                ev.append(("new", key, tot, None))
-            elif pt == 0 and tot > 0:
-                ev.append(("seats", key, tot, 0))
-        if not ev:
-            return 0
-        if stale:                                # честно: «есть», а не «появились»
-            ev = [("now", key, tot, None) for _, key, tot, _ in ev]
-        sent, told = 0, set()
+        bcls = getattr(before, "cls", None)      # разбивка «до»; у обычного dict её нет — по классам молчим
+        cache = {}
+
+        def events(cls):                         # [(вид, ключ, мест, было)]; cls=None — всего по поезду
+            if cls in cache:
+                return cache[cls]
+            if cls and bcls is None:
+                return []
+            ev = []
+            for key, tot in sorted(now_t.items()):
+                n = seats.get(key, {}).get("cls:" + cls, 0) if cls else tot
+                pt = before.get(key)
+                was0 = (pt is not None and bcls.get(key, {}).get(cls, 0) == 0) if cls else pt == 0
+                if pt is None and was_empty and not had:
+                    if n > 0:
+                        ev.append(("opened", key, n, None))
+                elif pt is None and had and n > 0:
+                    ev.append(("new", key, n, None))
+                elif was0 and n > 0:
+                    ev.append(("seats", key, n, 0))
+            if stale:                            # честно: «есть», а не «появились»
+                ev = [("now", key, n, None) for _, key, n, _ in ev]
+            cache[cls] = ev
+            return ev
+
+        sent, told, resumed = 0, set(), None
         prevday = (date.fromisoformat(d) - timedelta(days=1)).isoformat()
-        resumed = not any(k.startswith(f"{dep}|{arv}|{prevday}|") for k in seats)
+
+        def was_paused():                        # дорогая проверка — только когда есть кому писать
+            return not any(k.startswith(f"{dep}|{arv}|{prevday}|") for k in seats)
+
         for s in self.active.get(task, []):      # подписки на эту дату
-            mine = [e for e in ev if self._match(s, e[1], e[2])]
+            cls = self.classes.get(s["chat"])
+            mine = [e for e in events(cls) if self._match(s, e[1], e[2])]
             if mine and (s["chat"], task) not in self.__dict__.get("_just", ()):   # уже показано в отчёте «сейчас»
-                sent += self._deliver(s, task, mine, seats, resumed, button=True)
+                resumed = was_paused() if resumed is None else resumed
+                sent += self._deliver(s, task, mine, seats, resumed, button=True, cls=cls)
                 told.add(s["chat"])
-        opened = [e for e in ev if e[0] == "opened"]
         for s in self.subs:                      # «новые даты» по направлению
-            if s["new"] and s["dep"] == dep and s["arv"] == arv and s["chat"] not in told and opened:
-                mine = [e for e in opened if self._match(s, e[1], e[2])]
+            if s["new"] and s["dep"] == dep and s["arv"] == arv and s["chat"] not in told:
+                cls = self.classes.get(s["chat"])
+                mine = [e for e in events(cls) if e[0] == "opened" and self._match(s, e[1], e[2])]
                 if mine:
-                    sent += self._deliver(s, task, mine, seats, resumed, cool=False)
+                    resumed = was_paused() if resumed is None else resumed
+                    sent += self._deliver(s, task, mine, seats, resumed, cool=False, cls=cls)
         return sent
 
 
@@ -551,6 +625,8 @@ class Hunter:
         if cq:
             if (cq.get("data") or "").startswith("w|"):
                 return self._on_menu(cq)
+            if (cq.get("data") or "").startswith("k|"):
+                return self._on_class(cq)
             return self._on_button(cq)
         m = u.get("message") or {}
         if m.get("successful_payment"):
@@ -582,6 +658,16 @@ class Hunter:
                 self.send(chat, "Кнопки меню — под полем ввода.", self.MENU_KB)
         elif cmd == "/list":
             self.send(chat, self._list_text(chat), self._kb(self._list_markup(chat)))
+        elif cmd == "/class":
+            if not self._allowed(chat):
+                self.send(chat, f"Доступ по приглашению. Ваш id: {chat} — передайте его владельцу бота.")
+            else:
+                arg = (text.split() + [""])[1].lower()
+                pick = {"любой": "any", "any": "any", "эконом": "2Е", "бизнес": "1С"}.get(arg)
+                if pick:
+                    self.set_class(chat, pick)
+                t_, kb_ = self._class_text(chat)
+                self.send(chat, t_, kb_)
         elif cmd == "/resume":
             with self.lock:
                 mine = [x for x in self.mutes if x[0] == chat]
@@ -624,7 +710,7 @@ class Hunter:
             self.send(chat, reply)
         else:
             self.send(chat, "Команды: /list — ваши подписки, /watch — добавить, /unwatch — убрать, "
-                            "/resume — вернуть снятые даты, /menu — кнопки, /start — ваш id."
+                            "/resume — вернуть снятые даты, /class — класс мест, /menu — кнопки, /start — ваш id."
                             + (" /paysupport — вопрос по оплате." if STAR_PRICE > 0 else ""))
 
     # --- оплата звёздами (Telegram Stars): пока только проверка механики для владельца
@@ -1384,7 +1470,30 @@ class Hunter:
             lines.append(f"{self.names.get(s['dep'], s['dep'])} → {self.names.get(s['arv'], s['arv'])}: "
                          f"{fmt(on)}" + (f" (снято: {fmt(off)})" if off else "")
                          + (" · новые даты" if s["new"] else ""))
-        return "Ваши подписки:\n" + "\n".join(lines)
+        cur = self.classes.get(chat)
+        return ("Ваши подписки:\n" + "\n".join(lines)
+                + f"\nКласс мест: {self.CLASS_NAMES.get(cur, 'любой') if cur else 'любой'} (изменить: /class)")
+
+    def _on_class(self, cq):
+        msg = cq.get("message") or {}
+        chat = (msg.get("chat") or {}).get("id")
+        pick = (cq.get("data") or "")[2:]
+        ack = {"callback_query_id": cq.get("id")}
+        if chat is None or not self._allowed(chat) or pick not in dict(self.CLASS_CHOICES):
+            ack["text"] = "Кнопка не распознана"
+            self.api("answerCallbackQuery", ack)
+            return
+        self.set_class(chat, pick)
+        print(f"класс: чат {chat} → {pick}", flush=True)
+        ack["text"] = "Готово: " + dict(self.CLASS_CHOICES)[pick].lower()
+        self.api("answerCallbackQuery", ack)
+        if msg.get("message_id"):
+            t_, kb_ = self._class_text(chat)
+            try:
+                self.api("editMessageText", {"chat_id": chat, "message_id": msg["message_id"],
+                                             "text": t_, "reply_markup": kb_})
+            except Exception as e:
+                print(f"✗ класс: сообщение не обновлено: {type(e).__name__}", flush=True)
 
     def _on_button(self, cq):
         data = cq.get("data") or ""
