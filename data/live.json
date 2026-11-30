@@ -275,16 +275,6 @@
  ],
  "samarkand": [
   {
-   "number": "056Ж",
-   "route": "САМАРКАНД - ТОШКЕНТ ЖА",
-   "date": "30.11.2026",
-   "time_local": "04:10",
-   "platform": null,
-   "sold_out": false,
-   "planned": "04:10",
-   "deviation": null
-  },
-  {
    "number": "764Ф",
    "route": "САМАРКАНД - КАРШИ",
    "date": "30.11.2026",
@@ -733,7 +723,7 @@
   {
    "number": "703Ф",
    "route": "КАРШИ - ТОШКЕНТ-ШИ",
-   "date": "29.11.2026",
+   "date": "30.11.2026",
    "time_local": "05:40",
    "platform": null,
    "sold_out": true,
