@@ -27,7 +27,7 @@ seats_windows.py (тот же опрос, те же события — отде�
 
 Опрос подписок — «hunt», раз в HUNT_EVERY секунд (по умолчанию 120: одиночные возвраты
 живут 1–5 минут, при шаге 4 минуты половина пролетала бы мимо), только даты в пределах
-горизонта продаж (0…59 дней). Потолки: MAX_PER_CHAT пар «направление+дата» на
+срока подписки SUB_DAYS (по умолчанию 30 дней вперёд, продажа открыта до 59). Потолки: MAX_PER_CHAT пар «направление+дата» на
 человека и MAX_TOTAL всего, лишнее не опрашивается (владельцу — одно ⚠).
 
     python3 seats_windows.py --who            # кто писал боту: id чатов для subs.json
@@ -89,6 +89,7 @@ HUNT_EVERY = int(os.environ.get("HUNT_EVERY", 120))   # сек между опр
 COOL_DEFAULT = int(os.environ.get("HUNT_COOL", 120))   # сек: пауза между сообщениями про один поезд; мест ≥ 10 — без паузы
 STALE = 900               # сек: если прошлый опрос пары+даты был раньше — «было 0» не доверяем
 HORIZON = 59              # дней вперёд, где продажа открыта
+SUB_DAYS = max(1, min(HORIZON, int(os.environ.get("SUB_DAYS", 30))))   # подписка и опрос — только на даты не дальше (SUB_DAYS в alert.env)
 MAX_PER_CHAT = 8
 MAX_TOTAL = 12
 MAX_PER_ROUTE = int(os.environ.get("MAX_PER_ROUTE", 2))   # дат на одно направление (кроме владельца)
@@ -316,7 +317,7 @@ class Hunter:
         if self.active_key == (today, self.mtime):
             return self.active
         per_chat, chosen = {}, {}
-        lim = today + timedelta(days=HORIZON)
+        lim = today + timedelta(days=SUB_DAYS)
         for s in self.subs:
             for d in sorted(s["dates"]):
                 if (s["chat"], s["dep"], s["arv"], d) in self.mutes:
@@ -423,7 +424,7 @@ class Hunter:
     # --- отчёт «что есть сейчас» сразу после добавления подписки
     def _want_info(self, chat, dep, arv, dates):
         today = datetime.now(TZ).date()
-        lim = (today + timedelta(days=HORIZON)).isoformat()
+        lim = (today + timedelta(days=SUB_DAYS)).isoformat()
         tasks = []
         for d in sorted(dates):
             if today.isoformat() <= d <= lim:
@@ -850,8 +851,8 @@ class Hunter:
         if cur != "XTR" or STAR_PRICE <= 0 or total != STAR_PRICE or uid != chat or not self._paid(chat):
             return False, "Цена или условия изменились, откройте меню заново."
         today = datetime.now(TZ).date()
-        if not today <= date.fromisoformat(d) <= today + timedelta(days=HORIZON):
-            return False, "Эта дата вне периода продажи."
+        if not today <= date.fromisoformat(d) <= today + timedelta(days=SUB_DAYS):
+            return False, f"Подписка — на даты не дальше {SUB_DAYS} дней вперёд, откройте меню заново."
         if dep not in self.names or arv not in self.names or dep == arv:
             return False, "Направление не распознано."
         have = self._route_dates(chat, dep, arv, today.isoformat())
@@ -1068,6 +1069,10 @@ class Hunter:
         except ValueError as e:
             return str(e)
         iso_today = today.isoformat()
+        last = today + timedelta(days=SUB_DAYS)
+        if add and max(dates) > last.isoformat():
+            return (f"Подписка — на даты не дальше {SUB_DAYS} дней вперёд (до {last:%d.%m}). "
+                    "Более поздние добавьте, когда они войдут в этот срок.")
         with self.lock:
             try:
                 with open(CONF, encoding="utf-8") as f:
@@ -1128,7 +1133,7 @@ class Hunter:
                     json.dump(data, f, ensure_ascii=False, indent=2)
                 subs, _ = load_subs(tmp, self.codes)
                 if add:                           # потолки — те же, что в tasks()
-                    lim = (today + timedelta(days=HORIZON)).isoformat()
+                    lim = (today + timedelta(days=SUB_DAYS)).isoformat()
                     trip = lambda ss: {(s["dep"], s["arv"], d) for s in ss for d in s["dates"]
                                        if iso_today <= d <= lim
                                        and (s["chat"], s["dep"], s["arv"], d) not in self.mutes}
@@ -1299,7 +1304,7 @@ class Hunter:
         cs = self._cities()
         today = datetime.now(TZ).date()
         wd = ("пн", "вт", "ср", "чт", "пт", "сб", "вс")
-        total = HORIZON + 1
+        total = SUB_DAYS + 1
         a = st["pg"] * self.PAGE_DAYS
         b = min(a + self.PAGE_DAYS, total)
         btns = []
@@ -1319,7 +1324,8 @@ class Hunter:
         rows.append([{"text": "‹ Назад", "callback_data": "w|b"}, {"text": "Отмена", "callback_data": "w|c"}])
         chosen = self._fmt_dates(st["ds"]) if st["ds"] else "пока ничего"
         text = ((note + "\n\n") if note else "") + (f"{cs[st['f']]} → {cs[st['t']]}\n"
-                f"Отметьте даты (повторное нажатие снимает), не больше {MAX_PER_ROUTE} на направление, затем «Готово».\n" f"Выбрано: {chosen}")
+                f"Отметьте даты (повторное нажатие снимает), не больше {MAX_PER_ROUTE} на направление, затем «Готово». "
+                f"Даты — на {SUB_DAYS} дней вперёд.\n" f"Выбрано: {chosen}")
         return text, rows
 
     def _list_markup(self, chat):
@@ -1407,7 +1413,7 @@ class Hunter:
                     raise ValueError
                 elif act == "d":
                     d = date.fromisoformat(p[2])
-                    if not today <= d <= today + timedelta(days=HORIZON):
+                    if not today <= d <= today + timedelta(days=SUB_DAYS):
                         raise ValueError
                     if chat != self.owner and d.isoformat() not in st["ds"]:
                         dep_, arv_ = self.codes[cs[st["f"]]], self.codes[cs[st["t"]]]
@@ -1420,7 +1426,7 @@ class Hunter:
                     text, rows = self._dates_screen(st)
                 elif act == "p":
                     n = int(p[2])
-                    if not 0 <= n * self.PAGE_DAYS <= HORIZON:
+                    if not 0 <= n * self.PAGE_DAYS <= SUB_DAYS:
                         raise ValueError
                     st["pg"] = n
                     text, rows = self._dates_screen(st)
@@ -1461,14 +1467,18 @@ class Hunter:
         if not mine:
             return "Подписок нет."
         today = datetime.now(TZ).date().isoformat()
+        lim = (datetime.now(TZ).date() + timedelta(days=SUB_DAYS)).isoformat()
         lines = []
         for s in mine:
             ds = sorted(d for d in s["dates"] if d >= today)
             off = [d for d in ds if (chat, s["dep"], s["arv"], d) in self.mutes]
             on = [d for d in ds if d not in off]
             fmt = lambda xs: ", ".join(f"{d[8:10]}.{d[5:7]}" for d in xs) or "—"
+            far = [d for d in on if d > lim]
+            on = [d for d in on if d <= lim]
             lines.append(f"{self.names.get(s['dep'], s['dep'])} → {self.names.get(s['arv'], s['arv'])}: "
                          f"{fmt(on)}" + (f" (снято: {fmt(off)})" if off else "")
+                         + (f" (опрос начнётся за {SUB_DAYS} дней до даты: {fmt(far)})" if far else "")
                          + (" · новые даты" if s["new"] else ""))
         cur = self.classes.get(chat)
         return ("Ваши подписки:\n" + "\n".join(lines)
