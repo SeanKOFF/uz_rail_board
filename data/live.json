@@ -669,16 +669,6 @@
  ],
  "bukhara": [
   {
-   "number": "054Ф",
-   "route": "БУХАРА -КУНГИРОТ",
-   "date": "05.12.2026",
-   "time_local": "23:37",
-   "platform": null,
-   "sold_out": false,
-   "planned": "23:35",
-   "deviation": 2
-  },
-  {
    "number": "056Ж",
    "route": "БУХАРА -ТОШКЕНТ ЖА",
    "date": "06.12.2026",
