@@ -153,16 +153,6 @@
  ],
  "tashkent-south": [
   {
-   "number": "054",
-   "route": "ТАШКЕНТ-КУНГИРАД",
-   "date": "06.12.2026",
-   "time_local": "16:00",
-   "platform": "3",
-   "sold_out": false,
-   "planned": "16:00",
-   "deviation": null
-  },
-  {
    "number": "082Ф",
    "route": "ТАШКЕНТ ЮЖ-САРИОСИЙО",
    "date": "06.12.2026",
@@ -210,6 +200,16 @@
    "platform": null,
    "sold_out": false,
    "planned": "06:18",
+   "deviation": null
+  },
+  {
+   "number": "054",
+   "route": "ТАШКЕНТ-КУНГИРАД",
+   "date": "07.12.2026",
+   "time_local": "16:00",
+   "platform": "3",
+   "sold_out": false,
+   "planned": "16:00",
    "deviation": null
   },
   {
@@ -480,7 +480,7 @@
    "date": "08.12.2026",
    "time_local": "03:00",
    "platform": null,
-   "sold_out": true,
+   "sold_out": false,
    "planned": "03:00",
    "deviation": null
   },
@@ -596,26 +596,6 @@
   }
  ],
  "urgench": [
-  {
-   "number": "123Ф",
-   "route": "ВОЛГОГР 1 - ТОШКЕНТ-ШИ",
-   "date": "06.12.2026",
-   "time_local": "15:33",
-   "platform": null,
-   "sold_out": false,
-   "planned": "15:33",
-   "deviation": null
-  },
-  {
-   "number": "124Ф",
-   "route": "ТОШКЕНТ-ШИ - ВОЛЖСКИЙ",
-   "date": "06.12.2026",
-   "time_local": "15:42",
-   "platform": null,
-   "sold_out": false,
-   "planned": "15:42",
-   "deviation": null
-  },
   {
    "number": "126Ф",
    "route": "ХИВА - АНДИЖОН 1",
@@ -735,19 +715,29 @@
    "sold_out": false,
    "planned": "11:35",
    "deviation": null
+  },
+  {
+   "number": "124Ф",
+   "route": "ТОШКЕНТ-ШИ - ВОЛЖСКИЙ",
+   "date": "09.12.2026",
+   "time_local": "15:42",
+   "platform": null,
+   "sold_out": false,
+   "planned": "15:42",
+   "deviation": null
+  },
+  {
+   "number": "123Ф",
+   "route": "ВОЛГОГР 1 - ТОШКЕНТ-ШИ",
+   "date": "10.12.2026",
+   "time_local": "15:33",
+   "platform": null,
+   "sold_out": false,
+   "planned": "15:33",
+   "deviation": null
   }
  ],
  "bukhara": [
-  {
-   "number": "319Ж",
-   "route": "БУХАРА -КУЛЯБ",
-   "date": "06.12.2026",
-   "time_local": "15:20",
-   "platform": null,
-   "sold_out": false,
-   "planned": null,
-   "deviation": null
-  },
   {
    "number": "123Ф",
    "route": "БУХАРА -ТОШКЕНТ-ШИ",
@@ -789,16 +779,6 @@
    "deviation": null
   },
   {
-   "number": "056Ч",
-   "route": "БУХАРА -ХИВА",
-   "date": "07.12.2026",
-   "time_local": "05:32",
-   "platform": null,
-   "sold_out": false,
-   "planned": "05:32",
-   "deviation": null
-  },
-  {
    "number": "058З",
    "route": "БУХАРА -ШОВОТ",
    "date": "07.12.2026",
@@ -807,6 +787,16 @@
    "sold_out": false,
    "planned": "05:30",
    "deviation": 2
+  },
+  {
+   "number": "056Ч",
+   "route": "БУХАРА -ХИВА",
+   "date": "07.12.2026",
+   "time_local": "05:32",
+   "platform": null,
+   "sold_out": false,
+   "planned": "05:32",
+   "deviation": null
   },
   {
    "number": "125Ч",
@@ -819,7 +809,7 @@
    "deviation": null
   },
   {
-   "number": "126Ч",
+   "number": "128Ф",
    "route": "БУХАРА -АНДИЖОН 1",
    "date": "07.12.2026",
    "time_local": "21:55",
@@ -829,7 +819,7 @@
    "deviation": null
   },
   {
-   "number": "128Ф",
+   "number": "126Ч",
    "route": "БУХАРА -АНДИЖОН 1",
    "date": "07.12.2026",
    "time_local": "21:55",
@@ -967,6 +957,16 @@
    "sold_out": false,
    "planned": null,
    "deviation": null
+  },
+  {
+   "number": "319Ж",
+   "route": "БУХАРА -КУЛЯБ",
+   "date": "13.12.2026",
+   "time_local": "15:20",
+   "platform": null,
+   "sold_out": true,
+   "planned": null,
+   "deviation": null
   }
  ],
  "qarshi": [
@@ -982,16 +982,6 @@
   }
  ],
  "andijan": [
-  {
-   "number": "125Ч",
-   "route": "ANDIJON - TOSHKENT",
-   "date": "06.12.2026",
-   "time_local": "15:36",
-   "platform": "1",
-   "sold_out": false,
-   "planned": "15:50",
-   "deviation": -14
-  },
   {
    "number": "129Ф",
    "route": "ANDIJON - TOSHKENT",
@@ -1011,6 +1001,16 @@
    "sold_out": false,
    "planned": "17:45",
    "deviation": -25
+  },
+  {
+   "number": "125Ч",
+   "route": "ANDIJON - TOSHKENT",
+   "date": "07.12.2026",
+   "time_local": "15:36",
+   "platform": "1",
+   "sold_out": false,
+   "planned": "15:50",
+   "deviation": -14
   }
  ]
 }
