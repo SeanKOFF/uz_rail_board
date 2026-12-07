@@ -1,352 +1,352 @@
 [
  {
-  "checked_at": "2026-11-30T19:42:34+05:00",
+  "checked_at": "2026-12-07T19:23:31+05:00",
   "kind": "added",
   "number": "734Ф",
   "direction": "arrival",
   "detail": "01:00 из Ташкента"
  },
  {
-  "checked_at": "2026-11-30T19:42:34+05:00",
+  "checked_at": "2026-12-07T19:23:31+05:00",
   "kind": "added",
   "number": "733Ф",
   "direction": "departure",
   "detail": "05:55 Наманган — Ташкент"
  },
  {
-  "checked_at": "2026-11-30T19:42:34+05:00",
+  "checked_at": "2026-12-07T19:23:31+05:00",
   "kind": "added",
   "number": "733Ф",
   "direction": "arrival",
   "detail": "12:42 из Андижана"
  },
  {
-  "checked_at": "2026-11-30T19:42:34+05:00",
+  "checked_at": "2026-12-07T19:23:31+05:00",
   "kind": "added",
   "number": "734Ф",
   "direction": "departure",
   "detail": "17:55 Наманган — Андижан"
  },
  {
-  "checked_at": "2026-11-30T19:42:34+05:00",
+  "checked_at": "2026-12-07T19:23:31+05:00",
+  "kind": "added",
+  "number": "058З",
+  "direction": "arrival",
+  "detail": "00:20 из Ташкента-Южного"
+ },
+ {
+  "checked_at": "2026-12-07T19:23:31+05:00",
+  "kind": "added",
+  "number": "058З",
+  "direction": "arrival",
+  "detail": "23:01 из Ташкента-Южного"
+ },
+ {
+  "checked_at": "2026-12-07T19:23:31+05:00",
+  "kind": "added",
+  "number": "058З",
+  "direction": "departure",
+  "detail": "23:03 Шават"
+ },
+ {
+  "checked_at": "2026-12-07T19:23:31+05:00",
+  "kind": "added",
+  "number": "058З",
+  "direction": "departure",
+  "detail": "21:45 Шават"
+ },
+ {
+  "checked_at": "2026-12-07T19:23:31+05:00",
+  "kind": "added",
+  "number": "080Ф",
+  "direction": "arrival",
+  "detail": "23:48 из Ташкента-Южного"
+ },
+ {
+  "checked_at": "2026-12-07T19:23:31+05:00",
+  "kind": "added",
+  "number": "080Ф",
+  "direction": "departure",
+  "detail": "23:50 Термез"
+ },
+ {
+  "checked_at": "2026-12-07T19:23:31+05:00",
+  "kind": "added",
+  "number": "080Ф",
+  "direction": "arrival",
+  "detail": "22:29 из Ташкента-Южного"
+ },
+ {
+  "checked_at": "2026-12-07T19:23:31+05:00",
+  "kind": "added",
+  "number": "080Ф",
+  "direction": "departure",
+  "detail": "22:31 Термез"
+ },
+ {
+  "checked_at": "2026-12-07T19:23:31+05:00",
+  "kind": "added",
+  "number": "080Ф",
+  "direction": "departure",
+  "detail": "21:13 Термез"
+ },
+ {
+  "checked_at": "2026-12-07T19:23:31+05:00",
+  "kind": "added",
+  "number": "082Ф",
+  "direction": "arrival",
+  "detail": "23:48 из Ташкента-Южного"
+ },
+ {
+  "checked_at": "2026-12-07T19:23:31+05:00",
+  "kind": "added",
+  "number": "082Ф",
+  "direction": "departure",
+  "detail": "23:50 Сарыасия"
+ },
+ {
+  "checked_at": "2026-12-07T19:23:31+05:00",
+  "kind": "added",
+  "number": "082Ф",
+  "direction": "arrival",
+  "detail": "22:29 из Ташкента-Южного"
+ },
+ {
+  "checked_at": "2026-12-07T19:23:31+05:00",
+  "kind": "added",
+  "number": "082Ф",
+  "direction": "departure",
+  "detail": "22:31 Сарыасия"
+ },
+ {
+  "checked_at": "2026-12-07T19:23:31+05:00",
+  "kind": "added",
+  "number": "082Ф",
+  "direction": "departure",
+  "detail": "21:12 Сарыасия"
+ },
+ {
+  "checked_at": "2026-12-07T19:23:31+05:00",
+  "kind": "added",
+  "number": "054Ф",
+  "direction": "arrival",
+  "detail": "18:35 из Ташкента-Южного"
+ },
+ {
+  "checked_at": "2026-12-07T19:23:31+05:00",
+  "kind": "added",
+  "number": "054Ф",
+  "direction": "departure",
+  "detail": "18:37 Кунград"
+ },
+ {
+  "checked_at": "2026-12-07T19:23:31+05:00",
+  "kind": "added",
+  "number": "054Ф",
+  "direction": "arrival",
+  "detail": "17:12 из Ташкента-Южного"
+ },
+ {
+  "checked_at": "2026-12-07T19:23:31+05:00",
+  "kind": "added",
+  "number": "054Ф",
+  "direction": "departure",
+  "detail": "17:14 Кунград"
+ },
+ {
+  "checked_at": "2026-12-07T19:23:31+05:00",
+  "kind": "added",
+  "number": "054Ф",
+  "direction": "departure",
+  "detail": "16:00 Кунград"
+ },
+ {
+  "checked_at": "2026-12-07T19:23:31+05:00",
   "kind": "added",
   "number": "076Ж",
   "direction": "arrival",
-  "detail": "05:23 из Хивы"
+  "detail": "05:54 из Хивы"
  },
  {
-  "checked_at": "2026-11-30T19:42:34+05:00",
+  "checked_at": "2026-12-07T19:23:31+05:00",
   "kind": "added",
   "number": "076Ж",
   "direction": "arrival",
-  "detail": "04:05 из Хивы"
+  "detail": "04:36 из Хивы"
  },
  {
-  "checked_at": "2026-11-30T19:42:34+05:00",
+  "checked_at": "2026-12-07T19:23:31+05:00",
   "kind": "added",
   "number": "076Ж",
   "direction": "departure",
-  "detail": "04:07 Ташкент-Южный"
+  "detail": "04:38 Ташкент-Южный"
  },
  {
-  "checked_at": "2026-11-30T19:42:34+05:00",
+  "checked_at": "2026-12-07T19:23:31+05:00",
   "kind": "added",
   "number": "076Ж",
   "direction": "arrival",
-  "detail": "02:49 из Хивы"
+  "detail": "03:19 из Хивы"
  },
  {
-  "checked_at": "2026-11-30T19:42:34+05:00",
+  "checked_at": "2026-12-07T19:23:31+05:00",
   "kind": "added",
   "number": "076Ж",
   "direction": "departure",
-  "detail": "02:52 Ташкент-Южный"
+  "detail": "03:23 Ташкент-Южный"
  },
  {
-  "checked_at": "2026-11-30T19:42:34+05:00",
+  "checked_at": "2026-12-07T19:23:31+05:00",
   "kind": "added",
   "number": "076Ж",
   "direction": "arrival",
-  "detail": "00:45 из Хивы"
+  "detail": "01:40 из Хивы"
  },
  {
-  "checked_at": "2026-11-30T19:42:34+05:00",
+  "checked_at": "2026-12-07T19:23:31+05:00",
   "kind": "added",
   "number": "076Ж",
   "direction": "departure",
-  "detail": "01:30 Ташкент-Южный"
+  "detail": "02:00 Ташкент-Южный"
  },
  {
-  "checked_at": "2026-11-30T19:42:34+05:00",
+  "checked_at": "2026-12-07T19:23:31+05:00",
   "kind": "added",
   "number": "076Ж",
   "direction": "arrival",
-  "detail": "22:55 из Хивы"
+  "detail": "23:38 из Хивы"
  },
  {
-  "checked_at": "2026-11-30T19:42:34+05:00",
+  "checked_at": "2026-12-07T19:23:31+05:00",
   "kind": "added",
   "number": "076Ж",
   "direction": "departure",
-  "detail": "23:01 Ташкент-Южный"
+  "detail": "23:44 Ташкент-Южный"
  },
  {
-  "checked_at": "2026-11-30T19:42:34+05:00",
+  "checked_at": "2026-12-07T19:23:31+05:00",
   "kind": "added",
   "number": "076Ж",
   "direction": "arrival",
-  "detail": "21:32 из Хивы"
+  "detail": "22:08 из Хивы"
  },
  {
-  "checked_at": "2026-11-30T19:42:34+05:00",
+  "checked_at": "2026-12-07T19:23:31+05:00",
   "kind": "added",
   "number": "076Ж",
   "direction": "departure",
-  "detail": "21:55 Ташкент-Южный"
+  "detail": "22:32 Ташкент-Южный"
  },
  {
-  "checked_at": "2026-11-30T19:42:34+05:00",
+  "checked_at": "2026-12-07T19:23:31+05:00",
   "kind": "added",
   "number": "076Ж",
   "direction": "arrival",
-  "detail": "15:55 из Хивы"
+  "detail": "16:15 из Хивы"
  },
  {
-  "checked_at": "2026-11-30T19:42:34+05:00",
+  "checked_at": "2026-12-07T19:23:31+05:00",
   "kind": "added",
   "number": "076Ж",
   "direction": "departure",
-  "detail": "16:23 Ташкент-Южный"
+  "detail": "16:35 Ташкент-Южный"
  },
  {
-  "checked_at": "2026-11-30T19:42:34+05:00",
+  "checked_at": "2026-12-07T19:23:31+05:00",
   "kind": "added",
   "number": "076Ж",
   "direction": "departure",
-  "detail": "15:32 Ташкент-Южный"
+  "detail": "15:44 Ташкент-Южный"
  },
  {
-  "checked_at": "2026-11-30T19:42:34+05:00",
+  "checked_at": "2026-12-07T19:23:31+05:00",
   "kind": "added",
   "number": "125Ч",
   "direction": "arrival",
-  "detail": "12:46 из Андижана 1"
+  "detail": "12:45 из Андижана 1"
  },
  {
-  "checked_at": "2026-11-30T19:42:34+05:00",
+  "checked_at": "2026-12-07T19:23:31+05:00",
   "kind": "added",
   "number": "125Ч",
   "direction": "arrival",
-  "detail": "06:28 из Андижана 1"
+  "detail": "06:08 из Андижана 1"
  },
  {
-  "checked_at": "2026-11-30T19:42:34+05:00",
+  "checked_at": "2026-12-07T19:23:31+05:00",
   "kind": "added",
   "number": "125Ч",
   "direction": "departure",
-  "detail": "06:48 Ургенч"
+  "detail": "06:32 Ургенч"
  },
  {
-  "checked_at": "2026-11-30T19:42:34+05:00",
-  "kind": "added",
-  "number": "125Ч",
-  "direction": "arrival",
-  "detail": "05:12 из Андижана 1"
- },
- {
-  "checked_at": "2026-11-30T19:42:34+05:00",
-  "kind": "added",
-  "number": "125Ч",
-  "direction": "departure",
-  "detail": "05:17 Ургенч"
- },
- {
-  "checked_at": "2026-11-30T19:42:34+05:00",
+  "checked_at": "2026-12-07T19:23:31+05:00",
   "kind": "added",
   "number": "125Ч",
   "direction": "arrival",
-  "detail": "02:21 из Андижана 1"
+  "detail": "05:02 из Андижана 1"
  },
  {
-  "checked_at": "2026-11-30T19:42:34+05:00",
+  "checked_at": "2026-12-07T19:23:31+05:00",
   "kind": "added",
   "number": "125Ч",
   "direction": "departure",
-  "detail": "03:00 Ургенч"
+  "detail": "05:06 Ургенч"
  },
  {
-  "checked_at": "2026-11-30T19:42:34+05:00",
+  "checked_at": "2026-12-07T19:23:31+05:00",
   "kind": "added",
   "number": "125Ч",
   "direction": "arrival",
-  "detail": "01:01 из Андижана 1"
+  "detail": "02:35 из Андижана 1"
  },
  {
-  "checked_at": "2026-11-30T19:42:34+05:00",
+  "checked_at": "2026-12-07T19:23:31+05:00",
   "kind": "added",
   "number": "125Ч",
   "direction": "departure",
-  "detail": "01:04 Ургенч"
+  "detail": "02:58 Ургенч"
  },
  {
-  "checked_at": "2026-11-30T19:42:34+05:00",
+  "checked_at": "2026-12-07T19:23:31+05:00",
   "kind": "added",
   "number": "125Ч",
   "direction": "arrival",
-  "detail": "23:47 из Андижана 1"
+  "detail": "01:08 из Андижана 1"
  },
  {
-  "checked_at": "2026-11-30T19:42:34+05:00",
+  "checked_at": "2026-12-07T19:23:31+05:00",
   "kind": "added",
   "number": "125Ч",
   "direction": "departure",
-  "detail": "23:50 Ургенч"
+  "detail": "01:18 Ургенч"
  },
  {
-  "checked_at": "2026-11-30T19:42:34+05:00",
+  "checked_at": "2026-12-07T19:23:31+05:00",
   "kind": "added",
   "number": "125Ч",
   "direction": "arrival",
-  "detail": "21:58 из Андижана 1"
+  "detail": "23:54 из Андижана 1"
  },
  {
-  "checked_at": "2026-11-30T19:42:34+05:00",
+  "checked_at": "2026-12-07T19:23:31+05:00",
   "kind": "added",
   "number": "125Ч",
   "direction": "departure",
-  "detail": "22:35 Ургенч"
+  "detail": "23:57 Ургенч"
  },
  {
-  "checked_at": "2026-11-30T19:42:34+05:00",
+  "checked_at": "2026-12-07T19:23:31+05:00",
   "kind": "added",
   "number": "125Ч",
   "direction": "arrival",
-  "detail": "17:30 из Андижана 1"
+  "detail": "21:53 из Андижана 1"
  },
  {
-  "checked_at": "2026-11-30T19:42:34+05:00",
+  "checked_at": "2026-12-07T19:23:31+05:00",
   "kind": "added",
   "number": "125Ч",
   "direction": "departure",
-  "detail": "17:33 Ургенч"
- },
- {
-  "checked_at": "2026-11-30T19:42:34+05:00",
-  "kind": "added",
-  "number": "125Ч",
-  "direction": "arrival",
-  "detail": "16:40 из Андижана 1"
- },
- {
-  "checked_at": "2026-11-30T19:42:34+05:00",
-  "kind": "added",
-  "number": "125Ч",
-  "direction": "departure",
-  "detail": "16:43 Ургенч"
- },
- {
-  "checked_at": "2026-11-30T19:42:34+05:00",
-  "kind": "added",
-  "number": "125Ч",
-  "direction": "departure",
-  "detail": "15:50 Ургенч"
- },
- {
-  "checked_at": "2026-11-30T19:42:34+05:00",
-  "kind": "added",
-  "number": "072Ф",
-  "direction": "arrival",
-  "detail": "06:28 из Ташкента-Южного"
- },
- {
-  "checked_at": "2026-11-30T19:42:34+05:00",
-  "kind": "added",
-  "number": "072Ф",
-  "direction": "departure",
-  "detail": "07:18 Алат"
- },
- {
-  "checked_at": "2026-11-30T19:42:34+05:00",
-  "kind": "added",
-  "number": "072Ф",
-  "direction": "arrival",
-  "detail": "05:12 из Ташкента-Южного"
- },
- {
-  "checked_at": "2026-11-30T19:42:34+05:00",
-  "kind": "added",
-  "number": "072Ф",
-  "direction": "departure",
-  "detail": "05:17 Алат"
- },
- {
-  "checked_at": "2026-11-30T19:42:34+05:00",
-  "kind": "added",
-  "number": "072Ф",
-  "direction": "arrival",
-  "detail": "02:21 из Ташкента-Южного"
- },
- {
-  "checked_at": "2026-11-30T19:42:34+05:00",
-  "kind": "added",
-  "number": "072Ф",
-  "direction": "departure",
-  "detail": "03:00 Алат"
- },
- {
-  "checked_at": "2026-11-30T19:42:34+05:00",
-  "kind": "added",
-  "number": "072Ф",
-  "direction": "arrival",
-  "detail": "01:01 из Ташкента-Южного"
- },
- {
-  "checked_at": "2026-11-30T19:42:34+05:00",
-  "kind": "added",
-  "number": "072Ф",
-  "direction": "departure",
-  "detail": "01:04 Алат"
- },
- {
-  "checked_at": "2026-11-30T19:42:34+05:00",
-  "kind": "added",
-  "number": "072Ф",
-  "direction": "arrival",
-  "detail": "23:47 из Ташкента-Южного"
- },
- {
-  "checked_at": "2026-11-30T19:42:34+05:00",
-  "kind": "added",
-  "number": "072Ф",
-  "direction": "departure",
-  "detail": "23:50 Алат"
- },
- {
-  "checked_at": "2026-11-30T19:42:34+05:00",
-  "kind": "added",
-  "number": "072Ф",
-  "direction": "departure",
-  "detail": "22:34 Алат"
- },
- {
-  "checked_at": "2026-11-30T19:42:34+05:00",
-  "kind": "added",
-  "number": "058Ь",
-  "direction": "arrival",
-  "detail": "08:22 из Шавата"
- },
- {
-  "checked_at": "2026-11-30T19:42:34+05:00",
-  "kind": "added",
-  "number": "058Ь",
-  "direction": "arrival",
-  "detail": "07:04 из Шавата"
- },
- {
-  "checked_at": "2026-11-30T19:42:34+05:00",
-  "kind": "added",
-  "number": "058Ь",
-  "direction": "departure",
-  "detail": "07:06 Ташкент-Южный"
+  "detail": "22:42 Ургенч"
  }
 ]

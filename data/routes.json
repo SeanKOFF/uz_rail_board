@@ -89,9 +89,9 @@
       "uz": "Buxoro 1",
       "en": "Bukhara 1"
      },
-     "arrival": "23:05",
+     "arrival": "23:07",
      "departure": "23:35",
-     "stop": 30,
+     "stop": 28,
      "offset": 0
     },
     {
@@ -102,9 +102,9 @@
       "uz": "Miskin",
       "en": "Miskin"
      },
-     "arrival": "04:22",
-     "departure": "04:52",
-     "stop": 30,
+     "arrival": "04:14",
+     "departure": "04:50",
+     "stop": 36,
      "offset": 1
     },
     {
@@ -115,8 +115,8 @@
       "uz": "To'rtko'l",
       "en": "Turtkul"
      },
-     "arrival": "05:20",
-     "departure": "05:27",
+     "arrival": "05:18",
+     "departure": "05:25",
      "stop": 7,
      "offset": 1
     },
@@ -128,8 +128,21 @@
       "uz": "Ellikqal'a",
       "en": "Ellikkala"
      },
-     "arrival": "05:56",
-     "departure": "06:02",
+     "arrival": "05:54",
+     "departure": "06:00",
+     "stop": 6,
+     "offset": 1
+    },
+    {
+     "code": "2900101",
+     "title": "Беруни",
+     "names": {
+      "ru": "Беруни",
+      "uz": "Beruni",
+      "en": "Beruni"
+     },
+     "arrival": "06:31",
+     "departure": "06:37",
      "stop": 6,
      "offset": 1
     },
@@ -247,23 +260,28 @@
     ],
     [
      "2900800",
-     "23:05",
+     "23:07",
      "23:35"
     ],
     [
      "2900104",
-     "04:22",
-     "04:52"
+     "04:14",
+     "04:50"
     ],
     [
      "2900103",
-     "05:20",
-     "05:27"
+     "05:18",
+     "05:25"
     ],
     [
      "2900102",
-     "05:56",
-     "06:02"
+     "05:54",
+     "06:00"
+    ],
+    [
+     "2900101",
+     "06:31",
+     "06:37"
     ],
     [
      "2902205",
@@ -402,7 +420,7 @@
      "arrival": "03:57",
      "departure": "04:27",
      "stop": 30,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900103",
@@ -415,7 +433,7 @@
      "arrival": "04:55",
      "departure": "05:03",
      "stop": 8,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900102",
@@ -428,7 +446,7 @@
      "arrival": "05:30",
      "departure": "05:36",
      "stop": 6,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2902205",
@@ -441,7 +459,7 @@
      "arrival": "06:56",
      "departure": "06:58",
      "stop": 2,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900970",
@@ -454,7 +472,7 @@
      "arrival": "08:18",
      "departure": "08:40",
      "stop": 22,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900958",
@@ -467,7 +485,7 @@
      "arrival": "08:56",
      "departure": "08:59",
      "stop": 3,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900830",
@@ -480,7 +498,7 @@
      "arrival": "09:23",
      "departure": "09:25",
      "stop": 2,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900725",
@@ -493,7 +511,7 @@
      "arrival": "10:19",
      "departure": "10:21",
      "stop": 2,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900885",
@@ -506,7 +524,7 @@
      "arrival": "10:48",
      "departure": null,
      "stop": null,
-     "offset": 2
+     "offset": 1
     }
    ],
    "cut_before": 0,
@@ -590,6 +608,303 @@
     [
      "2900885",
      "10:48",
+     null
+    ]
+   ]
+  },
+  {
+   "number": "054Щ",
+   "stops": [
+    {
+     "code": "2900885",
+     "title": "Кунград",
+     "names": {
+      "ru": "Кунград",
+      "uz": "Qo'ng'irot",
+      "en": "Kungrad"
+     },
+     "arrival": null,
+     "departure": "12:50",
+     "stop": null,
+     "offset": 0
+    },
+    {
+     "code": "2900725",
+     "title": "Алтынкуль",
+     "names": {
+      "ru": "Алтынкуль",
+      "uz": "Oltinko'l",
+      "en": "Oltinkul"
+     },
+     "arrival": "13:19",
+     "departure": "13:22",
+     "stop": 3,
+     "offset": 0
+    },
+    {
+     "code": "2900830",
+     "title": "Ходжейли",
+     "names": {
+      "ru": "Ходжейли",
+      "uz": "Xo'jayli",
+      "en": "Khojeyli"
+     },
+     "arrival": "14:20",
+     "departure": "14:23",
+     "stop": 3,
+     "offset": 0
+    },
+    {
+     "code": "2900958",
+     "title": "Тахиаташ-Пристань",
+     "names": {
+      "ru": "Тахиаташ-Пристань",
+      "uz": "Taxiatosh",
+      "en": "Takhiatash"
+     },
+     "arrival": "14:47",
+     "departure": "14:50",
+     "stop": 3,
+     "offset": 0
+    },
+    {
+     "code": "2900970",
+     "title": "Нукус",
+     "names": {
+      "ru": "Нукус",
+      "uz": "Nukus",
+      "en": "Nukus"
+     },
+     "arrival": "15:06",
+     "departure": "15:26",
+     "stop": 20,
+     "offset": 0
+    },
+    {
+     "code": "2902205",
+     "title": "Караозек",
+     "names": {
+      "ru": "Караозек",
+      "uz": "Qorao'zak",
+      "en": "Karauzyak"
+     },
+     "arrival": "16:53",
+     "departure": "16:55",
+     "stop": 2,
+     "offset": 0
+    },
+    {
+     "code": "2900102",
+     "title": "Элликала",
+     "names": {
+      "ru": "Элликала",
+      "uz": "Ellikqal'a",
+      "en": "Ellikkala"
+     },
+     "arrival": "17:59",
+     "departure": "18:03",
+     "stop": 4,
+     "offset": 0
+    },
+    {
+     "code": "2900103",
+     "title": "Туртгул",
+     "names": {
+      "ru": "Туртгул",
+      "uz": "To'rtko'l",
+      "en": "Turtkul"
+     },
+     "arrival": "18:32",
+     "departure": "18:37",
+     "stop": 5,
+     "offset": 0
+    },
+    {
+     "code": "2900104",
+     "title": "Мискин",
+     "names": {
+      "ru": "Мискин",
+      "uz": "Miskin",
+      "en": "Miskin"
+     },
+     "arrival": "19:06",
+     "departure": "19:34",
+     "stop": 28,
+     "offset": 0
+    },
+    {
+     "code": "2900800",
+     "title": "Бухара 1",
+     "names": {
+      "ru": "Бухара 1",
+      "uz": "Buxoro 1",
+      "en": "Bukhara 1"
+     },
+     "arrival": "23:56",
+     "departure": "00:10",
+     "stop": 14,
+     "offset": 0
+    },
+    {
+     "code": "2900930",
+     "title": "Навои",
+     "names": {
+      "ru": "Навои",
+      "uz": "Navoiy",
+      "en": "Navoi"
+     },
+     "arrival": "01:06",
+     "departure": "01:10",
+     "stop": 4,
+     "offset": 1
+    },
+    {
+     "code": "2900260",
+     "title": "Каттакурган-Пасс.",
+     "names": {
+      "ru": "Каттакурган-Пасс.",
+      "uz": "Kattaqo'rg'on",
+      "en": "Kattakurgan"
+     },
+     "arrival": "01:58",
+     "departure": "02:01",
+     "stop": 3,
+     "offset": 1
+    },
+    {
+     "code": "2900700",
+     "title": "Самарканд",
+     "names": {
+      "ru": "Самарканд",
+      "uz": "Samarqand",
+      "en": "Samarkand"
+     },
+     "arrival": "02:50",
+     "departure": "03:05",
+     "stop": 15,
+     "offset": 1
+    },
+    {
+     "code": "2900720",
+     "title": "Джизак",
+     "names": {
+      "ru": "Джизак",
+      "uz": "Jizzax",
+      "en": "Jizzakh"
+     },
+     "arrival": "04:24",
+     "departure": "04:26",
+     "stop": 2,
+     "offset": 1
+    },
+    {
+     "code": "2900850",
+     "title": "Гулистан",
+     "names": {
+      "ru": "Гулистан",
+      "uz": "Guliston",
+      "en": "Gulistan"
+     },
+     "arrival": "05:39",
+     "departure": "05:41",
+     "stop": 2,
+     "offset": 1
+    },
+    {
+     "code": "2900002",
+     "title": "Ташкент-Южный",
+     "names": {
+      "ru": "Ташкент-Южный",
+      "uz": "Toshkent-Janubiy",
+      "en": "Tashkent-South"
+     },
+     "arrival": "06:57",
+     "departure": null,
+     "stop": null,
+     "offset": 1
+    }
+   ],
+   "cut_before": 0,
+   "cut_after": 0,
+   "signature": [
+    [
+     "2900885",
+     null,
+     "12:50"
+    ],
+    [
+     "2900725",
+     "13:19",
+     "13:22"
+    ],
+    [
+     "2900830",
+     "14:20",
+     "14:23"
+    ],
+    [
+     "2900958",
+     "14:47",
+     "14:50"
+    ],
+    [
+     "2900970",
+     "15:06",
+     "15:26"
+    ],
+    [
+     "2902205",
+     "16:53",
+     "16:55"
+    ],
+    [
+     "2900102",
+     "17:59",
+     "18:03"
+    ],
+    [
+     "2900103",
+     "18:32",
+     "18:37"
+    ],
+    [
+     "2900104",
+     "19:06",
+     "19:34"
+    ],
+    [
+     "2900800",
+     "23:56",
+     "00:10"
+    ],
+    [
+     "2900930",
+     "01:06",
+     "01:10"
+    ],
+    [
+     "2900260",
+     "01:58",
+     "02:01"
+    ],
+    [
+     "2900700",
+     "02:50",
+     "03:05"
+    ],
+    [
+     "2900720",
+     "04:24",
+     "04:26"
+    ],
+    [
+     "2900850",
+     "05:39",
+     "05:41"
+    ],
+    [
+     "2900002",
+     "06:57",
      null
     ]
    ]
@@ -738,7 +1053,7 @@
      "arrival": "01:04",
      "departure": "01:12",
      "stop": 8,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900260",
@@ -751,7 +1066,7 @@
      "arrival": "02:01",
      "departure": "02:03",
      "stop": 2,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900700",
@@ -764,7 +1079,7 @@
      "arrival": "02:52",
      "departure": "03:20",
      "stop": 28,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900720",
@@ -777,7 +1092,7 @@
      "arrival": "04:39",
      "departure": "04:49",
      "stop": 10,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900850",
@@ -790,7 +1105,7 @@
      "arrival": "06:10",
      "departure": "06:12",
      "stop": 2,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900002",
@@ -803,7 +1118,7 @@
      "arrival": "07:28",
      "departure": null,
      "stop": null,
-     "offset": 2
+     "offset": 1
     }
    ],
    "cut_before": 0,
@@ -1083,6 +1398,195 @@
    ]
   },
   {
+   "number": "056Ч",
+   "stops": [
+    {
+     "code": "2900002",
+     "title": "Ташкент-Южный",
+     "names": {
+      "ru": "Ташкент-Южный",
+      "uz": "Toshkent-Janubiy",
+      "en": "Tashkent-South"
+     },
+     "arrival": null,
+     "departure": "21:45",
+     "stop": null,
+     "offset": 0
+    },
+    {
+     "code": "2900850",
+     "title": "Гулистан",
+     "names": {
+      "ru": "Гулистан",
+      "uz": "Guliston",
+      "en": "Gulistan"
+     },
+     "arrival": "23:01",
+     "departure": "23:03",
+     "stop": 2,
+     "offset": 0
+    },
+    {
+     "code": "2900720",
+     "title": "Джизак",
+     "names": {
+      "ru": "Джизак",
+      "uz": "Jizzax",
+      "en": "Jizzakh"
+     },
+     "arrival": "00:20",
+     "departure": "00:22",
+     "stop": 2,
+     "offset": 1
+    },
+    {
+     "code": "2900700",
+     "title": "Самарканд",
+     "names": {
+      "ru": "Самарканд",
+      "uz": "Samarqand",
+      "en": "Samarkand"
+     },
+     "arrival": "01:39",
+     "departure": "01:58",
+     "stop": 19,
+     "offset": 1
+    },
+    {
+     "code": "2900260",
+     "title": "Каттакурган-Пасс.",
+     "names": {
+      "ru": "Каттакурган-Пасс.",
+      "uz": "Kattaqo'rg'on",
+      "en": "Kattakurgan"
+     },
+     "arrival": "03:00",
+     "departure": "03:07",
+     "stop": 7,
+     "offset": 1
+    },
+    {
+     "code": "2900930",
+     "title": "Навои",
+     "names": {
+      "ru": "Навои",
+      "uz": "Navoiy",
+      "en": "Navoi"
+     },
+     "arrival": "03:58",
+     "departure": "04:11",
+     "stop": 13,
+     "offset": 1
+    },
+    {
+     "code": "2900800",
+     "title": "Бухара 1",
+     "names": {
+      "ru": "Бухара 1",
+      "uz": "Buxoro 1",
+      "en": "Bukhara 1"
+     },
+     "arrival": "05:03",
+     "departure": "05:30",
+     "stop": 27,
+     "offset": 1
+    },
+    {
+     "code": "2900845",
+     "title": "Хазарасп",
+     "names": {
+      "ru": "Хазарасп",
+      "uz": "Hazorasp",
+      "en": "Khazarasp"
+     },
+     "arrival": "10:36",
+     "departure": "10:40",
+     "stop": 4,
+     "offset": 1
+    },
+    {
+     "code": "2900790",
+     "title": "Ургенч",
+     "names": {
+      "ru": "Ургенч",
+      "uz": "Urganch",
+      "en": "Urgench"
+     },
+     "arrival": "11:20",
+     "departure": "12:12",
+     "stop": 52,
+     "offset": 1
+    },
+    {
+     "code": "2900172",
+     "title": "Хива",
+     "names": {
+      "ru": "Хива",
+      "uz": "Xiva",
+      "en": "Khiva"
+     },
+     "arrival": "12:42",
+     "departure": null,
+     "stop": null,
+     "offset": 1
+    }
+   ],
+   "cut_before": 0,
+   "cut_after": 0,
+   "signature": [
+    [
+     "2900002",
+     null,
+     "21:45"
+    ],
+    [
+     "2900850",
+     "23:01",
+     "23:03"
+    ],
+    [
+     "2900720",
+     "00:20",
+     "00:22"
+    ],
+    [
+     "2900700",
+     "01:39",
+     "01:58"
+    ],
+    [
+     "2900260",
+     "03:00",
+     "03:07"
+    ],
+    [
+     "2900930",
+     "03:58",
+     "04:11"
+    ],
+    [
+     "2900800",
+     "05:03",
+     "05:30"
+    ],
+    [
+     "2900845",
+     "10:36",
+     "10:40"
+    ],
+    [
+     "2900790",
+     "11:20",
+     "12:12"
+    ],
+    [
+     "2900172",
+     "12:42",
+     null
+    ]
+   ]
+  },
+  {
    "number": "056Ж",
    "stops": [
     {
@@ -1270,6 +1774,195 @@
      null
     ]
    ]
+  },
+  {
+   "number": "056Ж",
+   "stops": [
+    {
+     "code": "2900172",
+     "title": "Хива",
+     "names": {
+      "ru": "Хива",
+      "uz": "Xiva",
+      "en": "Khiva"
+     },
+     "arrival": null,
+     "departure": "18:55",
+     "stop": null,
+     "offset": 0
+    },
+    {
+     "code": "2900790",
+     "title": "Ургенч",
+     "names": {
+      "ru": "Ургенч",
+      "uz": "Urganch",
+      "en": "Urgench"
+     },
+     "arrival": "19:25",
+     "departure": "19:37",
+     "stop": 12,
+     "offset": 0
+    },
+    {
+     "code": "2900845",
+     "title": "Хазарасп",
+     "names": {
+      "ru": "Хазарасп",
+      "uz": "Hazorasp",
+      "en": "Khazarasp"
+     },
+     "arrival": "20:19",
+     "departure": "20:26",
+     "stop": 7,
+     "offset": 0
+    },
+    {
+     "code": "2900800",
+     "title": "Бухара 1",
+     "names": {
+      "ru": "Бухара 1",
+      "uz": "Buxoro 1",
+      "en": "Bukhara 1"
+     },
+     "arrival": "00:58",
+     "departure": "01:18",
+     "stop": 20,
+     "offset": 1
+    },
+    {
+     "code": "2900930",
+     "title": "Навои",
+     "names": {
+      "ru": "Навои",
+      "uz": "Navoiy",
+      "en": "Navoi"
+     },
+     "arrival": "02:16",
+     "departure": "02:19",
+     "stop": 3,
+     "offset": 1
+    },
+    {
+     "code": "2900260",
+     "title": "Каттакурган-Пасс.",
+     "names": {
+      "ru": "Каттакурган-Пасс.",
+      "uz": "Kattaqo'rg'on",
+      "en": "Kattakurgan"
+     },
+     "arrival": "03:05",
+     "departure": "03:07",
+     "stop": 2,
+     "offset": 1
+    },
+    {
+     "code": "2900700",
+     "title": "Самарканд",
+     "names": {
+      "ru": "Самарканд",
+      "uz": "Samarqand",
+      "en": "Samarkand"
+     },
+     "arrival": "03:56",
+     "departure": "04:12",
+     "stop": 16,
+     "offset": 1
+    },
+    {
+     "code": "2900720",
+     "title": "Джизак",
+     "names": {
+      "ru": "Джизак",
+      "uz": "Jizzax",
+      "en": "Jizzakh"
+     },
+     "arrival": "05:31",
+     "departure": "05:33",
+     "stop": 2,
+     "offset": 1
+    },
+    {
+     "code": "2900850",
+     "title": "Гулистан",
+     "names": {
+      "ru": "Гулистан",
+      "uz": "Guliston",
+      "en": "Gulistan"
+     },
+     "arrival": "07:04",
+     "departure": "07:06",
+     "stop": 2,
+     "offset": 1
+    },
+    {
+     "code": "2900002",
+     "title": "Ташкент-Южный",
+     "names": {
+      "ru": "Ташкент-Южный",
+      "uz": "Toshkent-Janubiy",
+      "en": "Tashkent-South"
+     },
+     "arrival": "08:22",
+     "departure": null,
+     "stop": null,
+     "offset": 1
+    }
+   ],
+   "cut_before": 0,
+   "cut_after": 0,
+   "signature": [
+    [
+     "2900172",
+     null,
+     "18:55"
+    ],
+    [
+     "2900790",
+     "19:25",
+     "19:37"
+    ],
+    [
+     "2900845",
+     "20:19",
+     "20:26"
+    ],
+    [
+     "2900800",
+     "00:58",
+     "01:18"
+    ],
+    [
+     "2900930",
+     "02:16",
+     "02:19"
+    ],
+    [
+     "2900260",
+     "03:05",
+     "03:07"
+    ],
+    [
+     "2900700",
+     "03:56",
+     "04:12"
+    ],
+    [
+     "2900720",
+     "05:31",
+     "05:33"
+    ],
+    [
+     "2900850",
+     "07:04",
+     "07:06"
+    ],
+    [
+     "2900002",
+     "08:22",
+     null
+    ]
+   ]
   }
  ],
  "058": [
@@ -1326,7 +2019,7 @@
      "arrival": "00:49",
      "departure": "01:09",
      "stop": 20,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900930",
@@ -1339,7 +2032,7 @@
      "arrival": "02:11",
      "departure": "02:15",
      "stop": 4,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900260",
@@ -1352,7 +2045,7 @@
      "arrival": "03:01",
      "departure": "03:04",
      "stop": 3,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900700",
@@ -1365,7 +2058,7 @@
      "arrival": "03:53",
      "departure": "04:10",
      "stop": 17,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900720",
@@ -1378,7 +2071,7 @@
      "arrival": "05:29",
      "departure": "05:31",
      "stop": 2,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900850",
@@ -1391,7 +2084,7 @@
      "arrival": "07:04",
      "departure": "07:06",
      "stop": 2,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900002",
@@ -1404,7 +2097,7 @@
      "arrival": "08:22",
      "departure": null,
      "stop": null,
-     "offset": 2
+     "offset": 1
     }
    ],
    "cut_before": 0,
@@ -1463,6 +2156,195 @@
    ]
   },
   {
+   "number": "058Ь",
+   "stops": [
+    {
+     "code": "2900844",
+     "title": "Шават",
+     "names": {
+      "ru": "Шават",
+      "uz": "Shovot",
+      "en": "Shovot"
+     },
+     "arrival": null,
+     "departure": "18:33",
+     "stop": null,
+     "offset": 0
+    },
+    {
+     "code": "2900790",
+     "title": "Ургенч",
+     "names": {
+      "ru": "Ургенч",
+      "uz": "Urganch",
+      "en": "Urgench"
+     },
+     "arrival": "19:07",
+     "departure": "19:37",
+     "stop": 30,
+     "offset": 0
+    },
+    {
+     "code": "2900845",
+     "title": "Хазарасп",
+     "names": {
+      "ru": "Хазарасп",
+      "uz": "Hazorasp",
+      "en": "Khazarasp"
+     },
+     "arrival": "20:19",
+     "departure": "20:26",
+     "stop": 7,
+     "offset": 0
+    },
+    {
+     "code": "2900800",
+     "title": "Бухара 1",
+     "names": {
+      "ru": "Бухара 1",
+      "uz": "Buxoro 1",
+      "en": "Bukhara 1"
+     },
+     "arrival": "00:58",
+     "departure": "01:18",
+     "stop": 20,
+     "offset": 1
+    },
+    {
+     "code": "2900930",
+     "title": "Навои",
+     "names": {
+      "ru": "Навои",
+      "uz": "Navoiy",
+      "en": "Navoi"
+     },
+     "arrival": "02:16",
+     "departure": "02:19",
+     "stop": 3,
+     "offset": 1
+    },
+    {
+     "code": "2900260",
+     "title": "Каттакурган-Пасс.",
+     "names": {
+      "ru": "Каттакурган-Пасс.",
+      "uz": "Kattaqo'rg'on",
+      "en": "Kattakurgan"
+     },
+     "arrival": "03:05",
+     "departure": "03:07",
+     "stop": 2,
+     "offset": 1
+    },
+    {
+     "code": "2900700",
+     "title": "Самарканд",
+     "names": {
+      "ru": "Самарканд",
+      "uz": "Samarqand",
+      "en": "Samarkand"
+     },
+     "arrival": "03:56",
+     "departure": "04:12",
+     "stop": 16,
+     "offset": 1
+    },
+    {
+     "code": "2900720",
+     "title": "Джизак",
+     "names": {
+      "ru": "Джизак",
+      "uz": "Jizzax",
+      "en": "Jizzakh"
+     },
+     "arrival": "05:31",
+     "departure": "05:33",
+     "stop": 2,
+     "offset": 1
+    },
+    {
+     "code": "2900850",
+     "title": "Гулистан",
+     "names": {
+      "ru": "Гулистан",
+      "uz": "Guliston",
+      "en": "Gulistan"
+     },
+     "arrival": "07:04",
+     "departure": "07:06",
+     "stop": 2,
+     "offset": 1
+    },
+    {
+     "code": "2900002",
+     "title": "Ташкент-Южный",
+     "names": {
+      "ru": "Ташкент-Южный",
+      "uz": "Toshkent-Janubiy",
+      "en": "Tashkent-South"
+     },
+     "arrival": "08:22",
+     "departure": null,
+     "stop": null,
+     "offset": 1
+    }
+   ],
+   "cut_before": 0,
+   "cut_after": 0,
+   "signature": [
+    [
+     "2900844",
+     null,
+     "18:33"
+    ],
+    [
+     "2900790",
+     "19:07",
+     "19:37"
+    ],
+    [
+     "2900845",
+     "20:19",
+     "20:26"
+    ],
+    [
+     "2900800",
+     "00:58",
+     "01:18"
+    ],
+    [
+     "2900930",
+     "02:16",
+     "02:19"
+    ],
+    [
+     "2900260",
+     "03:05",
+     "03:07"
+    ],
+    [
+     "2900700",
+     "03:56",
+     "04:12"
+    ],
+    [
+     "2900720",
+     "05:31",
+     "05:33"
+    ],
+    [
+     "2900850",
+     "07:04",
+     "07:06"
+    ],
+    [
+     "2900002",
+     "08:22",
+     null
+    ]
+   ]
+  },
+  {
    "number": "058З",
    "stops": [
     {
@@ -1502,7 +2384,7 @@
      "arrival": "00:20",
      "departure": "00:23",
      "stop": 3,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900700",
@@ -1515,7 +2397,7 @@
      "arrival": "01:42",
      "departure": "02:02",
      "stop": 20,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900806",
@@ -1528,7 +2410,7 @@
      "arrival": "02:27",
      "departure": "02:31",
      "stop": 4,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900260",
@@ -1541,7 +2423,7 @@
      "arrival": "03:02",
      "departure": "03:04",
      "stop": 2,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900930",
@@ -1554,7 +2436,7 @@
      "arrival": "03:55",
      "departure": "04:10",
      "stop": 15,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900800",
@@ -1567,7 +2449,7 @@
      "arrival": "05:12",
      "departure": "05:32",
      "stop": 20,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900845",
@@ -1580,7 +2462,7 @@
      "arrival": "10:41",
      "departure": "10:45",
      "stop": 4,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900790",
@@ -1593,7 +2475,7 @@
      "arrival": "11:25",
      "departure": "11:59",
      "stop": 34,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900844",
@@ -1606,7 +2488,7 @@
      "arrival": "12:33",
      "departure": null,
      "stop": null,
-     "offset": 2
+     "offset": 1
     }
    ],
    "cut_before": 0,
@@ -1732,9 +2614,9 @@
       "uz": "Kattaqo'rg'on",
       "en": "Kattakurgan"
      },
-     "arrival": "03:01",
-     "departure": "03:03",
-     "stop": 2,
+     "arrival": "03:00",
+     "departure": "03:07",
+     "stop": 7,
      "offset": 1
     },
     {
@@ -1745,9 +2627,9 @@
       "uz": "Navoiy",
       "en": "Navoi"
      },
-     "arrival": "03:54",
-     "departure": "04:10",
-     "stop": 16,
+     "arrival": "03:58",
+     "departure": "04:11",
+     "stop": 13,
      "offset": 1
     },
     {
@@ -1758,9 +2640,9 @@
       "uz": "Buxoro 1",
       "en": "Bukhara 1"
      },
-     "arrival": "05:10",
+     "arrival": "05:03",
      "departure": "05:30",
-     "stop": 20,
+     "stop": 27,
      "offset": 1
     },
     {
@@ -1828,17 +2710,17 @@
     ],
     [
      "2900260",
-     "03:01",
-     "03:03"
+     "03:00",
+     "03:07"
     ],
     [
      "2900930",
-     "03:54",
-     "04:10"
+     "03:58",
+     "04:11"
     ],
     [
      "2900800",
-     "05:10",
+     "05:03",
      "05:30"
     ],
     [
@@ -2081,6 +2963,213 @@
     [
      "2900002",
      "07:03",
+     null
+    ]
+   ]
+  },
+  {
+   "number": "071Ф",
+   "stops": [
+    {
+     "code": "2900831",
+     "title": "Алат",
+     "names": {
+      "ru": "Алат",
+      "uz": "Olot",
+      "en": "Olot"
+     },
+     "arrival": null,
+     "departure": "21:00",
+     "stop": null,
+     "offset": 0
+    },
+    {
+     "code": "2900829",
+     "title": "Каракуль",
+     "names": {
+      "ru": "Каракуль",
+      "uz": "Qorako'l",
+      "en": "Karakul"
+     },
+     "arrival": "21:14",
+     "departure": "21:17",
+     "stop": 3,
+     "offset": 0
+    },
+    {
+     "code": "2900828",
+     "title": "Якатут",
+     "names": {
+      "ru": "Якатут",
+      "uz": "Yakkatut",
+      "en": "Yakkatut"
+     },
+     "arrival": "21:39",
+     "departure": "21:42",
+     "stop": 3,
+     "offset": 0
+    },
+    {
+     "code": "2900800",
+     "title": "Бухара 1",
+     "names": {
+      "ru": "Бухара 1",
+      "uz": "Buxoro 1",
+      "en": "Bukhara 1"
+     },
+     "arrival": "22:23",
+     "departure": "22:55",
+     "stop": 32,
+     "offset": 0
+    },
+    {
+     "code": "2900824",
+     "title": "Кызылтепа",
+     "names": {
+      "ru": "Кызылтепа",
+      "uz": "Qiziltepa",
+      "en": "Kyzyltepa"
+     },
+     "arrival": "23:27",
+     "departure": "23:46",
+     "stop": 19,
+     "offset": 0
+    },
+    {
+     "code": "2900930",
+     "title": "Навои",
+     "names": {
+      "ru": "Навои",
+      "uz": "Navoiy",
+      "en": "Navoi"
+     },
+     "arrival": "00:15",
+     "departure": "00:21",
+     "stop": 6,
+     "offset": 1
+    },
+    {
+     "code": "2900260",
+     "title": "Каттакурган-Пасс.",
+     "names": {
+      "ru": "Каттакурган-Пасс.",
+      "uz": "Kattaqo'rg'on",
+      "en": "Kattakurgan"
+     },
+     "arrival": "01:23",
+     "departure": "01:26",
+     "stop": 3,
+     "offset": 1
+    },
+    {
+     "code": "2900700",
+     "title": "Самарканд",
+     "names": {
+      "ru": "Самарканд",
+      "uz": "Samarqand",
+      "en": "Samarkand"
+     },
+     "arrival": "02:15",
+     "departure": "02:29",
+     "stop": 14,
+     "offset": 1
+    },
+    {
+     "code": "2900720",
+     "title": "Джизак",
+     "names": {
+      "ru": "Джизак",
+      "uz": "Jizzax",
+      "en": "Jizzakh"
+     },
+     "arrival": "03:48",
+     "departure": "03:50",
+     "stop": 2,
+     "offset": 1
+    },
+    {
+     "code": "2900850",
+     "title": "Гулистан",
+     "names": {
+      "ru": "Гулистан",
+      "uz": "Guliston",
+      "en": "Gulistan"
+     },
+     "arrival": "05:03",
+     "departure": "05:06",
+     "stop": 3,
+     "offset": 1
+    },
+    {
+     "code": "2900002",
+     "title": "Ташкент-Южный",
+     "names": {
+      "ru": "Ташкент-Южный",
+      "uz": "Toshkent-Janubiy",
+      "en": "Tashkent-South"
+     },
+     "arrival": "06:23",
+     "departure": null,
+     "stop": null,
+     "offset": 1
+    }
+   ],
+   "cut_before": 0,
+   "cut_after": 0,
+   "signature": [
+    [
+     "2900831",
+     null,
+     "21:00"
+    ],
+    [
+     "2900829",
+     "21:14",
+     "21:17"
+    ],
+    [
+     "2900828",
+     "21:39",
+     "21:42"
+    ],
+    [
+     "2900800",
+     "22:23",
+     "22:55"
+    ],
+    [
+     "2900824",
+     "23:27",
+     "23:46"
+    ],
+    [
+     "2900930",
+     "00:15",
+     "00:21"
+    ],
+    [
+     "2900260",
+     "01:23",
+     "01:26"
+    ],
+    [
+     "2900700",
+     "02:15",
+     "02:29"
+    ],
+    [
+     "2900720",
+     "03:48",
+     "03:50"
+    ],
+    [
+     "2900850",
+     "05:03",
+     "05:06"
+    ],
+    [
+     "2900002",
+     "06:23",
      null
     ]
    ]
@@ -2329,9 +3418,441 @@
      null
     ]
    ]
+  },
+  {
+   "number": "072Ф",
+   "stops": [
+    {
+     "code": "2900002",
+     "title": "Ташкент-Южный",
+     "names": {
+      "ru": "Ташкент-Южный",
+      "uz": "Toshkent-Janubiy",
+      "en": "Tashkent-South"
+     },
+     "arrival": null,
+     "departure": "22:42",
+     "stop": null,
+     "offset": 0
+    },
+    {
+     "code": "2900850",
+     "title": "Гулистан",
+     "names": {
+      "ru": "Гулистан",
+      "uz": "Guliston",
+      "en": "Gulistan"
+     },
+     "arrival": "23:54",
+     "departure": "23:57",
+     "stop": 3,
+     "offset": 0
+    },
+    {
+     "code": "2900720",
+     "title": "Джизак",
+     "names": {
+      "ru": "Джизак",
+      "uz": "Jizzax",
+      "en": "Jizzakh"
+     },
+     "arrival": "01:08",
+     "departure": "01:18",
+     "stop": 10,
+     "offset": 1
+    },
+    {
+     "code": "2900700",
+     "title": "Самарканд",
+     "names": {
+      "ru": "Самарканд",
+      "uz": "Samarqand",
+      "en": "Samarkand"
+     },
+     "arrival": "02:35",
+     "departure": "02:58",
+     "stop": 23,
+     "offset": 1
+    },
+    {
+     "code": "2900260",
+     "title": "Каттакурган-Пасс.",
+     "names": {
+      "ru": "Каттакурган-Пасс.",
+      "uz": "Kattaqo'rg'on",
+      "en": "Kattakurgan"
+     },
+     "arrival": "04:03",
+     "departure": "04:05",
+     "stop": 2,
+     "offset": 1
+    },
+    {
+     "code": "2900814",
+     "title": "Зиевуддин",
+     "names": {
+      "ru": "Зиевуддин",
+      "uz": "Ziyovuddin",
+      "en": "Ziyovuddin"
+     },
+     "arrival": "04:43",
+     "departure": "04:45",
+     "stop": 2,
+     "offset": 1
+    },
+    {
+     "code": "2900930",
+     "title": "Навои",
+     "names": {
+      "ru": "Навои",
+      "uz": "Navoiy",
+      "en": "Navoi"
+     },
+     "arrival": "05:02",
+     "departure": "05:06",
+     "stop": 4,
+     "offset": 1
+    },
+    {
+     "code": "2900824",
+     "title": "Кызылтепа",
+     "names": {
+      "ru": "Кызылтепа",
+      "uz": "Qiziltepa",
+      "en": "Kyzyltepa"
+     },
+     "arrival": "05:35",
+     "departure": "05:38",
+     "stop": 3,
+     "offset": 1
+    },
+    {
+     "code": "2900800",
+     "title": "Бухара 1",
+     "names": {
+      "ru": "Бухара 1",
+      "uz": "Buxoro 1",
+      "en": "Bukhara 1"
+     },
+     "arrival": "06:08",
+     "departure": "07:00",
+     "stop": 52,
+     "offset": 1
+    },
+    {
+     "code": "2900828",
+     "title": "Якатут",
+     "names": {
+      "ru": "Якатут",
+      "uz": "Yakkatut",
+      "en": "Yakkatut"
+     },
+     "arrival": "07:43",
+     "departure": "07:46",
+     "stop": 3,
+     "offset": 1
+    },
+    {
+     "code": "2900829",
+     "title": "Каракуль",
+     "names": {
+      "ru": "Каракуль",
+      "uz": "Qorako'l",
+      "en": "Karakul"
+     },
+     "arrival": "08:08",
+     "departure": "08:12",
+     "stop": 4,
+     "offset": 1
+    },
+    {
+     "code": "2900831",
+     "title": "Алат",
+     "names": {
+      "ru": "Алат",
+      "uz": "Olot",
+      "en": "Olot"
+     },
+     "arrival": "08:27",
+     "departure": null,
+     "stop": null,
+     "offset": 1
+    }
+   ],
+   "cut_before": 0,
+   "cut_after": 0,
+   "signature": [
+    [
+     "2900002",
+     null,
+     "22:42"
+    ],
+    [
+     "2900850",
+     "23:54",
+     "23:57"
+    ],
+    [
+     "2900720",
+     "01:08",
+     "01:18"
+    ],
+    [
+     "2900700",
+     "02:35",
+     "02:58"
+    ],
+    [
+     "2900260",
+     "04:03",
+     "04:05"
+    ],
+    [
+     "2900814",
+     "04:43",
+     "04:45"
+    ],
+    [
+     "2900930",
+     "05:02",
+     "05:06"
+    ],
+    [
+     "2900824",
+     "05:35",
+     "05:38"
+    ],
+    [
+     "2900800",
+     "06:08",
+     "07:00"
+    ],
+    [
+     "2900828",
+     "07:43",
+     "07:46"
+    ],
+    [
+     "2900829",
+     "08:08",
+     "08:12"
+    ],
+    [
+     "2900831",
+     "08:27",
+     null
+    ]
+   ]
   }
  ],
  "076": [
+  {
+   "number": "076Ф",
+   "stops": [
+    {
+     "code": "2900002",
+     "title": "Ташкент-Южный",
+     "names": {
+      "ru": "Ташкент-Южный",
+      "uz": "Toshkent-Janubiy",
+      "en": "Tashkent-South"
+     },
+     "arrival": null,
+     "departure": "22:41",
+     "stop": null,
+     "offset": 0
+    },
+    {
+     "code": "2900850",
+     "title": "Гулистан",
+     "names": {
+      "ru": "Гулистан",
+      "uz": "Guliston",
+      "en": "Gulistan"
+     },
+     "arrival": "23:54",
+     "departure": "23:57",
+     "stop": 3,
+     "offset": 0
+    },
+    {
+     "code": "2900720",
+     "title": "Джизак",
+     "names": {
+      "ru": "Джизак",
+      "uz": "Jizzax",
+      "en": "Jizzakh"
+     },
+     "arrival": "01:08",
+     "departure": "01:18",
+     "stop": 10,
+     "offset": 1
+    },
+    {
+     "code": "2900700",
+     "title": "Самарканд",
+     "names": {
+      "ru": "Самарканд",
+      "uz": "Samarqand",
+      "en": "Samarkand"
+     },
+     "arrival": "02:35",
+     "departure": "02:58",
+     "stop": 23,
+     "offset": 1
+    },
+    {
+     "code": "2900260",
+     "title": "Каттакурган-Пасс.",
+     "names": {
+      "ru": "Каттакурган-Пасс.",
+      "uz": "Kattaqo'rg'on",
+      "en": "Kattakurgan"
+     },
+     "arrival": "04:03",
+     "departure": "04:05",
+     "stop": 2,
+     "offset": 1
+    },
+    {
+     "code": "2900930",
+     "title": "Навои",
+     "names": {
+      "ru": "Навои",
+      "uz": "Navoiy",
+      "en": "Navoi"
+     },
+     "arrival": "05:02",
+     "departure": "05:06",
+     "stop": 4,
+     "offset": 1
+    },
+    {
+     "code": "2900824",
+     "title": "Кызылтепа",
+     "names": {
+      "ru": "Кызылтепа",
+      "uz": "Qiziltepa",
+      "en": "Kyzyltepa"
+     },
+     "arrival": "05:35",
+     "departure": "05:38",
+     "stop": 3,
+     "offset": 1
+    },
+    {
+     "code": "2900800",
+     "title": "Бухара 1",
+     "names": {
+      "ru": "Бухара 1",
+      "uz": "Buxoro 1",
+      "en": "Bukhara 1"
+     },
+     "arrival": "06:08",
+     "departure": "06:32",
+     "stop": 24,
+     "offset": 1
+    },
+    {
+     "code": "2900845",
+     "title": "Хазарасп",
+     "names": {
+      "ru": "Хазарасп",
+      "uz": "Hazorasp",
+      "en": "Khazarasp"
+     },
+     "arrival": "11:38",
+     "departure": "11:48",
+     "stop": 10,
+     "offset": 1
+    },
+    {
+     "code": "2900790",
+     "title": "Ургенч",
+     "names": {
+      "ru": "Ургенч",
+      "uz": "Urganch",
+      "en": "Urgench"
+     },
+     "arrival": "12:45",
+     "departure": "12:55",
+     "stop": 10,
+     "offset": 1
+    },
+    {
+     "code": "2900172",
+     "title": "Хива",
+     "names": {
+      "ru": "Хива",
+      "uz": "Xiva",
+      "en": "Khiva"
+     },
+     "arrival": "13:25",
+     "departure": null,
+     "stop": null,
+     "offset": 1
+    }
+   ],
+   "cut_before": 0,
+   "cut_after": 0,
+   "signature": [
+    [
+     "2900002",
+     null,
+     "22:41"
+    ],
+    [
+     "2900850",
+     "23:54",
+     "23:57"
+    ],
+    [
+     "2900720",
+     "01:08",
+     "01:18"
+    ],
+    [
+     "2900700",
+     "02:35",
+     "02:58"
+    ],
+    [
+     "2900260",
+     "04:03",
+     "04:05"
+    ],
+    [
+     "2900930",
+     "05:02",
+     "05:06"
+    ],
+    [
+     "2900824",
+     "05:35",
+     "05:38"
+    ],
+    [
+     "2900800",
+     "06:08",
+     "06:32"
+    ],
+    [
+     "2900845",
+     "11:38",
+     "11:48"
+    ],
+    [
+     "2900790",
+     "12:45",
+     "12:55"
+    ],
+    [
+     "2900172",
+     "13:25",
+     null
+    ]
+   ]
+  },
   {
    "number": "076Ф",
    "stops": [
@@ -2372,7 +3893,7 @@
      "arrival": "01:01",
      "departure": "01:04",
      "stop": 3,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900700",
@@ -2385,7 +3906,7 @@
      "arrival": "02:21",
      "departure": "03:00",
      "stop": 39,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900260",
@@ -2398,7 +3919,7 @@
      "arrival": "04:00",
      "departure": "04:02",
      "stop": 2,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900812",
@@ -2411,7 +3932,7 @@
      "arrival": "04:20",
      "departure": "04:34",
      "stop": 14,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900814",
@@ -2424,7 +3945,7 @@
      "arrival": "04:53",
      "departure": "04:55",
      "stop": 2,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900930",
@@ -2437,7 +3958,7 @@
      "arrival": "05:12",
      "departure": "05:17",
      "stop": 5,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900824",
@@ -2450,7 +3971,7 @@
      "arrival": "05:49",
      "departure": "05:54",
      "stop": 5,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900800",
@@ -2463,7 +3984,7 @@
      "arrival": "06:28",
      "departure": "06:48",
      "stop": 20,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900845",
@@ -2476,7 +3997,7 @@
      "arrival": "12:01",
      "departure": "12:06",
      "stop": 5,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900790",
@@ -2489,7 +4010,7 @@
      "arrival": "12:46",
      "departure": "12:56",
      "stop": 10,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900172",
@@ -2502,7 +4023,7 @@
      "arrival": "13:26",
      "departure": null,
      "stop": null,
-     "offset": 2
+     "offset": 1
     }
    ],
    "cut_before": 0,
@@ -2571,6 +4092,213 @@
     [
      "2900172",
      "13:26",
+     null
+    ]
+   ]
+  },
+  {
+   "number": "076Ж",
+   "stops": [
+    {
+     "code": "2900172",
+     "title": "Хива",
+     "names": {
+      "ru": "Хива",
+      "uz": "Xiva",
+      "en": "Khiva"
+     },
+     "arrival": null,
+     "departure": "15:44",
+     "stop": null,
+     "offset": 0
+    },
+    {
+     "code": "2900790",
+     "title": "Ургенч",
+     "names": {
+      "ru": "Ургенч",
+      "uz": "Urganch",
+      "en": "Urgench"
+     },
+     "arrival": "16:15",
+     "departure": "16:35",
+     "stop": 20,
+     "offset": 0
+    },
+    {
+     "code": "2900845",
+     "title": "Хазарасп",
+     "names": {
+      "ru": "Хазарасп",
+      "uz": "Hazorasp",
+      "en": "Khazarasp"
+     },
+     "arrival": "17:17",
+     "departure": "17:22",
+     "stop": 5,
+     "offset": 0
+    },
+    {
+     "code": "2900800",
+     "title": "Бухара 1",
+     "names": {
+      "ru": "Бухара 1",
+      "uz": "Buxoro 1",
+      "en": "Bukhara 1"
+     },
+     "arrival": "22:08",
+     "departure": "22:32",
+     "stop": 24,
+     "offset": 0
+    },
+    {
+     "code": "2900824",
+     "title": "Кызылтепа",
+     "names": {
+      "ru": "Кызылтепа",
+      "uz": "Qiziltepa",
+      "en": "Kyzyltepa"
+     },
+     "arrival": "23:03",
+     "departure": "23:08",
+     "stop": 5,
+     "offset": 0
+    },
+    {
+     "code": "2900930",
+     "title": "Навои",
+     "names": {
+      "ru": "Навои",
+      "uz": "Navoiy",
+      "en": "Navoi"
+     },
+     "arrival": "23:38",
+     "departure": "23:44",
+     "stop": 6,
+     "offset": 0
+    },
+    {
+     "code": "2900260",
+     "title": "Каттакурган-Пасс.",
+     "names": {
+      "ru": "Каттакурган-Пасс.",
+      "uz": "Kattaqo'rg'on",
+      "en": "Kattakurgan"
+     },
+     "arrival": "00:42",
+     "departure": "00:45",
+     "stop": 3,
+     "offset": 1
+    },
+    {
+     "code": "2900700",
+     "title": "Самарканд",
+     "names": {
+      "ru": "Самарканд",
+      "uz": "Samarqand",
+      "en": "Samarkand"
+     },
+     "arrival": "01:40",
+     "departure": "02:00",
+     "stop": 20,
+     "offset": 1
+    },
+    {
+     "code": "2900720",
+     "title": "Джизак",
+     "names": {
+      "ru": "Джизак",
+      "uz": "Jizzax",
+      "en": "Jizzakh"
+     },
+     "arrival": "03:19",
+     "departure": "03:23",
+     "stop": 4,
+     "offset": 1
+    },
+    {
+     "code": "2900850",
+     "title": "Гулистан",
+     "names": {
+      "ru": "Гулистан",
+      "uz": "Guliston",
+      "en": "Gulistan"
+     },
+     "arrival": "04:36",
+     "departure": "04:38",
+     "stop": 2,
+     "offset": 1
+    },
+    {
+     "code": "2900002",
+     "title": "Ташкент-Южный",
+     "names": {
+      "ru": "Ташкент-Южный",
+      "uz": "Toshkent-Janubiy",
+      "en": "Tashkent-South"
+     },
+     "arrival": "05:54",
+     "departure": null,
+     "stop": null,
+     "offset": 1
+    }
+   ],
+   "cut_before": 0,
+   "cut_after": 0,
+   "signature": [
+    [
+     "2900172",
+     null,
+     "15:44"
+    ],
+    [
+     "2900790",
+     "16:15",
+     "16:35"
+    ],
+    [
+     "2900845",
+     "17:17",
+     "17:22"
+    ],
+    [
+     "2900800",
+     "22:08",
+     "22:32"
+    ],
+    [
+     "2900824",
+     "23:03",
+     "23:08"
+    ],
+    [
+     "2900930",
+     "23:38",
+     "23:44"
+    ],
+    [
+     "2900260",
+     "00:42",
+     "00:45"
+    ],
+    [
+     "2900700",
+     "01:40",
+     "02:00"
+    ],
+    [
+     "2900720",
+     "03:19",
+     "03:23"
+    ],
+    [
+     "2900850",
+     "04:36",
+     "04:38"
+    ],
+    [
+     "2900002",
+     "05:54",
      null
     ]
    ]
@@ -3080,7 +4808,7 @@
      "arrival": "01:09",
      "departure": "01:22",
      "stop": 13,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900750",
@@ -3093,7 +4821,7 @@
      "arrival": "03:34",
      "departure": "03:54",
      "stop": 20,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900855",
@@ -3106,7 +4834,7 @@
      "arrival": "05:30",
      "departure": "05:34",
      "stop": 4,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900871",
@@ -3119,7 +4847,7 @@
      "arrival": "07:58",
      "departure": "08:03",
      "stop": 5,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900872",
@@ -3132,7 +4860,7 @@
      "arrival": "08:29",
      "departure": "08:39",
      "stop": 10,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900874",
@@ -3145,7 +4873,7 @@
      "arrival": "09:20",
      "departure": "09:23",
      "stop": 3,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900864",
@@ -3158,7 +4886,7 @@
      "arrival": "09:53",
      "departure": "10:13",
      "stop": 20,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900863",
@@ -3171,7 +4899,7 @@
      "arrival": "10:25",
      "departure": "10:27",
      "stop": 2,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900862",
@@ -3184,7 +4912,7 @@
      "arrival": "10:49",
      "departure": "10:52",
      "stop": 3,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900255",
@@ -3197,7 +4925,7 @@
      "arrival": "11:17",
      "departure": null,
      "stop": null,
-     "offset": 2
+     "offset": 1
     }
    ],
    "cut_before": 0,
@@ -3321,6 +5049,249 @@
       "en": "Kumkurgan"
      },
      "arrival": "20:19",
+     "departure": "20:55",
+     "stop": 36,
+     "offset": 0
+    },
+    {
+     "code": "2900874",
+     "title": "Тангимуш",
+     "names": {
+      "ru": "Тангимуш",
+      "uz": "Tangimush",
+      "en": "Tangimush"
+     },
+     "arrival": "21:25",
+     "departure": "21:28",
+     "stop": 3,
+     "offset": 0
+    },
+    {
+     "code": "2900872",
+     "title": "Бойсун",
+     "names": {
+      "ru": "Бойсун",
+      "uz": "Boysun",
+      "en": "Boysun"
+     },
+     "arrival": "22:10",
+     "departure": "22:19",
+     "stop": 9,
+     "offset": 0
+    },
+    {
+     "code": "2900871",
+     "title": "Дарбанд",
+     "names": {
+      "ru": "Дарбанд",
+      "uz": "Darband",
+      "en": "Darband"
+     },
+     "arrival": "22:45",
+     "departure": "22:50",
+     "stop": 5,
+     "offset": 0
+    },
+    {
+     "code": "2900855",
+     "title": "Дехконобод",
+     "names": {
+      "ru": "Дехконобод",
+      "uz": "Dehqonobod",
+      "en": "Dehkanabad"
+     },
+     "arrival": "01:16",
+     "departure": "01:19",
+     "stop": 3,
+     "offset": 1
+    },
+    {
+     "code": "2900750",
+     "title": "Карши",
+     "names": {
+      "ru": "Карши",
+      "uz": "Qarshi",
+      "en": "Karshi"
+     },
+     "arrival": "02:46",
+     "departure": "03:12",
+     "stop": 26,
+     "offset": 1
+    },
+    {
+     "code": "2900700",
+     "title": "Самарканд",
+     "names": {
+      "ru": "Самарканд",
+      "uz": "Samarqand",
+      "en": "Samarkand"
+     },
+     "arrival": "05:00",
+     "departure": "05:29",
+     "stop": 29,
+     "offset": 1
+    },
+    {
+     "code": "2900720",
+     "title": "Джизак",
+     "names": {
+      "ru": "Джизак",
+      "uz": "Jizzax",
+      "en": "Jizzakh"
+     },
+     "arrival": "06:48",
+     "departure": "06:51",
+     "stop": 3,
+     "offset": 1
+    },
+    {
+     "code": "2900850",
+     "title": "Гулистан",
+     "names": {
+      "ru": "Гулистан",
+      "uz": "Guliston",
+      "en": "Gulistan"
+     },
+     "arrival": "08:21",
+     "departure": "08:24",
+     "stop": 3,
+     "offset": 1
+    },
+    {
+     "code": "2900002",
+     "title": "Ташкент-Южный",
+     "names": {
+      "ru": "Ташкент-Южный",
+      "uz": "Toshkent-Janubiy",
+      "en": "Tashkent-South"
+     },
+     "arrival": "09:40",
+     "departure": null,
+     "stop": null,
+     "offset": 1
+    }
+   ],
+   "cut_before": 0,
+   "cut_after": 0,
+   "signature": [
+    [
+     "2900255",
+     null,
+     "19:14"
+    ],
+    [
+     "2900862",
+     "19:39",
+     "19:42"
+    ],
+    [
+     "2900863",
+     "20:05",
+     "20:07"
+    ],
+    [
+     "2900864",
+     "20:19",
+     "20:55"
+    ],
+    [
+     "2900874",
+     "21:25",
+     "21:28"
+    ],
+    [
+     "2900872",
+     "22:10",
+     "22:19"
+    ],
+    [
+     "2900871",
+     "22:45",
+     "22:50"
+    ],
+    [
+     "2900855",
+     "01:16",
+     "01:19"
+    ],
+    [
+     "2900750",
+     "02:46",
+     "03:12"
+    ],
+    [
+     "2900700",
+     "05:00",
+     "05:29"
+    ],
+    [
+     "2900720",
+     "06:48",
+     "06:51"
+    ],
+    [
+     "2900850",
+     "08:21",
+     "08:24"
+    ],
+    [
+     "2900002",
+     "09:40",
+     null
+    ]
+   ]
+  },
+  {
+   "number": "080Ь",
+   "stops": [
+    {
+     "code": "2900255",
+     "title": "Термез",
+     "names": {
+      "ru": "Термез",
+      "uz": "Termiz",
+      "en": "Termez"
+     },
+     "arrival": null,
+     "departure": "19:14",
+     "stop": null,
+     "offset": 0
+    },
+    {
+     "code": "2900862",
+     "title": "Джаркурган",
+     "names": {
+      "ru": "Джаркурган",
+      "uz": "Jarqo'rg'on",
+      "en": "Jarkurgan"
+     },
+     "arrival": "19:39",
+     "departure": "19:42",
+     "stop": 3,
+     "offset": 0
+    },
+    {
+     "code": "2900863",
+     "title": "Сурханы",
+     "names": {
+      "ru": "Сурханы",
+      "uz": "Surxon",
+      "en": "Surkhon"
+     },
+     "arrival": "20:05",
+     "departure": "20:07",
+     "stop": 2,
+     "offset": 0
+    },
+    {
+     "code": "2900864",
+     "title": "Кумкурган",
+     "names": {
+      "ru": "Кумкурган",
+      "uz": "Qumqo'rg'on",
+      "en": "Kumkurgan"
+     },
+     "arrival": "20:19",
      "departure": "20:47",
      "stop": 28,
      "offset": 0
@@ -3375,7 +5346,7 @@
      "arrival": "01:16",
      "departure": "01:19",
      "stop": 3,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900750",
@@ -3388,7 +5359,7 @@
      "arrival": "02:48",
      "departure": "03:08",
      "stop": 20,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900700",
@@ -3401,7 +5372,7 @@
      "arrival": "04:56",
      "departure": "05:29",
      "stop": 33,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900720",
@@ -3414,7 +5385,7 @@
      "arrival": "06:48",
      "departure": "06:51",
      "stop": 3,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900850",
@@ -3427,7 +5398,7 @@
      "arrival": "08:21",
      "departure": "08:24",
      "stop": 3,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900002",
@@ -3440,7 +5411,7 @@
      "arrival": "09:40",
      "departure": null,
      "stop": null,
-     "offset": 2
+     "offset": 1
     }
    ],
    "cut_before": 0,
@@ -3568,7 +5539,7 @@
      "arrival": "01:09",
      "departure": "01:22",
      "stop": 13,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900750",
@@ -3581,7 +5552,7 @@
      "arrival": "03:34",
      "departure": "03:54",
      "stop": 20,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900855",
@@ -3594,7 +5565,7 @@
      "arrival": "05:30",
      "departure": "05:34",
      "stop": 4,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900871",
@@ -3607,7 +5578,7 @@
      "arrival": "07:58",
      "departure": "08:03",
      "stop": 5,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900872",
@@ -3620,7 +5591,7 @@
      "arrival": "08:29",
      "departure": "08:39",
      "stop": 10,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900874",
@@ -3633,7 +5604,7 @@
      "arrival": "09:20",
      "departure": "09:23",
      "stop": 3,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900864",
@@ -3646,7 +5617,7 @@
      "arrival": "09:53",
      "departure": "10:24",
      "stop": 31,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900866",
@@ -3659,7 +5630,7 @@
      "arrival": "10:48",
      "departure": "10:51",
      "stop": 3,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900780",
@@ -3672,7 +5643,7 @@
      "arrival": "11:08",
      "departure": "11:22",
      "stop": 14,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900868",
@@ -3685,7 +5656,7 @@
      "arrival": "11:40",
      "departure": null,
      "stop": null,
-     "offset": 2
+     "offset": 1
     }
    ],
    "cut_before": 0,
@@ -4106,7 +6077,7 @@
      "arrival": "01:16",
      "departure": "01:19",
      "stop": 3,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900750",
@@ -4119,7 +6090,7 @@
      "arrival": "02:48",
      "departure": "03:08",
      "stop": 20,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900700",
@@ -4132,7 +6103,7 @@
      "arrival": "04:56",
      "departure": "05:29",
      "stop": 33,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900720",
@@ -4145,7 +6116,7 @@
      "arrival": "06:48",
      "departure": "06:51",
      "stop": 3,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900850",
@@ -4158,7 +6129,7 @@
      "arrival": "08:21",
      "departure": "08:24",
      "stop": 3,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900002",
@@ -4171,7 +6142,7 @@
      "arrival": "09:40",
      "departure": null,
      "stop": null,
-     "offset": 2
+     "offset": 1
     }
    ],
    "cut_before": 0,
@@ -4225,6 +6196,249 @@
     [
      "2900700",
      "04:56",
+     "05:29"
+    ],
+    [
+     "2900720",
+     "06:48",
+     "06:51"
+    ],
+    [
+     "2900850",
+     "08:21",
+     "08:24"
+    ],
+    [
+     "2900002",
+     "09:40",
+     null
+    ]
+   ]
+  },
+  {
+   "number": "082Г",
+   "stops": [
+    {
+     "code": "2900868",
+     "title": "Сарыасия",
+     "names": {
+      "ru": "Сарыасия",
+      "uz": "Sariosiyo",
+      "en": "Sariosiyo"
+     },
+     "arrival": null,
+     "departure": "18:39",
+     "stop": null,
+     "offset": 0
+    },
+    {
+     "code": "2900780",
+     "title": "Денау",
+     "names": {
+      "ru": "Денау",
+      "uz": "Denov",
+      "en": "Denau"
+     },
+     "arrival": "18:57",
+     "departure": "19:07",
+     "stop": 10,
+     "offset": 0
+    },
+    {
+     "code": "2900866",
+     "title": "Шурчи",
+     "names": {
+      "ru": "Шурчи",
+      "uz": "Sho'rchi",
+      "en": "Shurchi"
+     },
+     "arrival": "19:33",
+     "departure": "19:36",
+     "stop": 3,
+     "offset": 0
+    },
+    {
+     "code": "2900864",
+     "title": "Кумкурган",
+     "names": {
+      "ru": "Кумкурган",
+      "uz": "Qumqo'rg'on",
+      "en": "Kumkurgan"
+     },
+     "arrival": "20:00",
+     "departure": "20:55",
+     "stop": 55,
+     "offset": 0
+    },
+    {
+     "code": "2900874",
+     "title": "Тангимуш",
+     "names": {
+      "ru": "Тангимуш",
+      "uz": "Tangimush",
+      "en": "Tangimush"
+     },
+     "arrival": "21:25",
+     "departure": "21:28",
+     "stop": 3,
+     "offset": 0
+    },
+    {
+     "code": "2900872",
+     "title": "Бойсун",
+     "names": {
+      "ru": "Бойсун",
+      "uz": "Boysun",
+      "en": "Boysun"
+     },
+     "arrival": "22:10",
+     "departure": "22:19",
+     "stop": 9,
+     "offset": 0
+    },
+    {
+     "code": "2900871",
+     "title": "Дарбанд",
+     "names": {
+      "ru": "Дарбанд",
+      "uz": "Darband",
+      "en": "Darband"
+     },
+     "arrival": "22:45",
+     "departure": "22:50",
+     "stop": 5,
+     "offset": 0
+    },
+    {
+     "code": "2900855",
+     "title": "Дехконобод",
+     "names": {
+      "ru": "Дехконобод",
+      "uz": "Dehqonobod",
+      "en": "Dehkanabad"
+     },
+     "arrival": "01:16",
+     "departure": "01:19",
+     "stop": 3,
+     "offset": 1
+    },
+    {
+     "code": "2900750",
+     "title": "Карши",
+     "names": {
+      "ru": "Карши",
+      "uz": "Qarshi",
+      "en": "Karshi"
+     },
+     "arrival": "02:46",
+     "departure": "03:12",
+     "stop": 26,
+     "offset": 1
+    },
+    {
+     "code": "2900700",
+     "title": "Самарканд",
+     "names": {
+      "ru": "Самарканд",
+      "uz": "Samarqand",
+      "en": "Samarkand"
+     },
+     "arrival": "05:00",
+     "departure": "05:29",
+     "stop": 29,
+     "offset": 1
+    },
+    {
+     "code": "2900720",
+     "title": "Джизак",
+     "names": {
+      "ru": "Джизак",
+      "uz": "Jizzax",
+      "en": "Jizzakh"
+     },
+     "arrival": "06:48",
+     "departure": "06:51",
+     "stop": 3,
+     "offset": 1
+    },
+    {
+     "code": "2900850",
+     "title": "Гулистан",
+     "names": {
+      "ru": "Гулистан",
+      "uz": "Guliston",
+      "en": "Gulistan"
+     },
+     "arrival": "08:21",
+     "departure": "08:24",
+     "stop": 3,
+     "offset": 1
+    },
+    {
+     "code": "2900002",
+     "title": "Ташкент-Южный",
+     "names": {
+      "ru": "Ташкент-Южный",
+      "uz": "Toshkent-Janubiy",
+      "en": "Tashkent-South"
+     },
+     "arrival": "09:40",
+     "departure": null,
+     "stop": null,
+     "offset": 1
+    }
+   ],
+   "cut_before": 0,
+   "cut_after": 0,
+   "signature": [
+    [
+     "2900868",
+     null,
+     "18:39"
+    ],
+    [
+     "2900780",
+     "18:57",
+     "19:07"
+    ],
+    [
+     "2900866",
+     "19:33",
+     "19:36"
+    ],
+    [
+     "2900864",
+     "20:00",
+     "20:55"
+    ],
+    [
+     "2900874",
+     "21:25",
+     "21:28"
+    ],
+    [
+     "2900872",
+     "22:10",
+     "22:19"
+    ],
+    [
+     "2900871",
+     "22:45",
+     "22:50"
+    ],
+    [
+     "2900855",
+     "01:16",
+     "01:19"
+    ],
+    [
+     "2900750",
+     "02:46",
+     "03:12"
+    ],
+    [
+     "2900700",
+     "05:00",
      "05:29"
     ],
     [
@@ -4444,7 +6658,7 @@
      "arrival": "00:29",
      "departure": null,
      "stop": null,
-     "offset": 2
+     "offset": 1
     }
    ],
    "cut_before": 0,
@@ -4484,6 +6698,177 @@
   }
  ],
  "093": [
+  {
+   "number": "093Ф",
+   "stops": [
+    {
+     "code": "2900680",
+     "title": "Андижан 1",
+     "names": {
+      "ru": "Андижан 1",
+      "uz": "Andijon 1",
+      "en": "Andijan 1"
+     },
+     "arrival": null,
+     "departure": "17:35",
+     "stop": null,
+     "offset": 0
+    },
+    {
+     "code": "2900342",
+     "title": "151 км",
+     "names": {
+      "ru": "151 км",
+      "uz": "151 km",
+      "en": "151 km"
+     },
+     "arrival": "18:40",
+     "departure": "18:42",
+     "stop": 2,
+     "offset": 0
+    },
+    {
+     "code": "2900688",
+     "title": "Чартак",
+     "names": {
+      "ru": "Чартак",
+      "uz": "Chortoq",
+      "en": "Chartak"
+     },
+     "arrival": "19:16",
+     "departure": "19:18",
+     "stop": 2,
+     "offset": 0
+    },
+    {
+     "code": "2900940",
+     "title": "Наманган",
+     "names": {
+      "ru": "Наманган",
+      "uz": "Namangan",
+      "en": "Namangan"
+     },
+     "arrival": "19:45",
+     "departure": "19:50",
+     "stop": 5,
+     "offset": 0
+    },
+    {
+     "code": "2900692",
+     "title": "Чуст",
+     "names": {
+      "ru": "Чуст",
+      "uz": "Chust",
+      "en": "Chust"
+     },
+     "arrival": "20:23",
+     "departure": "20:26",
+     "stop": 3,
+     "offset": 0
+    },
+    {
+     "code": "2900693",
+     "title": "Пап",
+     "names": {
+      "ru": "Пап",
+      "uz": "Pop",
+      "en": "Pop"
+     },
+     "arrival": "20:41",
+     "departure": "20:44",
+     "stop": 3,
+     "offset": 0
+    },
+    {
+     "code": "2901309",
+     "title": "Кошминор",
+     "names": {
+      "ru": "Кошминор",
+      "uz": "Koshminor",
+      "en": "Koshminor"
+     },
+     "arrival": "21:02",
+     "departure": "21:11",
+     "stop": 9,
+     "offset": 0
+    },
+    {
+     "code": "2900679",
+     "title": "Ангрен",
+     "names": {
+      "ru": "Ангрен",
+      "uz": "Angren",
+      "en": "Angren"
+     },
+     "arrival": "22:58",
+     "departure": "23:00",
+     "stop": 2,
+     "offset": 0
+    },
+    {
+     "code": "2900001",
+     "title": "Ташкент-Центральный",
+     "names": {
+      "ru": "Ташкент-Центральный",
+      "uz": "Toshkent-Markaziy",
+      "en": "Tashkent-Central"
+     },
+     "arrival": "00:24",
+     "departure": null,
+     "stop": null,
+     "offset": 1
+    }
+   ],
+   "cut_before": 0,
+   "cut_after": 0,
+   "signature": [
+    [
+     "2900680",
+     null,
+     "17:35"
+    ],
+    [
+     "2900342",
+     "18:40",
+     "18:42"
+    ],
+    [
+     "2900688",
+     "19:16",
+     "19:18"
+    ],
+    [
+     "2900940",
+     "19:45",
+     "19:50"
+    ],
+    [
+     "2900692",
+     "20:23",
+     "20:26"
+    ],
+    [
+     "2900693",
+     "20:41",
+     "20:44"
+    ],
+    [
+     "2901309",
+     "21:02",
+     "21:11"
+    ],
+    [
+     "2900679",
+     "22:58",
+     "23:00"
+    ],
+    [
+     "2900001",
+     "00:24",
+     null
+    ]
+   ]
+  },
   {
    "number": "093Ф",
    "stops": [
@@ -4737,6 +7122,159 @@
      null
     ]
    ]
+  },
+  {
+   "number": "094Ф",
+   "stops": [
+    {
+     "code": "2900001",
+     "title": "Ташкент-Центральный",
+     "names": {
+      "ru": "Ташкент-Центральный",
+      "uz": "Toshkent-Markaziy",
+      "en": "Tashkent-Central"
+     },
+     "arrival": null,
+     "departure": "08:10",
+     "stop": null,
+     "offset": 0
+    },
+    {
+     "code": "2900679",
+     "title": "Ангрен",
+     "names": {
+      "ru": "Ангрен",
+      "uz": "Angren",
+      "en": "Angren"
+     },
+     "arrival": "09:34",
+     "departure": "09:36",
+     "stop": 2,
+     "offset": 0
+    },
+    {
+     "code": "2900693",
+     "title": "Пап",
+     "names": {
+      "ru": "Пап",
+      "uz": "Pop",
+      "en": "Pop"
+     },
+     "arrival": "11:54",
+     "departure": "11:58",
+     "stop": 4,
+     "offset": 0
+    },
+    {
+     "code": "2900692",
+     "title": "Чуст",
+     "names": {
+      "ru": "Чуст",
+      "uz": "Chust",
+      "en": "Chust"
+     },
+     "arrival": "12:13",
+     "departure": "12:16",
+     "stop": 3,
+     "offset": 0
+    },
+    {
+     "code": "2900940",
+     "title": "Наманган",
+     "names": {
+      "ru": "Наманган",
+      "uz": "Namangan",
+      "en": "Namangan"
+     },
+     "arrival": "12:49",
+     "departure": "12:54",
+     "stop": 5,
+     "offset": 0
+    },
+    {
+     "code": "2900688",
+     "title": "Чартак",
+     "names": {
+      "ru": "Чартак",
+      "uz": "Chortoq",
+      "en": "Chartak"
+     },
+     "arrival": "13:21",
+     "departure": "13:24",
+     "stop": 3,
+     "offset": 0
+    },
+    {
+     "code": "2900342",
+     "title": "151 км",
+     "names": {
+      "ru": "151 км",
+      "uz": "151 km",
+      "en": "151 km"
+     },
+     "arrival": "13:58",
+     "departure": "14:00",
+     "stop": 2,
+     "offset": 0
+    },
+    {
+     "code": "2900680",
+     "title": "Андижан 1",
+     "names": {
+      "ru": "Андижан 1",
+      "uz": "Andijon 1",
+      "en": "Andijan 1"
+     },
+     "arrival": "15:05",
+     "departure": null,
+     "stop": null,
+     "offset": 0
+    }
+   ],
+   "cut_before": 0,
+   "cut_after": 0,
+   "signature": [
+    [
+     "2900001",
+     null,
+     "08:10"
+    ],
+    [
+     "2900679",
+     "09:34",
+     "09:36"
+    ],
+    [
+     "2900693",
+     "11:54",
+     "11:58"
+    ],
+    [
+     "2900692",
+     "12:13",
+     "12:16"
+    ],
+    [
+     "2900940",
+     "12:49",
+     "12:54"
+    ],
+    [
+     "2900688",
+     "13:21",
+     "13:24"
+    ],
+    [
+     "2900342",
+     "13:58",
+     "14:00"
+    ],
+    [
+     "2900680",
+     "15:05",
+     null
+    ]
+   ]
   }
  ],
  "095": [
@@ -4874,6 +7412,177 @@
      null
     ]
    ]
+  },
+  {
+   "number": "095Ф",
+   "stops": [
+    {
+     "code": "2900680",
+     "title": "Андижан 1",
+     "names": {
+      "ru": "Андижан 1",
+      "uz": "Andijon 1",
+      "en": "Andijan 1"
+     },
+     "arrival": null,
+     "departure": "17:35",
+     "stop": null,
+     "offset": 0
+    },
+    {
+     "code": "2900342",
+     "title": "151 км",
+     "names": {
+      "ru": "151 км",
+      "uz": "151 km",
+      "en": "151 km"
+     },
+     "arrival": "18:40",
+     "departure": "18:42",
+     "stop": 2,
+     "offset": 0
+    },
+    {
+     "code": "2900688",
+     "title": "Чартак",
+     "names": {
+      "ru": "Чартак",
+      "uz": "Chortoq",
+      "en": "Chartak"
+     },
+     "arrival": "19:16",
+     "departure": "19:18",
+     "stop": 2,
+     "offset": 0
+    },
+    {
+     "code": "2900940",
+     "title": "Наманган",
+     "names": {
+      "ru": "Наманган",
+      "uz": "Namangan",
+      "en": "Namangan"
+     },
+     "arrival": "19:45",
+     "departure": "19:50",
+     "stop": 5,
+     "offset": 0
+    },
+    {
+     "code": "2900692",
+     "title": "Чуст",
+     "names": {
+      "ru": "Чуст",
+      "uz": "Chust",
+      "en": "Chust"
+     },
+     "arrival": "20:23",
+     "departure": "20:26",
+     "stop": 3,
+     "offset": 0
+    },
+    {
+     "code": "2900693",
+     "title": "Пап",
+     "names": {
+      "ru": "Пап",
+      "uz": "Pop",
+      "en": "Pop"
+     },
+     "arrival": "20:41",
+     "departure": "20:44",
+     "stop": 3,
+     "offset": 0
+    },
+    {
+     "code": "2901309",
+     "title": "Кошминор",
+     "names": {
+      "ru": "Кошминор",
+      "uz": "Koshminor",
+      "en": "Koshminor"
+     },
+     "arrival": "21:02",
+     "departure": "21:11",
+     "stop": 9,
+     "offset": 0
+    },
+    {
+     "code": "2900679",
+     "title": "Ангрен",
+     "names": {
+      "ru": "Ангрен",
+      "uz": "Angren",
+      "en": "Angren"
+     },
+     "arrival": "22:58",
+     "departure": "23:00",
+     "stop": 2,
+     "offset": 0
+    },
+    {
+     "code": "2900001",
+     "title": "Ташкент-Центральный",
+     "names": {
+      "ru": "Ташкент-Центральный",
+      "uz": "Toshkent-Markaziy",
+      "en": "Tashkent-Central"
+     },
+     "arrival": "00:24",
+     "departure": null,
+     "stop": null,
+     "offset": 1
+    }
+   ],
+   "cut_before": 0,
+   "cut_after": 0,
+   "signature": [
+    [
+     "2900680",
+     null,
+     "17:35"
+    ],
+    [
+     "2900342",
+     "18:40",
+     "18:42"
+    ],
+    [
+     "2900688",
+     "19:16",
+     "19:18"
+    ],
+    [
+     "2900940",
+     "19:45",
+     "19:50"
+    ],
+    [
+     "2900692",
+     "20:23",
+     "20:26"
+    ],
+    [
+     "2900693",
+     "20:41",
+     "20:44"
+    ],
+    [
+     "2901309",
+     "21:02",
+     "21:11"
+    ],
+    [
+     "2900679",
+     "22:58",
+     "23:00"
+    ],
+    [
+     "2900001",
+     "00:24",
+     null
+    ]
+   ]
   }
  ],
  "096": [
@@ -5008,6 +7717,159 @@
     [
      "2900680",
      "11:30",
+     null
+    ]
+   ]
+  },
+  {
+   "number": "096Ф",
+   "stops": [
+    {
+     "code": "2900001",
+     "title": "Ташкент-Центральный",
+     "names": {
+      "ru": "Ташкент-Центральный",
+      "uz": "Toshkent-Markaziy",
+      "en": "Tashkent-Central"
+     },
+     "arrival": null,
+     "departure": "05:20",
+     "stop": null,
+     "offset": 0
+    },
+    {
+     "code": "2900679",
+     "title": "Ангрен",
+     "names": {
+      "ru": "Ангрен",
+      "uz": "Angren",
+      "en": "Angren"
+     },
+     "arrival": "06:44",
+     "departure": "06:46",
+     "stop": 2,
+     "offset": 0
+    },
+    {
+     "code": "2900693",
+     "title": "Пап",
+     "names": {
+      "ru": "Пап",
+      "uz": "Pop",
+      "en": "Pop"
+     },
+     "arrival": "08:47",
+     "departure": "08:50",
+     "stop": 3,
+     "offset": 0
+    },
+    {
+     "code": "2900692",
+     "title": "Чуст",
+     "names": {
+      "ru": "Чуст",
+      "uz": "Chust",
+      "en": "Chust"
+     },
+     "arrival": "09:05",
+     "departure": "09:08",
+     "stop": 3,
+     "offset": 0
+    },
+    {
+     "code": "2900940",
+     "title": "Наманган",
+     "names": {
+      "ru": "Наманган",
+      "uz": "Namangan",
+      "en": "Namangan"
+     },
+     "arrival": "09:41",
+     "departure": "09:46",
+     "stop": 5,
+     "offset": 0
+    },
+    {
+     "code": "2900688",
+     "title": "Чартак",
+     "names": {
+      "ru": "Чартак",
+      "uz": "Chortoq",
+      "en": "Chartak"
+     },
+     "arrival": "10:13",
+     "departure": "10:15",
+     "stop": 2,
+     "offset": 0
+    },
+    {
+     "code": "2900342",
+     "title": "151 км",
+     "names": {
+      "ru": "151 км",
+      "uz": "151 km",
+      "en": "151 km"
+     },
+     "arrival": "10:49",
+     "departure": "10:51",
+     "stop": 2,
+     "offset": 0
+    },
+    {
+     "code": "2900680",
+     "title": "Андижан 1",
+     "names": {
+      "ru": "Андижан 1",
+      "uz": "Andijon 1",
+      "en": "Andijan 1"
+     },
+     "arrival": "11:56",
+     "departure": null,
+     "stop": null,
+     "offset": 0
+    }
+   ],
+   "cut_before": 0,
+   "cut_after": 0,
+   "signature": [
+    [
+     "2900001",
+     null,
+     "05:20"
+    ],
+    [
+     "2900679",
+     "06:44",
+     "06:46"
+    ],
+    [
+     "2900693",
+     "08:47",
+     "08:50"
+    ],
+    [
+     "2900692",
+     "09:05",
+     "09:08"
+    ],
+    [
+     "2900940",
+     "09:41",
+     "09:46"
+    ],
+    [
+     "2900688",
+     "10:13",
+     "10:15"
+    ],
+    [
+     "2900342",
+     "10:49",
+     "10:51"
+    ],
+    [
+     "2900680",
+     "11:56",
      null
     ]
    ]
@@ -5642,6 +8504,213 @@
      null
     ]
    ]
+  },
+  {
+   "number": "123Ф",
+   "stops": [
+    {
+     "code": "2900885",
+     "title": "Кунград",
+     "names": {
+      "ru": "Кунград",
+      "uz": "Qo'ng'irot",
+      "en": "Kungrad"
+     },
+     "arrival": "08:41",
+     "departure": "09:11",
+     "stop": 30,
+     "offset": 2
+    },
+    {
+     "code": "2900970",
+     "title": "Нукус",
+     "names": {
+      "ru": "Нукус",
+      "uz": "Nukus",
+      "en": "Nukus"
+     },
+     "arrival": "11:15",
+     "departure": "11:40",
+     "stop": 25,
+     "offset": 2
+    },
+    {
+     "code": "2900844",
+     "title": "Шават",
+     "names": {
+      "ru": "Шават",
+      "uz": "Shovot",
+      "en": "Shovot"
+     },
+     "arrival": "14:27",
+     "departure": "14:32",
+     "stop": 5,
+     "offset": 2
+    },
+    {
+     "code": "2900790",
+     "title": "Ургенч",
+     "names": {
+      "ru": "Ургенч",
+      "uz": "Urganch",
+      "en": "Urgench"
+     },
+     "arrival": "15:06",
+     "departure": "15:40",
+     "stop": 34,
+     "offset": 2
+    },
+    {
+     "code": "2900845",
+     "title": "Хазарасп",
+     "names": {
+      "ru": "Хазарасп",
+      "uz": "Hazorasp",
+      "en": "Khazarasp"
+     },
+     "arrival": "16:22",
+     "departure": "16:27",
+     "stop": 5,
+     "offset": 2
+    },
+    {
+     "code": "2900800",
+     "title": "Бухара 1",
+     "names": {
+      "ru": "Бухара 1",
+      "uz": "Buxoro 1",
+      "en": "Bukhara 1"
+     },
+     "arrival": "21:19",
+     "departure": "21:39",
+     "stop": 20,
+     "offset": 2
+    },
+    {
+     "code": "2900930",
+     "title": "Навои",
+     "names": {
+      "ru": "Навои",
+      "uz": "Navoiy",
+      "en": "Navoi"
+     },
+     "arrival": "22:30",
+     "departure": "22:35",
+     "stop": 5,
+     "offset": 2
+    },
+    {
+     "code": "2900260",
+     "title": "Каттакурган-Пасс.",
+     "names": {
+      "ru": "Каттакурган-Пасс.",
+      "uz": "Kattaqo'rg'on",
+      "en": "Kattakurgan"
+     },
+     "arrival": "23:28",
+     "departure": "23:31",
+     "stop": 3,
+     "offset": 2
+    },
+    {
+     "code": "2900700",
+     "title": "Самарканд",
+     "names": {
+      "ru": "Самарканд",
+      "uz": "Samarqand",
+      "en": "Samarkand"
+     },
+     "arrival": "00:20",
+     "departure": "00:40",
+     "stop": 20,
+     "offset": 3
+    },
+    {
+     "code": "2900720",
+     "title": "Джизак",
+     "names": {
+      "ru": "Джизак",
+      "uz": "Jizzax",
+      "en": "Jizzakh"
+     },
+     "arrival": "01:59",
+     "departure": "02:03",
+     "stop": 4,
+     "offset": 3
+    },
+    {
+     "code": "2900001",
+     "title": "Ташкент-Центральный",
+     "names": {
+      "ru": "Ташкент-Центральный",
+      "uz": "Toshkent-Markaziy",
+      "en": "Tashkent-Central"
+     },
+     "arrival": "04:35",
+     "departure": null,
+     "stop": null,
+     "offset": 3
+    }
+   ],
+   "cut_before": 11,
+   "cut_after": 0,
+   "signature": [
+    [
+     "2900885",
+     "08:41",
+     "09:11"
+    ],
+    [
+     "2900970",
+     "11:15",
+     "11:40"
+    ],
+    [
+     "2900844",
+     "14:27",
+     "14:32"
+    ],
+    [
+     "2900790",
+     "15:06",
+     "15:40"
+    ],
+    [
+     "2900845",
+     "16:22",
+     "16:27"
+    ],
+    [
+     "2900800",
+     "21:19",
+     "21:39"
+    ],
+    [
+     "2900930",
+     "22:30",
+     "22:35"
+    ],
+    [
+     "2900260",
+     "23:28",
+     "23:31"
+    ],
+    [
+     "2900700",
+     "00:20",
+     "00:40"
+    ],
+    [
+     "2900720",
+     "01:59",
+     "02:03"
+    ],
+    [
+     "2900001",
+     "04:35",
+     null
+    ]
+   ]
   }
  ],
  "124": [
@@ -5975,6 +9044,19 @@
      "offset": 0
     },
     {
+     "code": "2900824",
+     "title": "Кызылтепа",
+     "names": {
+      "ru": "Кызылтепа",
+      "uz": "Qiziltepa",
+      "en": "Kyzyltepa"
+     },
+     "arrival": "07:35",
+     "departure": "07:40",
+     "stop": 5,
+     "offset": 0
+    },
+    {
      "code": "2900800",
      "title": "Бухара 1",
      "names": {
@@ -5982,9 +9064,9 @@
       "uz": "Buxoro 1",
       "en": "Bukhara 1"
      },
-     "arrival": "08:03",
+     "arrival": "08:07",
      "departure": "08:33",
-     "stop": 30,
+     "stop": 26,
      "offset": 0
     },
     {
@@ -6082,8 +9164,13 @@
      "07:06"
     ],
     [
+     "2900824",
+     "07:35",
+     "07:40"
+    ],
+    [
      "2900800",
-     "08:03",
+     "08:07",
      "08:33"
     ],
     [
@@ -6431,6 +9518,303 @@
    ]
   },
   {
+   "number": "125Ч",
+   "stops": [
+    {
+     "code": "2900680",
+     "title": "Андижан 1",
+     "names": {
+      "ru": "Андижан 1",
+      "uz": "Andijon 1",
+      "en": "Andijan 1"
+     },
+     "arrival": null,
+     "departure": "15:37",
+     "stop": null,
+     "offset": 0
+    },
+    {
+     "code": "2900920",
+     "title": "Маргилан",
+     "names": {
+      "ru": "Маргилан",
+      "uz": "Marg'ilon",
+      "en": "Margilan"
+     },
+     "arrival": "16:27",
+     "departure": "16:31",
+     "stop": 4,
+     "offset": 0
+    },
+    {
+     "code": "2900709",
+     "title": "Алтыарык",
+     "names": {
+      "ru": "Алтыарык",
+      "uz": "Oltiariq",
+      "en": "Oltiariq"
+     },
+     "arrival": "16:48",
+     "departure": "16:50",
+     "stop": 2,
+     "offset": 0
+    },
+    {
+     "code": "2900880",
+     "title": "Коканд 1",
+     "names": {
+      "ru": "Коканд 1",
+      "uz": "Qo'qon 1",
+      "en": "Kokand 1"
+     },
+     "arrival": "17:24",
+     "departure": "17:28",
+     "stop": 4,
+     "offset": 0
+    },
+    {
+     "code": "2900693",
+     "title": "Пап",
+     "names": {
+      "ru": "Пап",
+      "uz": "Pop",
+      "en": "Pop"
+     },
+     "arrival": "18:02",
+     "departure": "18:06",
+     "stop": 4,
+     "offset": 0
+    },
+    {
+     "code": "2900679",
+     "title": "Ангрен",
+     "names": {
+      "ru": "Ангрен",
+      "uz": "Angren",
+      "en": "Angren"
+     },
+     "arrival": "20:27",
+     "departure": "20:29",
+     "stop": 2,
+     "offset": 0
+    },
+    {
+     "code": "2900002",
+     "title": "Ташкент-Южный",
+     "names": {
+      "ru": "Ташкент-Южный",
+      "uz": "Toshkent-Janubiy",
+      "en": "Tashkent-South"
+     },
+     "arrival": "21:53",
+     "departure": "22:42",
+     "stop": 49,
+     "offset": 0
+    },
+    {
+     "code": "2900850",
+     "title": "Гулистан",
+     "names": {
+      "ru": "Гулистан",
+      "uz": "Guliston",
+      "en": "Gulistan"
+     },
+     "arrival": "23:54",
+     "departure": "23:57",
+     "stop": 3,
+     "offset": 0
+    },
+    {
+     "code": "2900720",
+     "title": "Джизак",
+     "names": {
+      "ru": "Джизак",
+      "uz": "Jizzax",
+      "en": "Jizzakh"
+     },
+     "arrival": "01:08",
+     "departure": "01:18",
+     "stop": 10,
+     "offset": 1
+    },
+    {
+     "code": "2900700",
+     "title": "Самарканд",
+     "names": {
+      "ru": "Самарканд",
+      "uz": "Samarqand",
+      "en": "Samarkand"
+     },
+     "arrival": "02:35",
+     "departure": "02:58",
+     "stop": 23,
+     "offset": 1
+    },
+    {
+     "code": "2900260",
+     "title": "Каттакурган-Пасс.",
+     "names": {
+      "ru": "Каттакурган-Пасс.",
+      "uz": "Kattaqo'rg'on",
+      "en": "Kattakurgan"
+     },
+     "arrival": "04:03",
+     "departure": "04:05",
+     "stop": 2,
+     "offset": 1
+    },
+    {
+     "code": "2900930",
+     "title": "Навои",
+     "names": {
+      "ru": "Навои",
+      "uz": "Navoiy",
+      "en": "Navoi"
+     },
+     "arrival": "05:02",
+     "departure": "05:06",
+     "stop": 4,
+     "offset": 1
+    },
+    {
+     "code": "2900824",
+     "title": "Кызылтепа",
+     "names": {
+      "ru": "Кызылтепа",
+      "uz": "Qiziltepa",
+      "en": "Kyzyltepa"
+     },
+     "arrival": "05:35",
+     "departure": "05:38",
+     "stop": 3,
+     "offset": 1
+    },
+    {
+     "code": "2900800",
+     "title": "Бухара 1",
+     "names": {
+      "ru": "Бухара 1",
+      "uz": "Buxoro 1",
+      "en": "Bukhara 1"
+     },
+     "arrival": "06:08",
+     "departure": "06:32",
+     "stop": 24,
+     "offset": 1
+    },
+    {
+     "code": "2900845",
+     "title": "Хазарасп",
+     "names": {
+      "ru": "Хазарасп",
+      "uz": "Hazorasp",
+      "en": "Khazarasp"
+     },
+     "arrival": "11:38",
+     "departure": "11:48",
+     "stop": 10,
+     "offset": 1
+    },
+    {
+     "code": "2900790",
+     "title": "Ургенч",
+     "names": {
+      "ru": "Ургенч",
+      "uz": "Urganch",
+      "en": "Urgench"
+     },
+     "arrival": "12:45",
+     "departure": null,
+     "stop": null,
+     "offset": 1
+    }
+   ],
+   "cut_before": 0,
+   "cut_after": 0,
+   "signature": [
+    [
+     "2900680",
+     null,
+     "15:37"
+    ],
+    [
+     "2900920",
+     "16:27",
+     "16:31"
+    ],
+    [
+     "2900709",
+     "16:48",
+     "16:50"
+    ],
+    [
+     "2900880",
+     "17:24",
+     "17:28"
+    ],
+    [
+     "2900693",
+     "18:02",
+     "18:06"
+    ],
+    [
+     "2900679",
+     "20:27",
+     "20:29"
+    ],
+    [
+     "2900002",
+     "21:53",
+     "22:42"
+    ],
+    [
+     "2900850",
+     "23:54",
+     "23:57"
+    ],
+    [
+     "2900720",
+     "01:08",
+     "01:18"
+    ],
+    [
+     "2900700",
+     "02:35",
+     "02:58"
+    ],
+    [
+     "2900260",
+     "04:03",
+     "04:05"
+    ],
+    [
+     "2900930",
+     "05:02",
+     "05:06"
+    ],
+    [
+     "2900824",
+     "05:35",
+     "05:38"
+    ],
+    [
+     "2900800",
+     "06:08",
+     "06:32"
+    ],
+    [
+     "2900845",
+     "11:38",
+     "11:48"
+    ],
+    [
+     "2900790",
+     "12:45",
+     null
+    ]
+   ]
+  },
+  {
    "number": "125Ф",
    "stops": [
     {
@@ -6535,7 +9919,7 @@
      "arrival": "01:01",
      "departure": "01:04",
      "stop": 3,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900700",
@@ -6548,7 +9932,7 @@
      "arrival": "02:21",
      "departure": "03:00",
      "stop": 39,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900260",
@@ -6561,7 +9945,7 @@
      "arrival": "04:00",
      "departure": "04:02",
      "stop": 2,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900812",
@@ -6574,7 +9958,7 @@
      "arrival": "04:20",
      "departure": "04:34",
      "stop": 14,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900814",
@@ -6587,7 +9971,7 @@
      "arrival": "04:53",
      "departure": "04:55",
      "stop": 2,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900930",
@@ -6600,7 +9984,7 @@
      "arrival": "05:12",
      "departure": "05:17",
      "stop": 5,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900824",
@@ -6613,7 +9997,7 @@
      "arrival": "05:49",
      "departure": "05:54",
      "stop": 5,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900800",
@@ -6626,7 +10010,7 @@
      "arrival": "06:28",
      "departure": "06:48",
      "stop": 20,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900845",
@@ -6639,7 +10023,7 @@
      "arrival": "12:01",
      "departure": "12:06",
      "stop": 5,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900790",
@@ -6652,7 +10036,7 @@
      "arrival": "12:46",
      "departure": "12:56",
      "stop": 10,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900172",
@@ -6665,7 +10049,7 @@
      "arrival": "13:26",
      "departure": null,
      "stop": null,
-     "offset": 2
+     "offset": 1
     }
    ],
    "cut_before": 0,
@@ -6759,6 +10143,321 @@
     [
      "2900172",
      "13:26",
+     null
+    ]
+   ]
+  },
+  {
+   "number": "125Ф",
+   "stops": [
+    {
+     "code": "2900680",
+     "title": "Андижан 1",
+     "names": {
+      "ru": "Андижан 1",
+      "uz": "Andijon 1",
+      "en": "Andijan 1"
+     },
+     "arrival": null,
+     "departure": "15:37",
+     "stop": null,
+     "offset": 0
+    },
+    {
+     "code": "2900920",
+     "title": "Маргилан",
+     "names": {
+      "ru": "Маргилан",
+      "uz": "Marg'ilon",
+      "en": "Margilan"
+     },
+     "arrival": "16:27",
+     "departure": "16:31",
+     "stop": 4,
+     "offset": 0
+    },
+    {
+     "code": "2900709",
+     "title": "Алтыарык",
+     "names": {
+      "ru": "Алтыарык",
+      "uz": "Oltiariq",
+      "en": "Oltiariq"
+     },
+     "arrival": "16:48",
+     "departure": "16:50",
+     "stop": 2,
+     "offset": 0
+    },
+    {
+     "code": "2900880",
+     "title": "Коканд 1",
+     "names": {
+      "ru": "Коканд 1",
+      "uz": "Qo'qon 1",
+      "en": "Kokand 1"
+     },
+     "arrival": "17:24",
+     "departure": "17:28",
+     "stop": 4,
+     "offset": 0
+    },
+    {
+     "code": "2900693",
+     "title": "Пап",
+     "names": {
+      "ru": "Пап",
+      "uz": "Pop",
+      "en": "Pop"
+     },
+     "arrival": "18:02",
+     "departure": "18:06",
+     "stop": 4,
+     "offset": 0
+    },
+    {
+     "code": "2900679",
+     "title": "Ангрен",
+     "names": {
+      "ru": "Ангрен",
+      "uz": "Angren",
+      "en": "Angren"
+     },
+     "arrival": "20:27",
+     "departure": "20:29",
+     "stop": 2,
+     "offset": 0
+    },
+    {
+     "code": "2900002",
+     "title": "Ташкент-Южный",
+     "names": {
+      "ru": "Ташкент-Южный",
+      "uz": "Toshkent-Janubiy",
+      "en": "Tashkent-South"
+     },
+     "arrival": "21:53",
+     "departure": "22:42",
+     "stop": 49,
+     "offset": 0
+    },
+    {
+     "code": "2900850",
+     "title": "Гулистан",
+     "names": {
+      "ru": "Гулистан",
+      "uz": "Guliston",
+      "en": "Gulistan"
+     },
+     "arrival": "23:54",
+     "departure": "23:57",
+     "stop": 3,
+     "offset": 0
+    },
+    {
+     "code": "2900720",
+     "title": "Джизак",
+     "names": {
+      "ru": "Джизак",
+      "uz": "Jizzax",
+      "en": "Jizzakh"
+     },
+     "arrival": "01:08",
+     "departure": "01:18",
+     "stop": 10,
+     "offset": 1
+    },
+    {
+     "code": "2900700",
+     "title": "Самарканд",
+     "names": {
+      "ru": "Самарканд",
+      "uz": "Samarqand",
+      "en": "Samarkand"
+     },
+     "arrival": "02:35",
+     "departure": "02:58",
+     "stop": 23,
+     "offset": 1
+    },
+    {
+     "code": "2900260",
+     "title": "Каттакурган-Пасс.",
+     "names": {
+      "ru": "Каттакурган-Пасс.",
+      "uz": "Kattaqo'rg'on",
+      "en": "Kattakurgan"
+     },
+     "arrival": "04:03",
+     "departure": "04:05",
+     "stop": 2,
+     "offset": 1
+    },
+    {
+     "code": "2900930",
+     "title": "Навои",
+     "names": {
+      "ru": "Навои",
+      "uz": "Navoiy",
+      "en": "Navoi"
+     },
+     "arrival": "05:02",
+     "departure": "05:06",
+     "stop": 4,
+     "offset": 1
+    },
+    {
+     "code": "2900824",
+     "title": "Кызылтепа",
+     "names": {
+      "ru": "Кызылтепа",
+      "uz": "Qiziltepa",
+      "en": "Kyzyltepa"
+     },
+     "arrival": "05:35",
+     "departure": "05:38",
+     "stop": 3,
+     "offset": 1
+    },
+    {
+     "code": "2900800",
+     "title": "Бухара 1",
+     "names": {
+      "ru": "Бухара 1",
+      "uz": "Buxoro 1",
+      "en": "Bukhara 1"
+     },
+     "arrival": "06:08",
+     "departure": "06:32",
+     "stop": 24,
+     "offset": 1
+    },
+    {
+     "code": "2900845",
+     "title": "Хазарасп",
+     "names": {
+      "ru": "Хазарасп",
+      "uz": "Hazorasp",
+      "en": "Khazarasp"
+     },
+     "arrival": "11:38",
+     "departure": "11:48",
+     "stop": 10,
+     "offset": 1
+    },
+    {
+     "code": "2900790",
+     "title": "Ургенч",
+     "names": {
+      "ru": "Ургенч",
+      "uz": "Urganch",
+      "en": "Urgench"
+     },
+     "arrival": "12:45",
+     "departure": "12:55",
+     "stop": 10,
+     "offset": 1
+    },
+    {
+     "code": "2900172",
+     "title": "Хива",
+     "names": {
+      "ru": "Хива",
+      "uz": "Xiva",
+      "en": "Khiva"
+     },
+     "arrival": "13:25",
+     "departure": null,
+     "stop": null,
+     "offset": 1
+    }
+   ],
+   "cut_before": 0,
+   "cut_after": 0,
+   "signature": [
+    [
+     "2900680",
+     null,
+     "15:37"
+    ],
+    [
+     "2900920",
+     "16:27",
+     "16:31"
+    ],
+    [
+     "2900709",
+     "16:48",
+     "16:50"
+    ],
+    [
+     "2900880",
+     "17:24",
+     "17:28"
+    ],
+    [
+     "2900693",
+     "18:02",
+     "18:06"
+    ],
+    [
+     "2900679",
+     "20:27",
+     "20:29"
+    ],
+    [
+     "2900002",
+     "21:53",
+     "22:42"
+    ],
+    [
+     "2900850",
+     "23:54",
+     "23:57"
+    ],
+    [
+     "2900720",
+     "01:08",
+     "01:18"
+    ],
+    [
+     "2900700",
+     "02:35",
+     "02:58"
+    ],
+    [
+     "2900260",
+     "04:03",
+     "04:05"
+    ],
+    [
+     "2900930",
+     "05:02",
+     "05:06"
+    ],
+    [
+     "2900824",
+     "05:35",
+     "05:38"
+    ],
+    [
+     "2900800",
+     "06:08",
+     "06:32"
+    ],
+    [
+     "2900845",
+     "11:38",
+     "11:48"
+    ],
+    [
+     "2900790",
+     "12:45",
+     "12:55"
+    ],
+    [
+     "2900172",
+     "13:25",
      null
     ]
    ]
@@ -6870,7 +10569,7 @@
      "arrival": "00:45",
      "departure": "01:30",
      "stop": 45,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900720",
@@ -6883,7 +10582,7 @@
      "arrival": "02:49",
      "departure": "02:52",
      "stop": 3,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900850",
@@ -6896,7 +10595,7 @@
      "arrival": "04:05",
      "departure": "04:07",
      "stop": 2,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900002",
@@ -6909,7 +10608,7 @@
      "arrival": "05:23",
      "departure": "06:18",
      "stop": 55,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900679",
@@ -6922,7 +10621,7 @@
      "arrival": "07:42",
      "departure": "07:44",
      "stop": 2,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900693",
@@ -6935,7 +10634,7 @@
      "arrival": "10:18",
      "departure": "10:38",
      "stop": 20,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900880",
@@ -6948,7 +10647,7 @@
      "arrival": "11:12",
      "departure": "11:16",
      "stop": 4,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900920",
@@ -6961,7 +10660,7 @@
      "arrival": "12:03",
      "departure": "12:09",
      "stop": 6,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900680",
@@ -6974,7 +10673,7 @@
      "arrival": "12:59",
      "departure": null,
      "stop": null,
-     "offset": 2
+     "offset": 1
     }
    ],
    "cut_before": 0,
@@ -7058,6 +10757,321 @@
     [
      "2900680",
      "12:59",
+     null
+    ]
+   ]
+  },
+  {
+   "number": "126Ч",
+   "stops": [
+    {
+     "code": "2900790",
+     "title": "Ургенч",
+     "names": {
+      "ru": "Ургенч",
+      "uz": "Urganch",
+      "en": "Urgench"
+     },
+     "arrival": null,
+     "departure": "15:00",
+     "stop": null,
+     "offset": 0
+    },
+    {
+     "code": "2900845",
+     "title": "Хазарасп",
+     "names": {
+      "ru": "Хазарасп",
+      "uz": "Hazorasp",
+      "en": "Khazarasp"
+     },
+     "arrival": "15:42",
+     "departure": "15:47",
+     "stop": 5,
+     "offset": 0
+    },
+    {
+     "code": "2900104",
+     "title": "Мискин",
+     "names": {
+      "ru": "Мискин",
+      "uz": "Miskin",
+      "en": "Miskin"
+     },
+     "arrival": "16:33",
+     "departure": "17:46",
+     "stop": 73,
+     "offset": 0
+    },
+    {
+     "code": "2900800",
+     "title": "Бухара 1",
+     "names": {
+      "ru": "Бухара 1",
+      "uz": "Buxoro 1",
+      "en": "Bukhara 1"
+     },
+     "arrival": "22:08",
+     "departure": "22:32",
+     "stop": 24,
+     "offset": 0
+    },
+    {
+     "code": "2900824",
+     "title": "Кызылтепа",
+     "names": {
+      "ru": "Кызылтепа",
+      "uz": "Qiziltepa",
+      "en": "Kyzyltepa"
+     },
+     "arrival": "23:03",
+     "departure": "23:08",
+     "stop": 5,
+     "offset": 0
+    },
+    {
+     "code": "2900930",
+     "title": "Навои",
+     "names": {
+      "ru": "Навои",
+      "uz": "Navoiy",
+      "en": "Navoi"
+     },
+     "arrival": "23:38",
+     "departure": "23:44",
+     "stop": 6,
+     "offset": 0
+    },
+    {
+     "code": "2900260",
+     "title": "Каттакурган-Пасс.",
+     "names": {
+      "ru": "Каттакурган-Пасс.",
+      "uz": "Kattaqo'rg'on",
+      "en": "Kattakurgan"
+     },
+     "arrival": "00:42",
+     "departure": "00:45",
+     "stop": 3,
+     "offset": 1
+    },
+    {
+     "code": "2900700",
+     "title": "Самарканд",
+     "names": {
+      "ru": "Самарканд",
+      "uz": "Samarqand",
+      "en": "Samarkand"
+     },
+     "arrival": "01:40",
+     "departure": "02:00",
+     "stop": 20,
+     "offset": 1
+    },
+    {
+     "code": "2900720",
+     "title": "Джизак",
+     "names": {
+      "ru": "Джизак",
+      "uz": "Jizzax",
+      "en": "Jizzakh"
+     },
+     "arrival": "03:19",
+     "departure": "03:23",
+     "stop": 4,
+     "offset": 1
+    },
+    {
+     "code": "2900850",
+     "title": "Гулистан",
+     "names": {
+      "ru": "Гулистан",
+      "uz": "Guliston",
+      "en": "Gulistan"
+     },
+     "arrival": "04:36",
+     "departure": "04:38",
+     "stop": 2,
+     "offset": 1
+    },
+    {
+     "code": "2900002",
+     "title": "Ташкент-Южный",
+     "names": {
+      "ru": "Ташкент-Южный",
+      "uz": "Toshkent-Janubiy",
+      "en": "Tashkent-South"
+     },
+     "arrival": "05:54",
+     "departure": "06:42",
+     "stop": 48,
+     "offset": 1
+    },
+    {
+     "code": "2900679",
+     "title": "Ангрен",
+     "names": {
+      "ru": "Ангрен",
+      "uz": "Angren",
+      "en": "Angren"
+     },
+     "arrival": "08:36",
+     "departure": "08:38",
+     "stop": 2,
+     "offset": 1
+    },
+    {
+     "code": "2900693",
+     "title": "Пап",
+     "names": {
+      "ru": "Пап",
+      "uz": "Pop",
+      "en": "Pop"
+     },
+     "arrival": "10:54",
+     "departure": "11:04",
+     "stop": 10,
+     "offset": 1
+    },
+    {
+     "code": "2900880",
+     "title": "Коканд 1",
+     "names": {
+      "ru": "Коканд 1",
+      "uz": "Qo'qon 1",
+      "en": "Kokand 1"
+     },
+     "arrival": "11:38",
+     "departure": "11:43",
+     "stop": 5,
+     "offset": 1
+    },
+    {
+     "code": "2900709",
+     "title": "Алтыарык",
+     "names": {
+      "ru": "Алтыарык",
+      "uz": "Oltiariq",
+      "en": "Oltiariq"
+     },
+     "arrival": "12:17",
+     "departure": "12:19",
+     "stop": 2,
+     "offset": 1
+    },
+    {
+     "code": "2900920",
+     "title": "Маргилан",
+     "names": {
+      "ru": "Маргилан",
+      "uz": "Marg'ilon",
+      "en": "Margilan"
+     },
+     "arrival": "12:36",
+     "departure": "12:41",
+     "stop": 5,
+     "offset": 1
+    },
+    {
+     "code": "2900680",
+     "title": "Андижан 1",
+     "names": {
+      "ru": "Андижан 1",
+      "uz": "Andijon 1",
+      "en": "Andijan 1"
+     },
+     "arrival": "13:31",
+     "departure": null,
+     "stop": null,
+     "offset": 1
+    }
+   ],
+   "cut_before": 0,
+   "cut_after": 0,
+   "signature": [
+    [
+     "2900790",
+     null,
+     "15:00"
+    ],
+    [
+     "2900845",
+     "15:42",
+     "15:47"
+    ],
+    [
+     "2900104",
+     "16:33",
+     "17:46"
+    ],
+    [
+     "2900800",
+     "22:08",
+     "22:32"
+    ],
+    [
+     "2900824",
+     "23:03",
+     "23:08"
+    ],
+    [
+     "2900930",
+     "23:38",
+     "23:44"
+    ],
+    [
+     "2900260",
+     "00:42",
+     "00:45"
+    ],
+    [
+     "2900700",
+     "01:40",
+     "02:00"
+    ],
+    [
+     "2900720",
+     "03:19",
+     "03:23"
+    ],
+    [
+     "2900850",
+     "04:36",
+     "04:38"
+    ],
+    [
+     "2900002",
+     "05:54",
+     "06:42"
+    ],
+    [
+     "2900679",
+     "08:36",
+     "08:38"
+    ],
+    [
+     "2900693",
+     "10:54",
+     "11:04"
+    ],
+    [
+     "2900880",
+     "11:38",
+     "11:43"
+    ],
+    [
+     "2900709",
+     "12:17",
+     "12:19"
+    ],
+    [
+     "2900920",
+     "12:36",
+     "12:41"
+    ],
+    [
+     "2900680",
+     "13:31",
      null
     ]
    ]
@@ -7355,6 +11369,321 @@
     [
      "2900680",
      "12:59",
+     null
+    ]
+   ]
+  },
+  {
+   "number": "126Ф",
+   "stops": [
+    {
+     "code": "2900172",
+     "title": "Хива",
+     "names": {
+      "ru": "Хива",
+      "uz": "Xiva",
+      "en": "Khiva"
+     },
+     "arrival": null,
+     "departure": "15:45",
+     "stop": null,
+     "offset": 0
+    },
+    {
+     "code": "2900790",
+     "title": "Ургенч",
+     "names": {
+      "ru": "Ургенч",
+      "uz": "Urganch",
+      "en": "Urgench"
+     },
+     "arrival": "16:15",
+     "departure": "16:35",
+     "stop": 20,
+     "offset": 0
+    },
+    {
+     "code": "2900845",
+     "title": "Хазарасп",
+     "names": {
+      "ru": "Хазарасп",
+      "uz": "Hazorasp",
+      "en": "Khazarasp"
+     },
+     "arrival": "17:17",
+     "departure": "17:22",
+     "stop": 5,
+     "offset": 0
+    },
+    {
+     "code": "2900800",
+     "title": "Бухара 1",
+     "names": {
+      "ru": "Бухара 1",
+      "uz": "Buxoro 1",
+      "en": "Bukhara 1"
+     },
+     "arrival": "22:08",
+     "departure": "22:32",
+     "stop": 24,
+     "offset": 0
+    },
+    {
+     "code": "2900824",
+     "title": "Кызылтепа",
+     "names": {
+      "ru": "Кызылтепа",
+      "uz": "Qiziltepa",
+      "en": "Kyzyltepa"
+     },
+     "arrival": "23:03",
+     "departure": "23:08",
+     "stop": 5,
+     "offset": 0
+    },
+    {
+     "code": "2900930",
+     "title": "Навои",
+     "names": {
+      "ru": "Навои",
+      "uz": "Navoiy",
+      "en": "Navoi"
+     },
+     "arrival": "23:38",
+     "departure": "23:44",
+     "stop": 6,
+     "offset": 0
+    },
+    {
+     "code": "2900260",
+     "title": "Каттакурган-Пасс.",
+     "names": {
+      "ru": "Каттакурган-Пасс.",
+      "uz": "Kattaqo'rg'on",
+      "en": "Kattakurgan"
+     },
+     "arrival": "00:42",
+     "departure": "00:45",
+     "stop": 3,
+     "offset": 1
+    },
+    {
+     "code": "2900700",
+     "title": "Самарканд",
+     "names": {
+      "ru": "Самарканд",
+      "uz": "Samarqand",
+      "en": "Samarkand"
+     },
+     "arrival": "01:40",
+     "departure": "02:00",
+     "stop": 20,
+     "offset": 1
+    },
+    {
+     "code": "2900720",
+     "title": "Джизак",
+     "names": {
+      "ru": "Джизак",
+      "uz": "Jizzax",
+      "en": "Jizzakh"
+     },
+     "arrival": "03:19",
+     "departure": "03:23",
+     "stop": 4,
+     "offset": 1
+    },
+    {
+     "code": "2900850",
+     "title": "Гулистан",
+     "names": {
+      "ru": "Гулистан",
+      "uz": "Guliston",
+      "en": "Gulistan"
+     },
+     "arrival": "04:36",
+     "departure": "04:38",
+     "stop": 2,
+     "offset": 1
+    },
+    {
+     "code": "2900002",
+     "title": "Ташкент-Южный",
+     "names": {
+      "ru": "Ташкент-Южный",
+      "uz": "Toshkent-Janubiy",
+      "en": "Tashkent-South"
+     },
+     "arrival": "05:54",
+     "departure": "06:42",
+     "stop": 48,
+     "offset": 1
+    },
+    {
+     "code": "2900679",
+     "title": "Ангрен",
+     "names": {
+      "ru": "Ангрен",
+      "uz": "Angren",
+      "en": "Angren"
+     },
+     "arrival": "08:36",
+     "departure": "08:38",
+     "stop": 2,
+     "offset": 1
+    },
+    {
+     "code": "2900693",
+     "title": "Пап",
+     "names": {
+      "ru": "Пап",
+      "uz": "Pop",
+      "en": "Pop"
+     },
+     "arrival": "10:54",
+     "departure": "11:04",
+     "stop": 10,
+     "offset": 1
+    },
+    {
+     "code": "2900880",
+     "title": "Коканд 1",
+     "names": {
+      "ru": "Коканд 1",
+      "uz": "Qo'qon 1",
+      "en": "Kokand 1"
+     },
+     "arrival": "11:38",
+     "departure": "11:43",
+     "stop": 5,
+     "offset": 1
+    },
+    {
+     "code": "2900709",
+     "title": "Алтыарык",
+     "names": {
+      "ru": "Алтыарык",
+      "uz": "Oltiariq",
+      "en": "Oltiariq"
+     },
+     "arrival": "12:17",
+     "departure": "12:19",
+     "stop": 2,
+     "offset": 1
+    },
+    {
+     "code": "2900920",
+     "title": "Маргилан",
+     "names": {
+      "ru": "Маргилан",
+      "uz": "Marg'ilon",
+      "en": "Margilan"
+     },
+     "arrival": "12:36",
+     "departure": "12:41",
+     "stop": 5,
+     "offset": 1
+    },
+    {
+     "code": "2900680",
+     "title": "Андижан 1",
+     "names": {
+      "ru": "Андижан 1",
+      "uz": "Andijon 1",
+      "en": "Andijan 1"
+     },
+     "arrival": "13:31",
+     "departure": null,
+     "stop": null,
+     "offset": 1
+    }
+   ],
+   "cut_before": 0,
+   "cut_after": 0,
+   "signature": [
+    [
+     "2900172",
+     null,
+     "15:45"
+    ],
+    [
+     "2900790",
+     "16:15",
+     "16:35"
+    ],
+    [
+     "2900845",
+     "17:17",
+     "17:22"
+    ],
+    [
+     "2900800",
+     "22:08",
+     "22:32"
+    ],
+    [
+     "2900824",
+     "23:03",
+     "23:08"
+    ],
+    [
+     "2900930",
+     "23:38",
+     "23:44"
+    ],
+    [
+     "2900260",
+     "00:42",
+     "00:45"
+    ],
+    [
+     "2900700",
+     "01:40",
+     "02:00"
+    ],
+    [
+     "2900720",
+     "03:19",
+     "03:23"
+    ],
+    [
+     "2900850",
+     "04:36",
+     "04:38"
+    ],
+    [
+     "2900002",
+     "05:54",
+     "06:42"
+    ],
+    [
+     "2900679",
+     "08:36",
+     "08:38"
+    ],
+    [
+     "2900693",
+     "10:54",
+     "11:04"
+    ],
+    [
+     "2900880",
+     "11:38",
+     "11:43"
+    ],
+    [
+     "2900709",
+     "12:17",
+     "12:19"
+    ],
+    [
+     "2900920",
+     "12:36",
+     "12:41"
+    ],
+    [
+     "2900680",
+     "13:31",
      null
     ]
    ]
@@ -7925,7 +12254,7 @@
      "arrival": "00:45",
      "departure": "01:30",
      "stop": 45,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900720",
@@ -7938,7 +12267,7 @@
      "arrival": "02:49",
      "departure": "02:52",
      "stop": 3,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900850",
@@ -7951,7 +12280,7 @@
      "arrival": "04:05",
      "departure": "04:07",
      "stop": 2,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900002",
@@ -7964,7 +12293,7 @@
      "arrival": "05:23",
      "departure": "06:18",
      "stop": 55,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900679",
@@ -7977,7 +12306,7 @@
      "arrival": "07:42",
      "departure": "07:44",
      "stop": 2,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900693",
@@ -7990,7 +12319,7 @@
      "arrival": "10:18",
      "departure": "10:58",
      "stop": 40,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900692",
@@ -8003,7 +12332,7 @@
      "arrival": "11:13",
      "departure": "11:18",
      "stop": 5,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900940",
@@ -8016,7 +12345,7 @@
      "arrival": "11:51",
      "departure": "11:57",
      "stop": 6,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900688",
@@ -8029,7 +12358,7 @@
      "arrival": "12:24",
      "departure": "12:26",
      "stop": 2,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900680",
@@ -8042,7 +12371,7 @@
      "arrival": "14:01",
      "departure": null,
      "stop": null,
-     "offset": 2
+     "offset": 1
     }
    ],
    "cut_before": 0,
@@ -8249,7 +12578,7 @@
      "arrival": "00:55",
      "departure": "00:58",
      "stop": 3,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900720",
@@ -8262,7 +12591,7 @@
      "arrival": "02:09",
      "departure": "02:13",
      "stop": 4,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900700",
@@ -8275,7 +12604,7 @@
      "arrival": "03:30",
      "departure": "03:48",
      "stop": 18,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900205",
@@ -8288,7 +12617,7 @@
      "arrival": "02:20",
      "departure": "02:28",
      "stop": 8,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900788",
@@ -8301,7 +12630,7 @@
      "arrival": "04:58",
      "departure": "05:00",
      "stop": 2,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900750",
@@ -8314,7 +12643,7 @@
      "arrival": "06:06",
      "departure": "06:36",
      "stop": 30,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900855",
@@ -8327,7 +12656,7 @@
      "arrival": "08:12",
      "departure": "08:15",
      "stop": 3,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900861",
@@ -8340,7 +12669,7 @@
      "arrival": "09:32",
      "departure": "09:52",
      "stop": 20,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900871",
@@ -8353,7 +12682,7 @@
      "arrival": "10:39",
      "departure": "10:44",
      "stop": 5,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900872",
@@ -8366,7 +12695,7 @@
      "arrival": "11:10",
      "departure": "11:15",
      "stop": 5,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900864",
@@ -8379,7 +12708,7 @@
      "arrival": "12:22",
      "departure": "12:32",
      "stop": 10,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900863",
@@ -8392,7 +12721,7 @@
      "arrival": "12:44",
      "departure": "12:46",
      "stop": 2,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900862",
@@ -8405,7 +12734,7 @@
      "arrival": "13:08",
      "departure": "13:11",
      "stop": 3,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900255",
@@ -8418,7 +12747,7 @@
      "arrival": "13:36",
      "departure": null,
      "stop": null,
-     "offset": 2
+     "offset": 1
     }
    ],
    "cut_before": 0,
@@ -8646,7 +12975,7 @@
      "arrival": "00:07",
      "departure": "00:27",
      "stop": 20,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900788",
@@ -8659,7 +12988,7 @@
      "arrival": "01:21",
      "departure": "01:28",
      "stop": 7,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900700",
@@ -8672,7 +13001,7 @@
      "arrival": "02:26",
      "departure": "02:40",
      "stop": 14,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900720",
@@ -8685,7 +13014,7 @@
      "arrival": "03:59",
      "departure": "04:01",
      "stop": 2,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900850",
@@ -8698,7 +13027,7 @@
      "arrival": "05:14",
      "departure": "05:17",
      "stop": 3,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900002",
@@ -8711,7 +13040,7 @@
      "arrival": "06:33",
      "departure": "08:10",
      "stop": 97,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900679",
@@ -8724,7 +13053,7 @@
      "arrival": "09:34",
      "departure": "09:36",
      "stop": 2,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900693",
@@ -8737,7 +13066,7 @@
      "arrival": "12:13",
      "departure": "12:16",
      "stop": 3,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900880",
@@ -8750,7 +13079,7 @@
      "arrival": "12:50",
      "departure": "12:53",
      "stop": 3,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900709",
@@ -8763,7 +13092,7 @@
      "arrival": "13:27",
      "departure": "13:29",
      "stop": 2,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900920",
@@ -8776,7 +13105,7 @@
      "arrival": "13:46",
      "departure": "13:49",
      "stop": 3,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900680",
@@ -8789,7 +13118,7 @@
      "arrival": "14:39",
      "departure": null,
      "stop": null,
-     "offset": 2
+     "offset": 1
     }
    ],
    "cut_before": 0,
@@ -8898,6 +13227,143 @@
    ]
   }
  ],
+ "150": [
+  {
+   "number": "150Ф",
+   "stops": [
+    {
+     "code": "2900001",
+     "title": "Ташкент-Центральный",
+     "names": {
+      "ru": "Ташкент-Центральный",
+      "uz": "Toshkent-Markaziy",
+      "en": "Tashkent-Central"
+     },
+     "arrival": null,
+     "departure": "18:00",
+     "stop": null,
+     "offset": 0
+    },
+    {
+     "code": "2900720",
+     "title": "Джизак",
+     "names": {
+      "ru": "Джизак",
+      "uz": "Jizzax",
+      "en": "Jizzakh"
+     },
+     "arrival": "20:38",
+     "departure": "20:48",
+     "stop": 10,
+     "offset": 0
+    },
+    {
+     "code": "2900700",
+     "title": "Самарканд",
+     "names": {
+      "ru": "Самарканд",
+      "uz": "Samarqand",
+      "en": "Samarkand"
+     },
+     "arrival": "22:05",
+     "departure": "22:35",
+     "stop": 30,
+     "offset": 0
+    },
+    {
+     "code": "2900930",
+     "title": "Навои",
+     "names": {
+      "ru": "Навои",
+      "uz": "Navoiy",
+      "en": "Navoi"
+     },
+     "arrival": "00:56",
+     "departure": "01:10",
+     "stop": 14,
+     "offset": 1
+    },
+    {
+     "code": "2900800",
+     "title": "Бухара 1",
+     "names": {
+      "ru": "Бухара 1",
+      "uz": "Buxoro 1",
+      "en": "Bukhara 1"
+     },
+     "arrival": "02:05",
+     "departure": "03:00",
+     "stop": 55,
+     "offset": 1
+    },
+    {
+     "code": "2900970",
+     "title": "Нукус",
+     "names": {
+      "ru": "Нукус",
+      "uz": "Nukus",
+      "en": "Nukus"
+     },
+     "arrival": "11:10",
+     "departure": "11:28",
+     "stop": 18,
+     "offset": 1
+    },
+    {
+     "code": "2900885",
+     "title": "Кунград",
+     "names": {
+      "ru": "Кунград",
+      "uz": "Qo'ng'irot",
+      "en": "Kungrad"
+     },
+     "arrival": "13:48",
+     "departure": "14:18",
+     "stop": 30,
+     "offset": 1
+    }
+   ],
+   "cut_before": 0,
+   "cut_after": 9,
+   "signature": [
+    [
+     "2900001",
+     null,
+     "18:00"
+    ],
+    [
+     "2900720",
+     "20:38",
+     "20:48"
+    ],
+    [
+     "2900700",
+     "22:05",
+     "22:35"
+    ],
+    [
+     "2900930",
+     "00:56",
+     "01:10"
+    ],
+    [
+     "2900800",
+     "02:05",
+     "03:00"
+    ],
+    [
+     "2900970",
+     "11:10",
+     "11:28"
+    ],
+    [
+     "2900885",
+     "13:48",
+     "14:18"
+    ]
+   ]
+  }
+ ],
  "301": [
   {
    "number": "301З",
@@ -8939,7 +13405,7 @@
      "arrival": "00:16",
      "departure": "00:41",
      "stop": 25,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900750",
@@ -8952,7 +13418,7 @@
      "arrival": "06:34",
      "departure": "06:54",
      "stop": 20,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900700",
@@ -8965,7 +13431,7 @@
      "arrival": "08:42",
      "departure": "09:22",
      "stop": 40,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900720",
@@ -8978,7 +13444,7 @@
      "arrival": "11:01",
      "departure": "11:03",
      "stop": 2,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900850",
@@ -8991,7 +13457,7 @@
      "arrival": "12:26",
      "departure": "12:28",
      "stop": 2,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900001",
@@ -9004,7 +13470,7 @@
      "arrival": "13:51",
      "departure": null,
      "stop": null,
-     "offset": 2
+     "offset": 1
     }
    ],
    "cut_before": 1,
@@ -9051,9 +13517,333 @@
      null
     ]
    ]
+  },
+  {
+   "number": "301З",
+   "stops": [
+    {
+     "code": "2900868",
+     "title": "Сарыасия",
+     "names": {
+      "ru": "Сарыасия",
+      "uz": "Sariosiyo",
+      "en": "Sariosiyo"
+     },
+     "arrival": "23:05",
+     "departure": "23:09",
+     "stop": 4,
+     "offset": 0
+    },
+    {
+     "code": "2900780",
+     "title": "Денау",
+     "names": {
+      "ru": "Денау",
+      "uz": "Denov",
+      "en": "Denau"
+     },
+     "arrival": "23:27",
+     "departure": "23:30",
+     "stop": 3,
+     "offset": 0
+    },
+    {
+     "code": "2900864",
+     "title": "Кумкурган",
+     "names": {
+      "ru": "Кумкурган",
+      "uz": "Qumqo'rg'on",
+      "en": "Kumkurgan"
+     },
+     "arrival": "00:16",
+     "departure": "00:41",
+     "stop": 25,
+     "offset": 1
+    },
+    {
+     "code": "2900855",
+     "title": "Дехконобод",
+     "names": {
+      "ru": "Дехконобод",
+      "uz": "Dehqonobod",
+      "en": "Dehkanabad"
+     },
+     "arrival": "04:33",
+     "departure": "04:43",
+     "stop": 10,
+     "offset": 1
+    },
+    {
+     "code": "2900750",
+     "title": "Карши",
+     "names": {
+      "ru": "Карши",
+      "uz": "Qarshi",
+      "en": "Karshi"
+     },
+     "arrival": "06:49",
+     "departure": "07:15",
+     "stop": 26,
+     "offset": 1
+    },
+    {
+     "code": "2900700",
+     "title": "Самарканд",
+     "names": {
+      "ru": "Самарканд",
+      "uz": "Samarqand",
+      "en": "Samarkand"
+     },
+     "arrival": "09:03",
+     "departure": "09:28",
+     "stop": 25,
+     "offset": 1
+    },
+    {
+     "code": "2900720",
+     "title": "Джизак",
+     "names": {
+      "ru": "Джизак",
+      "uz": "Jizzax",
+      "en": "Jizzakh"
+     },
+     "arrival": "11:05",
+     "departure": "11:08",
+     "stop": 3,
+     "offset": 1
+    },
+    {
+     "code": "2900850",
+     "title": "Гулистан",
+     "names": {
+      "ru": "Гулистан",
+      "uz": "Guliston",
+      "en": "Gulistan"
+     },
+     "arrival": "12:21",
+     "departure": "12:23",
+     "stop": 2,
+     "offset": 1
+    },
+    {
+     "code": "2900001",
+     "title": "Ташкент-Центральный",
+     "names": {
+      "ru": "Ташкент-Центральный",
+      "uz": "Toshkent-Markaziy",
+      "en": "Tashkent-Central"
+     },
+     "arrival": "13:46",
+     "departure": null,
+     "stop": null,
+     "offset": 1
+    }
+   ],
+   "cut_before": 1,
+   "cut_after": 0,
+   "signature": [
+    [
+     "2900868",
+     "23:05",
+     "23:09"
+    ],
+    [
+     "2900780",
+     "23:27",
+     "23:30"
+    ],
+    [
+     "2900864",
+     "00:16",
+     "00:41"
+    ],
+    [
+     "2900855",
+     "04:33",
+     "04:43"
+    ],
+    [
+     "2900750",
+     "06:49",
+     "07:15"
+    ],
+    [
+     "2900700",
+     "09:03",
+     "09:28"
+    ],
+    [
+     "2900720",
+     "11:05",
+     "11:08"
+    ],
+    [
+     "2900850",
+     "12:21",
+     "12:23"
+    ],
+    [
+     "2900001",
+     "13:46",
+     null
+    ]
+   ]
   }
  ],
  "302": [
+  {
+   "number": "302З",
+   "stops": [
+    {
+     "code": "2900001",
+     "title": "Ташкент-Центральный",
+     "names": {
+      "ru": "Ташкент-Центральный",
+      "uz": "Toshkent-Markaziy",
+      "en": "Tashkent-Central"
+     },
+     "arrival": null,
+     "departure": "14:48",
+     "stop": null,
+     "offset": 0
+    },
+    {
+     "code": "2900850",
+     "title": "Гулистан",
+     "names": {
+      "ru": "Гулистан",
+      "uz": "Guliston",
+      "en": "Gulistan"
+     },
+     "arrival": "16:11",
+     "departure": "16:13",
+     "stop": 2,
+     "offset": 0
+    },
+    {
+     "code": "2900720",
+     "title": "Джизак",
+     "names": {
+      "ru": "Джизак",
+      "uz": "Jizzax",
+      "en": "Jizzakh"
+     },
+     "arrival": "17:30",
+     "departure": "17:35",
+     "stop": 5,
+     "offset": 0
+    },
+    {
+     "code": "2900700",
+     "title": "Самарканд",
+     "names": {
+      "ru": "Самарканд",
+      "uz": "Samarqand",
+      "en": "Samarkand"
+     },
+     "arrival": "19:10",
+     "departure": "19:53",
+     "stop": 43,
+     "offset": 0
+    },
+    {
+     "code": "2900750",
+     "title": "Карши",
+     "names": {
+      "ru": "Карши",
+      "uz": "Qarshi",
+      "en": "Karshi"
+     },
+     "arrival": "21:41",
+     "departure": "22:01",
+     "stop": 20,
+     "offset": 0
+    },
+    {
+     "code": "2900864",
+     "title": "Кумкурган",
+     "names": {
+      "ru": "Кумкурган",
+      "uz": "Qumqo'rg'on",
+      "en": "Kumkurgan"
+     },
+     "arrival": "03:39",
+     "departure": "04:19",
+     "stop": 40,
+     "offset": 1
+    },
+    {
+     "code": "2900780",
+     "title": "Денау",
+     "names": {
+      "ru": "Денау",
+      "uz": "Denov",
+      "en": "Denau"
+     },
+     "arrival": "05:25",
+     "departure": "05:27",
+     "stop": 2,
+     "offset": 1
+    },
+    {
+     "code": "2900868",
+     "title": "Сарыасия",
+     "names": {
+      "ru": "Сарыасия",
+      "uz": "Sariosiyo",
+      "en": "Sariosiyo"
+     },
+     "arrival": "05:45",
+     "departure": "05:47",
+     "stop": 2,
+     "offset": 1
+    }
+   ],
+   "cut_before": 0,
+   "cut_after": 1,
+   "signature": [
+    [
+     "2900001",
+     null,
+     "14:48"
+    ],
+    [
+     "2900850",
+     "16:11",
+     "16:13"
+    ],
+    [
+     "2900720",
+     "17:30",
+     "17:35"
+    ],
+    [
+     "2900700",
+     "19:10",
+     "19:53"
+    ],
+    [
+     "2900750",
+     "21:41",
+     "22:01"
+    ],
+    [
+     "2900864",
+     "03:39",
+     "04:19"
+    ],
+    [
+     "2900780",
+     "05:25",
+     "05:27"
+    ],
+    [
+     "2900868",
+     "05:45",
+     "05:47"
+    ]
+   ]
+  },
   {
    "number": "302З",
    "stops": [
@@ -10444,7 +15234,7 @@
      "arrival": "00:43",
      "departure": "00:45",
      "stop": 2,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900930",
@@ -10457,7 +15247,7 @@
      "arrival": "01:26",
      "departure": "01:30",
      "stop": 4,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900824",
@@ -10470,7 +15260,7 @@
      "arrival": "01:57",
      "departure": "02:00",
      "stop": 3,
-     "offset": 2
+     "offset": 1
     },
     {
      "code": "2900800",
@@ -10483,7 +15273,7 @@
      "arrival": "02:27",
      "departure": null,
      "stop": null,
-     "offset": 2
+     "offset": 1
     }
    ],
    "cut_before": 0,
@@ -10846,6 +15636,105 @@
       "en": "Andijan 1"
      },
      "arrival": null,
+     "departure": "15:20",
+     "stop": null,
+     "offset": 0
+    },
+    {
+     "code": "2900920",
+     "title": "Маргилан",
+     "names": {
+      "ru": "Маргилан",
+      "uz": "Marg'ilon",
+      "en": "Margilan"
+     },
+     "arrival": "15:54",
+     "departure": "15:57",
+     "stop": 3,
+     "offset": 0
+    },
+    {
+     "code": "2900880",
+     "title": "Коканд 1",
+     "names": {
+      "ru": "Коканд 1",
+      "uz": "Qo'qon 1",
+      "en": "Kokand 1"
+     },
+     "arrival": "16:29",
+     "departure": "16:32",
+     "stop": 3,
+     "offset": 0
+    },
+    {
+     "code": "2900693",
+     "title": "Пап",
+     "names": {
+      "ru": "Пап",
+      "uz": "Pop",
+      "en": "Pop"
+     },
+     "arrival": "16:59",
+     "departure": "17:02",
+     "stop": 3,
+     "offset": 0
+    },
+    {
+     "code": "2900001",
+     "title": "Ташкент-Центральный",
+     "names": {
+      "ru": "Ташкент-Центральный",
+      "uz": "Toshkent-Markaziy",
+      "en": "Tashkent-Central"
+     },
+     "arrival": "19:56",
+     "departure": null,
+     "stop": null,
+     "offset": 0
+    }
+   ],
+   "cut_before": 0,
+   "cut_after": 0,
+   "signature": [
+    [
+     "2900680",
+     null,
+     "15:20"
+    ],
+    [
+     "2900920",
+     "15:54",
+     "15:57"
+    ],
+    [
+     "2900880",
+     "16:29",
+     "16:32"
+    ],
+    [
+     "2900693",
+     "16:59",
+     "17:02"
+    ],
+    [
+     "2900001",
+     "19:56",
+     null
+    ]
+   ]
+  },
+  {
+   "number": "729Ф",
+   "stops": [
+    {
+     "code": "2900680",
+     "title": "Андижан 1",
+     "names": {
+      "ru": "Андижан 1",
+      "uz": "Andijon 1",
+      "en": "Andijan 1"
+     },
+     "arrival": null,
      "departure": "15:38",
      "stop": null,
      "offset": 0
@@ -11052,6 +15941,105 @@
   }
  ],
  "730": [
+  {
+   "number": "730Ф",
+   "stops": [
+    {
+     "code": "2900001",
+     "title": "Ташкент-Центральный",
+     "names": {
+      "ru": "Ташкент-Центральный",
+      "uz": "Toshkent-Markaziy",
+      "en": "Tashkent-Central"
+     },
+     "arrival": null,
+     "departure": "07:10",
+     "stop": null,
+     "offset": 0
+    },
+    {
+     "code": "2900693",
+     "title": "Пап",
+     "names": {
+      "ru": "Пап",
+      "uz": "Pop",
+      "en": "Pop"
+     },
+     "arrival": "09:51",
+     "departure": "09:54",
+     "stop": 3,
+     "offset": 0
+    },
+    {
+     "code": "2900880",
+     "title": "Коканд 1",
+     "names": {
+      "ru": "Коканд 1",
+      "uz": "Qo'qon 1",
+      "en": "Kokand 1"
+     },
+     "arrival": "10:21",
+     "departure": "10:24",
+     "stop": 3,
+     "offset": 0
+    },
+    {
+     "code": "2900920",
+     "title": "Маргилан",
+     "names": {
+      "ru": "Маргилан",
+      "uz": "Marg'ilon",
+      "en": "Margilan"
+     },
+     "arrival": "10:56",
+     "departure": "10:59",
+     "stop": 3,
+     "offset": 0
+    },
+    {
+     "code": "2900680",
+     "title": "Андижан 1",
+     "names": {
+      "ru": "Андижан 1",
+      "uz": "Andijon 1",
+      "en": "Andijan 1"
+     },
+     "arrival": "11:33",
+     "departure": null,
+     "stop": null,
+     "offset": 0
+    }
+   ],
+   "cut_before": 0,
+   "cut_after": 0,
+   "signature": [
+    [
+     "2900001",
+     null,
+     "07:10"
+    ],
+    [
+     "2900693",
+     "09:51",
+     "09:54"
+    ],
+    [
+     "2900880",
+     "10:21",
+     "10:24"
+    ],
+    [
+     "2900920",
+     "10:56",
+     "10:59"
+    ],
+    [
+     "2900680",
+     "11:33",
+     null
+    ]
+   ]
+  },
   {
    "number": "730Ф",
    "stops": [
@@ -11271,6 +16259,87 @@
  ],
  "731": [
   {
+   "number": "731Ф",
+   "stops": [
+    {
+     "code": "2900680",
+     "title": "Андижан 1",
+     "names": {
+      "ru": "Андижан 1",
+      "uz": "Andijon 1",
+      "en": "Andijan 1"
+     },
+     "arrival": null,
+     "departure": "07:40",
+     "stop": null,
+     "offset": 0
+    },
+    {
+     "code": "2900880",
+     "title": "Коканд 1",
+     "names": {
+      "ru": "Коканд 1",
+      "uz": "Qo'qon 1",
+      "en": "Kokand 1"
+     },
+     "arrival": "08:44",
+     "departure": "08:47",
+     "stop": 3,
+     "offset": 0
+    },
+    {
+     "code": "2900693",
+     "title": "Пап",
+     "names": {
+      "ru": "Пап",
+      "uz": "Pop",
+      "en": "Pop"
+     },
+     "arrival": "09:14",
+     "departure": "09:17",
+     "stop": 3,
+     "offset": 0
+    },
+    {
+     "code": "2900001",
+     "title": "Ташкент-Центральный",
+     "names": {
+      "ru": "Ташкент-Центральный",
+      "uz": "Toshkent-Markaziy",
+      "en": "Tashkent-Central"
+     },
+     "arrival": "12:12",
+     "departure": null,
+     "stop": null,
+     "offset": 0
+    }
+   ],
+   "cut_before": 0,
+   "cut_after": 0,
+   "signature": [
+    [
+     "2900680",
+     null,
+     "07:40"
+    ],
+    [
+     "2900880",
+     "08:44",
+     "08:47"
+    ],
+    [
+     "2900693",
+     "09:14",
+     "09:17"
+    ],
+    [
+     "2900001",
+     "12:12",
+     null
+    ]
+   ]
+  },
+  {
    "number": "731Г",
    "stops": [
     {
@@ -11371,6 +16440,105 @@
   }
  ],
  "732": [
+  {
+   "number": "732Ф",
+   "stops": [
+    {
+     "code": "2900001",
+     "title": "Ташкент-Центральный",
+     "names": {
+      "ru": "Ташкент-Центральный",
+      "uz": "Toshkent-Markaziy",
+      "en": "Tashkent-Central"
+     },
+     "arrival": null,
+     "departure": "18:40",
+     "stop": null,
+     "offset": 0
+    },
+    {
+     "code": "2900693",
+     "title": "Пап",
+     "names": {
+      "ru": "Пап",
+      "uz": "Pop",
+      "en": "Pop"
+     },
+     "arrival": "21:21",
+     "departure": "21:24",
+     "stop": 3,
+     "offset": 0
+    },
+    {
+     "code": "2900880",
+     "title": "Коканд 1",
+     "names": {
+      "ru": "Коканд 1",
+      "uz": "Qo'qon 1",
+      "en": "Kokand 1"
+     },
+     "arrival": "21:51",
+     "departure": "21:54",
+     "stop": 3,
+     "offset": 0
+    },
+    {
+     "code": "2900920",
+     "title": "Маргилан",
+     "names": {
+      "ru": "Маргилан",
+      "uz": "Marg'ilon",
+      "en": "Margilan"
+     },
+     "arrival": "22:26",
+     "departure": "22:29",
+     "stop": 3,
+     "offset": 0
+    },
+    {
+     "code": "2900680",
+     "title": "Андижан 1",
+     "names": {
+      "ru": "Андижан 1",
+      "uz": "Andijon 1",
+      "en": "Andijan 1"
+     },
+     "arrival": "23:03",
+     "departure": null,
+     "stop": null,
+     "offset": 0
+    }
+   ],
+   "cut_before": 0,
+   "cut_after": 0,
+   "signature": [
+    [
+     "2900001",
+     null,
+     "18:40"
+    ],
+    [
+     "2900693",
+     "21:21",
+     "21:24"
+    ],
+    [
+     "2900880",
+     "21:51",
+     "21:54"
+    ],
+    [
+     "2900920",
+     "22:26",
+     "22:29"
+    ],
+    [
+     "2900680",
+     "23:03",
+     null
+    ]
+   ]
+  },
   {
    "number": "732З",
    "stops": [
@@ -11588,9 +16756,243 @@
      null
     ]
    ]
+  },
+  {
+   "number": "751М",
+   "stops": [
+    {
+     "code": "2900172",
+     "title": "Хива",
+     "names": {
+      "ru": "Хива",
+      "uz": "Xiva",
+      "en": "Khiva"
+     },
+     "arrival": null,
+     "departure": "07:10",
+     "stop": null,
+     "offset": 0
+    },
+    {
+     "code": "2900790",
+     "title": "Ургенч",
+     "names": {
+      "ru": "Ургенч",
+      "uz": "Urganch",
+      "en": "Urgench"
+     },
+     "arrival": "07:30",
+     "departure": "07:40",
+     "stop": 10,
+     "offset": 0
+    },
+    {
+     "code": "2900800",
+     "title": "Бухара 1",
+     "names": {
+      "ru": "Бухара 1",
+      "uz": "Buxoro 1",
+      "en": "Bukhara 1"
+     },
+     "arrival": "10:38",
+     "departure": "10:58",
+     "stop": 20,
+     "offset": 0
+    },
+    {
+     "code": "2900700",
+     "title": "Самарканд",
+     "names": {
+      "ru": "Самарканд",
+      "uz": "Samarqand",
+      "en": "Samarkand"
+     },
+     "arrival": "12:28",
+     "departure": "12:38",
+     "stop": 10,
+     "offset": 0
+    },
+    {
+     "code": "2900775",
+     "title": "Даштобод",
+     "names": {
+      "ru": "Даштобод",
+      "uz": "Dashtobod",
+      "en": "Dashtobod"
+     },
+     "arrival": "13:44",
+     "departure": "13:46",
+     "stop": 2,
+     "offset": 0
+    },
+    {
+     "code": "2900001",
+     "title": "Ташкент-Центральный",
+     "names": {
+      "ru": "Ташкент-Центральный",
+      "uz": "Toshkent-Markaziy",
+      "en": "Tashkent-Central"
+     },
+     "arrival": "14:59",
+     "departure": null,
+     "stop": null,
+     "offset": 0
+    }
+   ],
+   "cut_before": 0,
+   "cut_after": 0,
+   "signature": [
+    [
+     "2900172",
+     null,
+     "07:10"
+    ],
+    [
+     "2900790",
+     "07:30",
+     "07:40"
+    ],
+    [
+     "2900800",
+     "10:38",
+     "10:58"
+    ],
+    [
+     "2900700",
+     "12:28",
+     "12:38"
+    ],
+    [
+     "2900775",
+     "13:44",
+     "13:46"
+    ],
+    [
+     "2900001",
+     "14:59",
+     null
+    ]
+   ]
   }
  ],
  "752": [
+  {
+   "number": "752Ж",
+   "stops": [
+    {
+     "code": "2900001",
+     "title": "Ташкент-Центральный",
+     "names": {
+      "ru": "Ташкент-Центральный",
+      "uz": "Toshkent-Markaziy",
+      "en": "Tashkent-Central"
+     },
+     "arrival": null,
+     "departure": "06:55",
+     "stop": null,
+     "offset": 0
+    },
+    {
+     "code": "2900775",
+     "title": "Даштобод",
+     "names": {
+      "ru": "Даштобод",
+      "uz": "Dashtobod",
+      "en": "Dashtobod"
+     },
+     "arrival": "08:06",
+     "departure": "08:08",
+     "stop": 2,
+     "offset": 0
+    },
+    {
+     "code": "2900700",
+     "title": "Самарканд",
+     "names": {
+      "ru": "Самарканд",
+      "uz": "Samarqand",
+      "en": "Samarkand"
+     },
+     "arrival": "09:14",
+     "departure": "09:24",
+     "stop": 10,
+     "offset": 0
+    },
+    {
+     "code": "2900800",
+     "title": "Бухара 1",
+     "names": {
+      "ru": "Бухара 1",
+      "uz": "Buxoro 1",
+      "en": "Bukhara 1"
+     },
+     "arrival": "10:54",
+     "departure": "11:14",
+     "stop": 20,
+     "offset": 0
+    },
+    {
+     "code": "2900790",
+     "title": "Ургенч",
+     "names": {
+      "ru": "Ургенч",
+      "uz": "Urganch",
+      "en": "Urgench"
+     },
+     "arrival": "14:28",
+     "departure": "14:38",
+     "stop": 10,
+     "offset": 0
+    },
+    {
+     "code": "2900172",
+     "title": "Хива",
+     "names": {
+      "ru": "Хива",
+      "uz": "Xiva",
+      "en": "Khiva"
+     },
+     "arrival": "14:58",
+     "departure": null,
+     "stop": null,
+     "offset": 0
+    }
+   ],
+   "cut_before": 0,
+   "cut_after": 0,
+   "signature": [
+    [
+     "2900001",
+     null,
+     "06:55"
+    ],
+    [
+     "2900775",
+     "08:06",
+     "08:08"
+    ],
+    [
+     "2900700",
+     "09:14",
+     "09:24"
+    ],
+    [
+     "2900800",
+     "10:54",
+     "11:14"
+    ],
+    [
+     "2900790",
+     "14:28",
+     "14:38"
+    ],
+    [
+     "2900172",
+     "14:58",
+     null
+    ]
+   ]
+  },
   {
    "number": "752Ж",
    "stops": [
@@ -11691,6 +17093,208 @@
    ]
   }
  ],
+ "753": [
+  {
+   "number": "753М",
+   "stops": [
+    {
+     "code": "2900172",
+     "title": "Хива",
+     "names": {
+      "ru": "Хива",
+      "uz": "Xiva",
+      "en": "Khiva"
+     },
+     "arrival": null,
+     "departure": "11:50",
+     "stop": null,
+     "offset": 0
+    },
+    {
+     "code": "2900790",
+     "title": "Ургенч",
+     "names": {
+      "ru": "Ургенч",
+      "uz": "Urganch",
+      "en": "Urgench"
+     },
+     "arrival": "12:10",
+     "departure": "12:20",
+     "stop": 10,
+     "offset": 0
+    },
+    {
+     "code": "2900800",
+     "title": "Бухара 1",
+     "names": {
+      "ru": "Бухара 1",
+      "uz": "Buxoro 1",
+      "en": "Bukhara 1"
+     },
+     "arrival": "15:18",
+     "departure": "15:38",
+     "stop": 20,
+     "offset": 0
+    },
+    {
+     "code": "2900700",
+     "title": "Самарканд",
+     "names": {
+      "ru": "Самарканд",
+      "uz": "Samarqand",
+      "en": "Samarkand"
+     },
+     "arrival": "17:08",
+     "departure": "17:18",
+     "stop": 10,
+     "offset": 0
+    },
+    {
+     "code": "2900001",
+     "title": "Ташкент-Центральный",
+     "names": {
+      "ru": "Ташкент-Центральный",
+      "uz": "Toshkent-Markaziy",
+      "en": "Tashkent-Central"
+     },
+     "arrival": "19:33",
+     "departure": null,
+     "stop": null,
+     "offset": 0
+    }
+   ],
+   "cut_before": 0,
+   "cut_after": 0,
+   "signature": [
+    [
+     "2900172",
+     null,
+     "11:50"
+    ],
+    [
+     "2900790",
+     "12:10",
+     "12:20"
+    ],
+    [
+     "2900800",
+     "15:18",
+     "15:38"
+    ],
+    [
+     "2900700",
+     "17:08",
+     "17:18"
+    ],
+    [
+     "2900001",
+     "19:33",
+     null
+    ]
+   ]
+  }
+ ],
+ "754": [
+  {
+   "number": "754Ж",
+   "stops": [
+    {
+     "code": "2900001",
+     "title": "Ташкент-Центральный",
+     "names": {
+      "ru": "Ташкент-Центральный",
+      "uz": "Toshkent-Markaziy",
+      "en": "Tashkent-Central"
+     },
+     "arrival": null,
+     "departure": "10:45",
+     "stop": null,
+     "offset": 0
+    },
+    {
+     "code": "2900700",
+     "title": "Самарканд",
+     "names": {
+      "ru": "Самарканд",
+      "uz": "Samarqand",
+      "en": "Samarkand"
+     },
+     "arrival": "12:58",
+     "departure": "13:13",
+     "stop": 15,
+     "offset": 0
+    },
+    {
+     "code": "2900800",
+     "title": "Бухара 1",
+     "names": {
+      "ru": "Бухара 1",
+      "uz": "Buxoro 1",
+      "en": "Bukhara 1"
+     },
+     "arrival": "14:43",
+     "departure": "15:03",
+     "stop": 20,
+     "offset": 0
+    },
+    {
+     "code": "2900790",
+     "title": "Ургенч",
+     "names": {
+      "ru": "Ургенч",
+      "uz": "Urganch",
+      "en": "Urgench"
+     },
+     "arrival": "18:12",
+     "departure": "18:22",
+     "stop": 10,
+     "offset": 0
+    },
+    {
+     "code": "2900172",
+     "title": "Хива",
+     "names": {
+      "ru": "Хива",
+      "uz": "Xiva",
+      "en": "Khiva"
+     },
+     "arrival": "18:42",
+     "departure": null,
+     "stop": null,
+     "offset": 0
+    }
+   ],
+   "cut_before": 0,
+   "cut_after": 0,
+   "signature": [
+    [
+     "2900001",
+     null,
+     "10:45"
+    ],
+    [
+     "2900700",
+     "12:58",
+     "13:13"
+    ],
+    [
+     "2900800",
+     "14:43",
+     "15:03"
+    ],
+    [
+     "2900790",
+     "18:12",
+     "18:22"
+    ],
+    [
+     "2900172",
+     "18:42",
+     null
+    ]
+   ]
+  }
+ ],
  "763": [
   {
    "number": "763Ф",
@@ -11751,6 +17355,69 @@
     [
      "2900001",
      "21:04",
+     null
+    ]
+   ]
+  },
+  {
+   "number": "763Ф",
+   "stops": [
+    {
+     "code": "2900750",
+     "title": "Карши",
+     "names": {
+      "ru": "Карши",
+      "uz": "Qarshi",
+      "en": "Karshi"
+     },
+     "arrival": null,
+     "departure": "17:29",
+     "stop": null,
+     "offset": 0
+    },
+    {
+     "code": "2900700",
+     "title": "Самарканд",
+     "names": {
+      "ru": "Самарканд",
+      "uz": "Samarqand",
+      "en": "Samarkand"
+     },
+     "arrival": "18:39",
+     "departure": "18:49",
+     "stop": 10,
+     "offset": 0
+    },
+    {
+     "code": "2900001",
+     "title": "Ташкент-Центральный",
+     "names": {
+      "ru": "Ташкент-Центральный",
+      "uz": "Toshkent-Markaziy",
+      "en": "Tashkent-Central"
+     },
+     "arrival": "21:03",
+     "departure": null,
+     "stop": null,
+     "offset": 0
+    }
+   ],
+   "cut_before": 0,
+   "cut_after": 0,
+   "signature": [
+    [
+     "2900750",
+     null,
+     "17:29"
+    ],
+    [
+     "2900700",
+     "18:39",
+     "18:49"
+    ],
+    [
+     "2900001",
+     "21:03",
      null
     ]
    ]
@@ -11920,6 +17587,105 @@
      null
     ]
    ]
+  },
+  {
+   "number": "765Ф",
+   "stops": [
+    {
+     "code": "2900800",
+     "title": "Бухара 1",
+     "names": {
+      "ru": "Бухара 1",
+      "uz": "Buxoro 1",
+      "en": "Bukhara 1"
+     },
+     "arrival": null,
+     "departure": "16:22",
+     "stop": null,
+     "offset": 0
+    },
+    {
+     "code": "2900930",
+     "title": "Навои",
+     "names": {
+      "ru": "Навои",
+      "uz": "Navoiy",
+      "en": "Navoi"
+     },
+     "arrival": "16:57",
+     "departure": "17:00",
+     "stop": 3,
+     "offset": 0
+    },
+    {
+     "code": "2900260",
+     "title": "Каттакурган-Пасс.",
+     "names": {
+      "ru": "Каттакурган-Пасс.",
+      "uz": "Kattaqo'rg'on",
+      "en": "Kattakurgan"
+     },
+     "arrival": "17:31",
+     "departure": "17:33",
+     "stop": 2,
+     "offset": 0
+    },
+    {
+     "code": "2900700",
+     "title": "Самарканд",
+     "names": {
+      "ru": "Самарканд",
+      "uz": "Samarqand",
+      "en": "Samarkand"
+     },
+     "arrival": "18:05",
+     "departure": "18:15",
+     "stop": 10,
+     "offset": 0
+    },
+    {
+     "code": "2900001",
+     "title": "Ташкент-Центральный",
+     "names": {
+      "ru": "Ташкент-Центральный",
+      "uz": "Toshkent-Markaziy",
+      "en": "Tashkent-Central"
+     },
+     "arrival": "20:29",
+     "departure": null,
+     "stop": null,
+     "offset": 0
+    }
+   ],
+   "cut_before": 0,
+   "cut_after": 0,
+   "signature": [
+    [
+     "2900800",
+     null,
+     "16:22"
+    ],
+    [
+     "2900930",
+     "16:57",
+     "17:00"
+    ],
+    [
+     "2900260",
+     "17:31",
+     "17:33"
+    ],
+    [
+     "2900700",
+     "18:05",
+     "18:15"
+    ],
+    [
+     "2900001",
+     "20:29",
+     null
+    ]
+   ]
   }
  ],
  "766": [
@@ -12024,6 +17790,105 @@
   }
  ],
  "767": [
+  {
+   "number": "767Ф",
+   "stops": [
+    {
+     "code": "2900800",
+     "title": "Бухара 1",
+     "names": {
+      "ru": "Бухара 1",
+      "uz": "Buxoro 1",
+      "en": "Bukhara 1"
+     },
+     "arrival": null,
+     "departure": "15:10",
+     "stop": null,
+     "offset": 0
+    },
+    {
+     "code": "2900930",
+     "title": "Навои",
+     "names": {
+      "ru": "Навои",
+      "uz": "Navoiy",
+      "en": "Navoi"
+     },
+     "arrival": "15:45",
+     "departure": "15:48",
+     "stop": 3,
+     "offset": 0
+    },
+    {
+     "code": "2900700",
+     "title": "Самарканд",
+     "names": {
+      "ru": "Самарканд",
+      "uz": "Samarqand",
+      "en": "Samarkand"
+     },
+     "arrival": "16:47",
+     "departure": "16:57",
+     "stop": 10,
+     "offset": 0
+    },
+    {
+     "code": "2900775",
+     "title": "Даштобод",
+     "names": {
+      "ru": "Даштобод",
+      "uz": "Dashtobod",
+      "en": "Dashtobod"
+     },
+     "arrival": "18:03",
+     "departure": "18:05",
+     "stop": 2,
+     "offset": 0
+    },
+    {
+     "code": "2900001",
+     "title": "Ташкент-Центральный",
+     "names": {
+      "ru": "Ташкент-Центральный",
+      "uz": "Toshkent-Markaziy",
+      "en": "Tashkent-Central"
+     },
+     "arrival": "19:17",
+     "departure": null,
+     "stop": null,
+     "offset": 0
+    }
+   ],
+   "cut_before": 0,
+   "cut_after": 0,
+   "signature": [
+    [
+     "2900800",
+     null,
+     "15:10"
+    ],
+    [
+     "2900930",
+     "15:45",
+     "15:48"
+    ],
+    [
+     "2900700",
+     "16:47",
+     "16:57"
+    ],
+    [
+     "2900775",
+     "18:03",
+     "18:05"
+    ],
+    [
+     "2900001",
+     "19:17",
+     null
+    ]
+   ]
+  },
   {
    "number": "767Ф",
    "stops": [
@@ -12142,6 +18007,105 @@
      "offset": 0
     },
     {
+     "code": "2900775",
+     "title": "Даштобод",
+     "names": {
+      "ru": "Даштобод",
+      "uz": "Dashtobod",
+      "en": "Dashtobod"
+     },
+     "arrival": "09:06",
+     "departure": "09:08",
+     "stop": 2,
+     "offset": 0
+    },
+    {
+     "code": "2900700",
+     "title": "Самарканд",
+     "names": {
+      "ru": "Самарканд",
+      "uz": "Samarqand",
+      "en": "Samarkand"
+     },
+     "arrival": "10:14",
+     "departure": "10:24",
+     "stop": 10,
+     "offset": 0
+    },
+    {
+     "code": "2900930",
+     "title": "Навои",
+     "names": {
+      "ru": "Навои",
+      "uz": "Navoiy",
+      "en": "Navoi"
+     },
+     "arrival": "11:23",
+     "departure": "11:33",
+     "stop": 10,
+     "offset": 0
+    },
+    {
+     "code": "2900800",
+     "title": "Бухара 1",
+     "names": {
+      "ru": "Бухара 1",
+      "uz": "Buxoro 1",
+      "en": "Bukhara 1"
+     },
+     "arrival": "12:08",
+     "departure": null,
+     "stop": null,
+     "offset": 0
+    }
+   ],
+   "cut_before": 0,
+   "cut_after": 0,
+   "signature": [
+    [
+     "2900001",
+     null,
+     "07:55"
+    ],
+    [
+     "2900775",
+     "09:06",
+     "09:08"
+    ],
+    [
+     "2900700",
+     "10:14",
+     "10:24"
+    ],
+    [
+     "2900930",
+     "11:23",
+     "11:33"
+    ],
+    [
+     "2900800",
+     "12:08",
+     null
+    ]
+   ]
+  },
+  {
+   "number": "768Ф",
+   "stops": [
+    {
+     "code": "2900001",
+     "title": "Ташкент-Центральный",
+     "names": {
+      "ru": "Ташкент-Центральный",
+      "uz": "Toshkent-Markaziy",
+      "en": "Tashkent-Central"
+     },
+     "arrival": null,
+     "departure": "07:55",
+     "stop": null,
+     "offset": 0
+    },
+    {
      "code": "2900850",
      "title": "Гулистан",
      "names": {
@@ -12226,6 +18190,105 @@
   }
  ],
  "769": [
+  {
+   "number": "769Ф",
+   "stops": [
+    {
+     "code": "2900700",
+     "title": "Самарканд",
+     "names": {
+      "ru": "Самарканд",
+      "uz": "Samarqand",
+      "en": "Samarkand"
+     },
+     "arrival": null,
+     "departure": "17:40",
+     "stop": null,
+     "offset": 0
+    },
+    {
+     "code": "2900720",
+     "title": "Джизак",
+     "names": {
+      "ru": "Джизак",
+      "uz": "Jizzax",
+      "en": "Jizzakh"
+     },
+     "arrival": "18:26",
+     "departure": "18:28",
+     "stop": 2,
+     "offset": 0
+    },
+    {
+     "code": "2900775",
+     "title": "Даштобод",
+     "names": {
+      "ru": "Даштобод",
+      "uz": "Dashtobod",
+      "en": "Dashtobod"
+     },
+     "arrival": "18:52",
+     "departure": "18:54",
+     "stop": 2,
+     "offset": 0
+    },
+    {
+     "code": "2900850",
+     "title": "Гулистан",
+     "names": {
+      "ru": "Гулистан",
+      "uz": "Guliston",
+      "en": "Gulistan"
+     },
+     "arrival": "19:18",
+     "departure": "19:19",
+     "stop": 1,
+     "offset": 0
+    },
+    {
+     "code": "2900001",
+     "title": "Ташкент-Центральный",
+     "names": {
+      "ru": "Ташкент-Центральный",
+      "uz": "Toshkent-Markaziy",
+      "en": "Tashkent-Central"
+     },
+     "arrival": "20:11",
+     "departure": null,
+     "stop": null,
+     "offset": 0
+    }
+   ],
+   "cut_before": 0,
+   "cut_after": 0,
+   "signature": [
+    [
+     "2900700",
+     null,
+     "17:40"
+    ],
+    [
+     "2900720",
+     "18:26",
+     "18:28"
+    ],
+    [
+     "2900775",
+     "18:52",
+     "18:54"
+    ],
+    [
+     "2900850",
+     "19:18",
+     "19:19"
+    ],
+    [
+     "2900001",
+     "20:11",
+     null
+    ]
+   ]
+  },
   {
    "number": "769Ф",
    "stops": [
@@ -12625,6 +18688,105 @@
      null
     ]
    ]
+  },
+  {
+   "number": "771Ф",
+   "stops": [
+    {
+     "code": "2900800",
+     "title": "Бухара 1",
+     "names": {
+      "ru": "Бухара 1",
+      "uz": "Buxoro 1",
+      "en": "Bukhara 1"
+     },
+     "arrival": null,
+     "departure": "03:34",
+     "stop": null,
+     "offset": 0
+    },
+    {
+     "code": "2900930",
+     "title": "Навои",
+     "names": {
+      "ru": "Навои",
+      "uz": "Navoiy",
+      "en": "Navoi"
+     },
+     "arrival": "04:09",
+     "departure": "04:12",
+     "stop": 3,
+     "offset": 0
+    },
+    {
+     "code": "2900700",
+     "title": "Самарканд",
+     "names": {
+      "ru": "Самарканд",
+      "uz": "Samarqand",
+      "en": "Samarkand"
+     },
+     "arrival": "05:11",
+     "departure": "05:21",
+     "stop": 10,
+     "offset": 0
+    },
+    {
+     "code": "2900775",
+     "title": "Даштобод",
+     "names": {
+      "ru": "Даштобод",
+      "uz": "Dashtobod",
+      "en": "Dashtobod"
+     },
+     "arrival": "06:27",
+     "departure": "06:29",
+     "stop": 2,
+     "offset": 0
+    },
+    {
+     "code": "2900001",
+     "title": "Ташкент-Центральный",
+     "names": {
+      "ru": "Ташкент-Центральный",
+      "uz": "Toshkent-Markaziy",
+      "en": "Tashkent-Central"
+     },
+     "arrival": "07:41",
+     "departure": null,
+     "stop": null,
+     "offset": 0
+    }
+   ],
+   "cut_before": 0,
+   "cut_after": 0,
+   "signature": [
+    [
+     "2900800",
+     null,
+     "03:34"
+    ],
+    [
+     "2900930",
+     "04:09",
+     "04:12"
+    ],
+    [
+     "2900700",
+     "05:11",
+     "05:21"
+    ],
+    [
+     "2900775",
+     "06:27",
+     "06:29"
+    ],
+    [
+     "2900001",
+     "07:41",
+     null
+    ]
+   ]
   }
  ],
  "772": [
@@ -12694,7 +18856,7 @@
      "arrival": "00:01",
      "departure": null,
      "stop": null,
-     "offset": 2
+     "offset": 1
     }
    ],
    "cut_before": 0,
@@ -12723,6 +18885,105 @@
     [
      "2900800",
      "00:01",
+     null
+    ]
+   ]
+  },
+  {
+   "number": "772Ф",
+   "stops": [
+    {
+     "code": "2900001",
+     "title": "Ташкент-Центральный",
+     "names": {
+      "ru": "Ташкент-Центральный",
+      "uz": "Toshkent-Markaziy",
+      "en": "Tashkent-Central"
+     },
+     "arrival": null,
+     "departure": "19:48",
+     "stop": null,
+     "offset": 0
+    },
+    {
+     "code": "2900775",
+     "title": "Даштобод",
+     "names": {
+      "ru": "Даштобод",
+      "uz": "Dashtobod",
+      "en": "Dashtobod"
+     },
+     "arrival": "20:59",
+     "departure": "21:07",
+     "stop": 8,
+     "offset": 0
+    },
+    {
+     "code": "2900700",
+     "title": "Самарканд",
+     "names": {
+      "ru": "Самарканд",
+      "uz": "Samarqand",
+      "en": "Samarkand"
+     },
+     "arrival": "22:13",
+     "departure": "22:23",
+     "stop": 10,
+     "offset": 0
+    },
+    {
+     "code": "2900930",
+     "title": "Навои",
+     "names": {
+      "ru": "Навои",
+      "uz": "Navoiy",
+      "en": "Navoi"
+     },
+     "arrival": "23:22",
+     "departure": "23:25",
+     "stop": 3,
+     "offset": 0
+    },
+    {
+     "code": "2900800",
+     "title": "Бухара 1",
+     "names": {
+      "ru": "Бухара 1",
+      "uz": "Buxoro 1",
+      "en": "Bukhara 1"
+     },
+     "arrival": "00:00",
+     "departure": null,
+     "stop": null,
+     "offset": 1
+    }
+   ],
+   "cut_before": 0,
+   "cut_after": 0,
+   "signature": [
+    [
+     "2900001",
+     null,
+     "19:48"
+    ],
+    [
+     "2900775",
+     "20:59",
+     "21:07"
+    ],
+    [
+     "2900700",
+     "22:13",
+     "22:23"
+    ],
+    [
+     "2900930",
+     "23:22",
+     "23:25"
+    ],
+    [
+     "2900800",
+     "00:00",
      null
     ]
    ]
@@ -12779,7 +19040,7 @@
       "uz": "Toshkent-Markaziy",
       "en": "Tashkent-Central"
      },
-     "arrival": "21:04",
+     "arrival": "21:03",
      "departure": null,
      "stop": null,
      "offset": 0
@@ -12805,7 +19066,7 @@
     ],
     [
      "2900001",
-     "21:04",
+     "21:03",
      null
     ]
    ]
@@ -13055,6 +19316,100 @@
     [
      "2900800",
      "10:10",
+     null
+    ]
+   ]
+  }
+ ],
+ "779": [
+  {
+   "number": "779Ф",
+   "stops": [
+    {
+     "code": "2900700",
+     "title": "Самарканд",
+     "names": {
+      "ru": "Самарканд",
+      "uz": "Samarqand",
+      "en": "Samarkand"
+     },
+     "arrival": null,
+     "departure": "18:32",
+     "stop": null,
+     "offset": 0
+    },
+    {
+     "code": "2900001",
+     "title": "Ташкент-Центральный",
+     "names": {
+      "ru": "Ташкент-Центральный",
+      "uz": "Toshkent-Markaziy",
+      "en": "Tashkent-Central"
+     },
+     "arrival": "20:47",
+     "departure": null,
+     "stop": null,
+     "offset": 0
+    }
+   ],
+   "cut_before": 0,
+   "cut_after": 0,
+   "signature": [
+    [
+     "2900700",
+     null,
+     "18:32"
+    ],
+    [
+     "2900001",
+     "20:47",
+     null
+    ]
+   ]
+  }
+ ],
+ "780": [
+  {
+   "number": "780Ф",
+   "stops": [
+    {
+     "code": "2900001",
+     "title": "Ташкент-Центральный",
+     "names": {
+      "ru": "Ташкент-Центральный",
+      "uz": "Toshkent-Markaziy",
+      "en": "Tashkent-Central"
+     },
+     "arrival": null,
+     "departure": "08:17",
+     "stop": null,
+     "offset": 0
+    },
+    {
+     "code": "2900700",
+     "title": "Самарканд",
+     "names": {
+      "ru": "Самарканд",
+      "uz": "Samarqand",
+      "en": "Samarkand"
+     },
+     "arrival": "10:38",
+     "departure": null,
+     "stop": null,
+     "offset": 0
+    }
+   ],
+   "cut_before": 0,
+   "cut_after": 0,
+   "signature": [
+    [
+     "2900001",
+     null,
+     "08:17"
+    ],
+    [
+     "2900700",
+     "10:38",
      null
     ]
    ]

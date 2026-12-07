@@ -1,6 +1,6 @@
 {
  "station": "Ташкент",
- "generated_at": "2026-11-30T19:42:34+05:00",
+ "generated_at": "2026-12-07T19:23:31+05:00",
  "source": "https://eticket.railway.uz/ru/pages/schedule",
  "note": "Время по расписанию. Фактические задержки не учитываются.",
  "trains": [
@@ -10,7 +10,7 @@
    "title": "из Ташкента-Центрального",
    "brand": "Afrosiyob",
    "fast": true,
-   "time_local": "00:01",
+   "time_local": "00:00",
    "days": "1234567",
    "via": null,
    "station": "bukhara",
@@ -41,24 +41,6 @@
    ]
   },
   {
-   "number": "054Щ",
-   "direction": "departure",
-   "title": "Ташкент-Южный",
-   "brand": null,
-   "fast": false,
-   "time_local": "00:02",
-   "days": "1234567",
-   "via": null,
-   "station": "bukhara",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "south"
-   ]
-  },
-  {
    "number": "130Ф",
    "direction": "arrival",
    "title": "из Термеза",
@@ -77,21 +59,21 @@
    ]
   },
   {
-   "number": "123Ф",
-   "direction": "arrival",
-   "title": "из Волжскийа",
+   "number": "054Щ",
+   "direction": "departure",
+   "title": "Ташкент-Южный",
    "brand": null,
    "fast": false,
-   "time_local": "00:13",
-   "days": "15",
+   "time_local": "00:10",
+   "days": "1234567",
    "via": null,
-   "station": "samarkand",
+   "station": "bukhara",
    "through": true,
    "cities": [
-    "Волжский"
+    "Ташкент"
    ],
    "quals": [
-    ""
+    "south"
    ]
   },
   {
@@ -100,13 +82,31 @@
    "title": "из Алата",
    "brand": null,
    "fast": false,
-   "time_local": "00:18",
-   "days": "124567",
+   "time_local": "00:15",
+   "days": "246",
    "via": null,
    "station": "navoi",
    "through": true,
    "cities": [
     "Алат"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "123Ф",
+   "direction": "arrival",
+   "title": "из Волжскийа",
+   "brand": null,
+   "fast": false,
+   "time_local": "00:20",
+   "days": "5",
+   "via": null,
+   "station": "samarkand",
+   "through": true,
+   "cities": [
+    "Волжский"
    ],
    "quals": [
     ""
@@ -119,7 +119,7 @@
    "brand": null,
    "fast": false,
    "time_local": "00:20",
-   "days": "67",
+   "days": "2367",
    "via": null,
    "station": "tashkent-central",
    "through": false,
@@ -128,6 +128,24 @@
    ],
    "quals": [
     ""
+   ]
+  },
+  {
+   "number": "056Ч",
+   "direction": "arrival",
+   "title": "из Ташкента-Южного",
+   "brand": null,
+   "fast": false,
+   "time_local": "00:20",
+   "days": "3467",
+   "via": null,
+   "station": "jizzakh",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "south"
    ]
   },
   {
@@ -149,15 +167,15 @@
    ]
   },
   {
-   "number": "056Ч",
-   "direction": "arrival",
-   "title": "из Ташкента-Южного",
+   "number": "071Ф",
+   "direction": "departure",
+   "title": "Ташкент-Южный",
    "brand": null,
    "fast": false,
-   "time_local": "00:20",
-   "days": "3467",
+   "time_local": "00:21",
+   "days": "246",
    "via": null,
-   "station": "jizzakh",
+   "station": "navoi",
    "through": true,
    "cities": [
     "Ташкент"
@@ -173,7 +191,7 @@
    "brand": null,
    "fast": false,
    "time_local": "00:22",
-   "days": "1",
+   "days": "125",
    "via": null,
    "station": "jizzakh",
    "through": true,
@@ -190,7 +208,7 @@
    "title": "Хива",
    "brand": null,
    "fast": false,
-   "time_local": "00:23",
+   "time_local": "00:22",
    "days": "3467",
    "via": null,
    "station": "jizzakh",
@@ -203,21 +221,39 @@
    ]
   },
   {
-   "number": "071Ф",
-   "direction": "departure",
-   "title": "Ташкент-Южный",
+   "number": "095Ф",
+   "direction": "arrival",
+   "title": "из Андижана 1",
    "brand": null,
    "fast": false,
    "time_local": "00:24",
-   "days": "124567",
+   "days": "45",
    "via": null,
-   "station": "navoi",
-   "through": true,
+   "station": "tashkent-central",
+   "through": false,
    "cities": [
-    "Ташкент"
+    "Андижан"
    ],
    "quals": [
-    "south"
+    "1"
+   ]
+  },
+  {
+   "number": "093Ф",
+   "direction": "arrival",
+   "title": "из Андижана 1",
+   "brand": null,
+   "fast": false,
+   "time_local": "00:24",
+   "days": "567",
+   "via": null,
+   "station": "tashkent-central",
+   "through": false,
+   "cities": [
+    "Андижан"
+   ],
+   "quals": [
+    "1"
    ]
   },
   {
@@ -254,24 +290,6 @@
    ],
    "quals": [
     "central"
-   ]
-  },
-  {
-   "number": "095Ф",
-   "direction": "arrival",
-   "title": "из Андижана 1",
-   "brand": null,
-   "fast": false,
-   "time_local": "00:29",
-   "days": "45",
-   "via": null,
-   "station": "tashkent-central",
-   "through": false,
-   "cities": [
-    "Андижан"
-   ],
-   "quals": [
-    "1"
    ]
   },
   {
@@ -352,8 +370,8 @@
    "title": "Ташкент-Центральный",
    "brand": null,
    "fast": false,
-   "time_local": "00:33",
-   "days": "15",
+   "time_local": "00:40",
+   "days": "5",
    "via": null,
    "station": "samarkand",
    "through": true,
@@ -362,42 +380,6 @@
    ],
    "quals": [
     "central"
-   ]
-  },
-  {
-   "number": "126Ф",
-   "direction": "arrival",
-   "title": "из Хивы",
-   "brand": null,
-   "fast": false,
-   "time_local": "00:45",
-   "days": "1347",
-   "via": null,
-   "station": "samarkand",
-   "through": true,
-   "cities": [
-    "Хива"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
-   "number": "126Ч",
-   "direction": "arrival",
-   "title": "из Ургенча",
-   "brand": null,
-   "fast": false,
-   "time_local": "00:45",
-   "days": "256",
-   "via": null,
-   "station": "samarkand",
-   "through": true,
-   "cities": [
-    "Ургенч"
-   ],
-   "quals": [
-    ""
    ]
   },
   {
@@ -419,18 +401,54 @@
    ]
   },
   {
-   "number": "076Ж",
+   "number": "129Ф",
    "direction": "arrival",
-   "title": "из Хивы",
+   "title": "из Андижана 1",
    "brand": null,
    "fast": false,
-   "time_local": "00:45",
-   "days": "3",
+   "time_local": "00:55",
+   "days": "2346",
    "via": null,
-   "station": "samarkand",
+   "station": "gulistan",
    "through": true,
    "cities": [
-    "Хива"
+    "Андижан"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
+   "number": "150Ф",
+   "direction": "arrival",
+   "title": "из Ташкента-Центрального",
+   "brand": null,
+   "fast": false,
+   "time_local": "00:56",
+   "days": "5",
+   "via": null,
+   "station": "navoi",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
+   "number": "129Ф",
+   "direction": "departure",
+   "title": "Термез",
+   "brand": null,
+   "fast": false,
+   "time_local": "00:58",
+   "days": "2346",
+   "via": null,
+   "station": "gulistan",
+   "through": true,
+   "cities": [
+    "Термез"
    ],
    "quals": [
     ""
@@ -442,7 +460,7 @@
    "title": "из Хивы",
    "brand": null,
    "fast": false,
-   "time_local": "00:49",
+   "time_local": "00:58",
    "days": "1457",
    "via": null,
    "station": "bukhara",
@@ -460,49 +478,13 @@
    "title": "из Шавата",
    "brand": null,
    "fast": false,
-   "time_local": "00:49",
+   "time_local": "00:58",
    "days": "236",
    "via": null,
    "station": "bukhara",
    "through": true,
    "cities": [
     "Шават"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
-   "number": "129Ф",
-   "direction": "arrival",
-   "title": "из Андижана 1",
-   "brand": null,
-   "fast": false,
-   "time_local": "00:55",
-   "days": "12346",
-   "via": null,
-   "station": "gulistan",
-   "through": true,
-   "cities": [
-    "Андижан"
-   ],
-   "quals": [
-    "1"
-   ]
-  },
-  {
-   "number": "129Ф",
-   "direction": "departure",
-   "title": "Термез",
-   "brand": null,
-   "fast": false,
-   "time_local": "00:58",
-   "days": "12346",
-   "via": null,
-   "station": "gulistan",
-   "through": true,
-   "cities": [
-    "Термез"
    ],
    "quals": [
     ""
@@ -527,120 +509,12 @@
    ]
   },
   {
-   "number": "076Ф",
-   "direction": "arrival",
-   "title": "из Ташкента-Южного",
-   "brand": null,
-   "fast": false,
-   "time_local": "01:01",
-   "days": "2",
-   "via": null,
-   "station": "jizzakh",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "south"
-   ]
-  },
-  {
-   "number": "125Ф",
-   "direction": "arrival",
-   "title": "из Андижана 1",
-   "brand": null,
-   "fast": false,
-   "time_local": "01:01",
-   "days": "2367",
-   "via": null,
-   "station": "jizzakh",
-   "through": true,
-   "cities": [
-    "Андижан"
-   ],
-   "quals": [
-    "1"
-   ]
-  },
-  {
-   "number": "072Ф",
-   "direction": "arrival",
-   "title": "из Ташкента-Южного",
-   "brand": null,
-   "fast": false,
-   "time_local": "01:01",
-   "days": "134567",
-   "via": null,
-   "station": "jizzakh",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "south"
-   ]
-  },
-  {
-   "number": "125Ч",
-   "direction": "arrival",
-   "title": "из Андижана 1",
-   "brand": null,
-   "fast": false,
-   "time_local": "01:01",
-   "days": "145",
-   "via": null,
-   "station": "jizzakh",
-   "through": true,
-   "cities": [
-    "Андижан"
-   ],
-   "quals": [
-    "1"
-   ]
-  },
-  {
-   "number": "076Ф",
-   "direction": "departure",
-   "title": "Хива",
-   "brand": null,
-   "fast": false,
-   "time_local": "01:04",
-   "days": "2",
-   "via": null,
-   "station": "jizzakh",
-   "through": true,
-   "cities": [
-    "Хива"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
-   "number": "125Ф",
-   "direction": "departure",
-   "title": "Хива",
-   "brand": null,
-   "fast": false,
-   "time_local": "01:04",
-   "days": "2367",
-   "via": null,
-   "station": "jizzakh",
-   "through": true,
-   "cities": [
-    "Хива"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
    "number": "054Щ",
    "direction": "arrival",
    "title": "из Кунграда",
    "brand": null,
    "fast": false,
-   "time_local": "01:04",
+   "time_local": "01:06",
    "days": "1234567",
    "via": null,
    "station": "navoi",
@@ -653,49 +527,13 @@
    ]
   },
   {
-   "number": "072Ф",
-   "direction": "departure",
-   "title": "Алат",
-   "brand": null,
-   "fast": false,
-   "time_local": "01:04",
-   "days": "134567",
-   "via": null,
-   "station": "jizzakh",
-   "through": true,
-   "cities": [
-    "Алат"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
-   "number": "125Ч",
-   "direction": "departure",
-   "title": "Ургенч",
-   "brand": null,
-   "fast": false,
-   "time_local": "01:04",
-   "days": "145",
-   "via": null,
-   "station": "jizzakh",
-   "through": true,
-   "cities": [
-    "Ургенч"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
    "number": "082Ф",
    "direction": "arrival",
    "title": "из Ташкента-Южного",
    "brand": null,
    "fast": false,
    "time_local": "01:07",
-   "days": "1",
+   "days": "1234567",
    "via": null,
    "station": "samarkand",
    "through": true,
@@ -713,7 +551,7 @@
    "brand": null,
    "fast": false,
    "time_local": "01:07",
-   "days": "1",
+   "days": "1234567",
    "via": null,
    "station": "samarkand",
    "through": true,
@@ -725,15 +563,15 @@
    ]
   },
   {
-   "number": "056Ж",
-   "direction": "departure",
-   "title": "Ташкент-Южный",
+   "number": "076Ф",
+   "direction": "arrival",
+   "title": "из Ташкента-Южного",
    "brand": null,
    "fast": false,
-   "time_local": "01:09",
-   "days": "1457",
+   "time_local": "01:08",
+   "days": "67",
    "via": null,
-   "station": "bukhara",
+   "station": "jizzakh",
    "through": true,
    "cities": [
     "Ташкент"
@@ -743,15 +581,83 @@
    ]
   },
   {
-   "number": "058Ь",
+   "number": "125Ф",
+   "direction": "arrival",
+   "title": "из Андижана 1",
+   "brand": null,
+   "fast": false,
+   "time_local": "01:08",
+   "days": "2367",
+   "via": null,
+   "station": "jizzakh",
+   "through": true,
+   "cities": [
+    "Андижан"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
+   "number": "072Ф",
+   "direction": "arrival",
+   "title": "из Ташкента-Южного",
+   "brand": null,
+   "fast": false,
+   "time_local": "01:08",
+   "days": "135",
+   "via": null,
+   "station": "jizzakh",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "south"
+   ]
+  },
+  {
+   "number": "125Ч",
+   "direction": "arrival",
+   "title": "из Андижана 1",
+   "brand": null,
+   "fast": false,
+   "time_local": "01:08",
+   "days": "145",
+   "via": null,
+   "station": "jizzakh",
+   "through": true,
+   "cities": [
+    "Андижан"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
+   "number": "150Ф",
+   "direction": "departure",
+   "title": "Астрахань-1",
+   "brand": null,
+   "fast": false,
+   "time_local": "01:10",
+   "days": "5",
+   "via": null,
+   "station": "navoi",
+   "through": true,
+   "cities": [],
+   "quals": []
+  },
+  {
+   "number": "054Щ",
    "direction": "departure",
    "title": "Ташкент-Южный",
    "brand": null,
    "fast": false,
-   "time_local": "01:09",
-   "days": "236",
+   "time_local": "01:10",
+   "days": "1234567",
    "via": null,
-   "station": "bukhara",
+   "station": "navoi",
    "through": true,
    "cities": [
     "Ташкент"
@@ -779,21 +685,111 @@
    ]
   },
   {
-   "number": "054Щ",
+   "number": "076Ф",
+   "direction": "departure",
+   "title": "Хива",
+   "brand": null,
+   "fast": false,
+   "time_local": "01:18",
+   "days": "67",
+   "via": null,
+   "station": "jizzakh",
+   "through": true,
+   "cities": [
+    "Хива"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "125Ф",
+   "direction": "departure",
+   "title": "Хива",
+   "brand": null,
+   "fast": false,
+   "time_local": "01:18",
+   "days": "2367",
+   "via": null,
+   "station": "jizzakh",
+   "through": true,
+   "cities": [
+    "Хива"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "056Ж",
    "direction": "departure",
    "title": "Ташкент-Южный",
    "brand": null,
    "fast": false,
-   "time_local": "01:12",
-   "days": "1234567",
+   "time_local": "01:18",
+   "days": "1457",
    "via": null,
-   "station": "navoi",
+   "station": "bukhara",
    "through": true,
    "cities": [
     "Ташкент"
    ],
    "quals": [
     "south"
+   ]
+  },
+  {
+   "number": "072Ф",
+   "direction": "departure",
+   "title": "Алат",
+   "brand": null,
+   "fast": false,
+   "time_local": "01:18",
+   "days": "135",
+   "via": null,
+   "station": "jizzakh",
+   "through": true,
+   "cities": [
+    "Алат"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "058Ь",
+   "direction": "departure",
+   "title": "Ташкент-Южный",
+   "brand": null,
+   "fast": false,
+   "time_local": "01:18",
+   "days": "236",
+   "via": null,
+   "station": "bukhara",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "south"
+   ]
+  },
+  {
+   "number": "125Ч",
+   "direction": "departure",
+   "title": "Ургенч",
+   "brand": null,
+   "fast": false,
+   "time_local": "01:18",
+   "days": "145",
+   "via": null,
+   "station": "jizzakh",
+   "through": true,
+   "cities": [
+    "Ургенч"
+   ],
+   "quals": [
+    ""
    ]
   },
   {
@@ -839,7 +835,7 @@
    "brand": null,
    "fast": false,
    "time_local": "01:27",
-   "days": "1",
+   "days": "1234567",
    "via": null,
    "station": "samarkand",
    "through": true,
@@ -857,7 +853,7 @@
    "brand": null,
    "fast": false,
    "time_local": "01:27",
-   "days": "1",
+   "days": "1234567",
    "via": null,
    "station": "samarkand",
    "through": true,
@@ -866,42 +862,6 @@
    ],
    "quals": [
     ""
-   ]
-  },
-  {
-   "number": "126Ф",
-   "direction": "departure",
-   "title": "Андижан 1",
-   "brand": null,
-   "fast": false,
-   "time_local": "01:30",
-   "days": "1347",
-   "via": null,
-   "station": "samarkand",
-   "through": true,
-   "cities": [
-    "Андижан"
-   ],
-   "quals": [
-    "1"
-   ]
-  },
-  {
-   "number": "126Ч",
-   "direction": "departure",
-   "title": "Андижан 1",
-   "brand": null,
-   "fast": false,
-   "time_local": "01:30",
-   "days": "256",
-   "via": null,
-   "station": "samarkand",
-   "through": true,
-   "cities": [
-    "Андижан"
-   ],
-   "quals": [
-    "1"
    ]
   },
   {
@@ -923,31 +883,13 @@
    ]
   },
   {
-   "number": "076Ж",
-   "direction": "departure",
-   "title": "Ташкент-Южный",
-   "brand": null,
-   "fast": false,
-   "time_local": "01:30",
-   "days": "3",
-   "via": null,
-   "station": "samarkand",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "south"
-   ]
-  },
-  {
    "number": "712Ф",
    "direction": "departure",
    "title": "Бухара 1",
    "brand": "Sharq",
    "fast": false,
    "time_local": "01:31",
-   "days": "1",
+   "days": "1234567",
    "via": null,
    "station": "navoi",
    "through": true,
@@ -965,7 +907,7 @@
    "brand": null,
    "fast": false,
    "time_local": "01:39",
-   "days": "1",
+   "days": "125",
    "via": null,
    "station": "samarkand",
    "through": true,
@@ -982,7 +924,7 @@
    "title": "из Ташкента-Южного",
    "brand": null,
    "fast": false,
-   "time_local": "01:42",
+   "time_local": "01:39",
    "days": "3467",
    "via": null,
    "station": "samarkand",
@@ -995,13 +937,67 @@
    ]
   },
   {
+   "number": "126Ф",
+   "direction": "arrival",
+   "title": "из Хивы",
+   "brand": null,
+   "fast": false,
+   "time_local": "01:40",
+   "days": "1347",
+   "via": null,
+   "station": "samarkand",
+   "through": true,
+   "cities": [
+    "Хива"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "126Ч",
+   "direction": "arrival",
+   "title": "из Ургенча",
+   "brand": null,
+   "fast": false,
+   "time_local": "01:40",
+   "days": "256",
+   "via": null,
+   "station": "samarkand",
+   "through": true,
+   "cities": [
+    "Ургенч"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "076Ж",
+   "direction": "arrival",
+   "title": "из Хивы",
+   "brand": null,
+   "fast": false,
+   "time_local": "01:40",
+   "days": "17",
+   "via": null,
+   "station": "samarkand",
+   "through": true,
+   "cities": [
+    "Хива"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
    "number": "058З",
    "direction": "departure",
    "title": "Шават",
    "brand": null,
    "fast": false,
    "time_local": "01:58",
-   "days": "1",
+   "days": "125",
    "via": null,
    "station": "samarkand",
    "through": true,
@@ -1013,30 +1009,12 @@
    ]
   },
   {
-   "number": "112Т",
-   "direction": "departure",
-   "title": "Ташкент-Южный",
-   "brand": null,
-   "fast": false,
-   "time_local": "02:00",
-   "days": "1234567",
-   "via": null,
-   "station": "tashkent-central",
-   "through": false,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "south"
-   ]
-  },
-  {
    "number": "056Ч",
    "direction": "departure",
    "title": "Хива",
    "brand": null,
    "fast": false,
-   "time_local": "02:02",
+   "time_local": "01:58",
    "days": "3467",
    "via": null,
    "station": "samarkand",
@@ -1049,13 +1027,139 @@
    ]
   },
   {
+   "number": "123Ф",
+   "direction": "arrival",
+   "title": "из Волжскийа",
+   "brand": null,
+   "fast": false,
+   "time_local": "01:59",
+   "days": "5",
+   "via": null,
+   "station": "jizzakh",
+   "through": true,
+   "cities": [
+    "Волжский"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "112Т",
+   "direction": "departure",
+   "title": "Ташкент-Южный",
+   "brand": null,
+   "fast": false,
+   "time_local": "02:00",
+   "days": "123456",
+   "via": null,
+   "station": "tashkent-central",
+   "through": false,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "south"
+   ]
+  },
+  {
+   "number": "126Ф",
+   "direction": "departure",
+   "title": "Андижан 1",
+   "brand": null,
+   "fast": false,
+   "time_local": "02:00",
+   "days": "1347",
+   "via": null,
+   "station": "samarkand",
+   "through": true,
+   "cities": [
+    "Андижан"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
+   "number": "126Ч",
+   "direction": "departure",
+   "title": "Андижан 1",
+   "brand": null,
+   "fast": false,
+   "time_local": "02:00",
+   "days": "256",
+   "via": null,
+   "station": "samarkand",
+   "through": true,
+   "cities": [
+    "Андижан"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
+   "number": "076Ж",
+   "direction": "departure",
+   "title": "Ташкент-Южный",
+   "brand": null,
+   "fast": false,
+   "time_local": "02:00",
+   "days": "17",
+   "via": null,
+   "station": "samarkand",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "south"
+   ]
+  },
+  {
+   "number": "123Ф",
+   "direction": "departure",
+   "title": "Ташкент-Центральный",
+   "brand": null,
+   "fast": false,
+   "time_local": "02:03",
+   "days": "5",
+   "via": null,
+   "station": "jizzakh",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
+   "number": "150Ф",
+   "direction": "arrival",
+   "title": "из Ташкента-Центрального",
+   "brand": null,
+   "fast": false,
+   "time_local": "02:05",
+   "days": "5",
+   "via": null,
+   "station": "bukhara",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
    "number": "129Ф",
    "direction": "arrival",
    "title": "из Андижана 1",
    "brand": null,
    "fast": false,
    "time_local": "02:09",
-   "days": "12346",
+   "days": "2346",
    "via": null,
    "station": "jizzakh",
    "through": true,
@@ -1067,12 +1171,48 @@
    ]
   },
   {
+   "number": "129Ф",
+   "direction": "departure",
+   "title": "Термез",
+   "brand": null,
+   "fast": false,
+   "time_local": "02:13",
+   "days": "2346",
+   "via": null,
+   "station": "jizzakh",
+   "through": true,
+   "cities": [
+    "Термез"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "071Ф",
+   "direction": "arrival",
+   "title": "из Алата",
+   "brand": null,
+   "fast": false,
+   "time_local": "02:15",
+   "days": "246",
+   "via": null,
+   "station": "samarkand",
+   "through": true,
+   "cities": [
+    "Алат"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
    "number": "056Ж",
    "direction": "arrival",
    "title": "из Хивы",
    "brand": null,
    "fast": false,
-   "time_local": "02:11",
+   "time_local": "02:16",
    "days": "1457",
    "via": null,
    "station": "navoi",
@@ -1090,7 +1230,7 @@
    "title": "из Шавата",
    "brand": null,
    "fast": false,
-   "time_local": "02:11",
+   "time_local": "02:16",
    "days": "236",
    "via": null,
    "station": "navoi",
@@ -1103,48 +1243,12 @@
    ]
   },
   {
-   "number": "123Ф",
-   "direction": "arrival",
-   "title": "из Волжскийа",
-   "brand": null,
-   "fast": false,
-   "time_local": "02:12",
-   "days": "15",
-   "via": null,
-   "station": "jizzakh",
-   "through": true,
-   "cities": [
-    "Волжский"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
-   "number": "129Ф",
-   "direction": "departure",
-   "title": "Термез",
-   "brand": null,
-   "fast": false,
-   "time_local": "02:13",
-   "days": "12346",
-   "via": null,
-   "station": "jizzakh",
-   "through": true,
-   "cities": [
-    "Термез"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
    "number": "056Ж",
    "direction": "departure",
    "title": "Ташкент-Южный",
    "brand": null,
    "fast": false,
-   "time_local": "02:15",
+   "time_local": "02:19",
    "days": "1457",
    "via": null,
    "station": "navoi",
@@ -1162,7 +1266,7 @@
    "title": "Ташкент-Южный",
    "brand": null,
    "fast": false,
-   "time_local": "02:15",
+   "time_local": "02:19",
    "days": "236",
    "via": null,
    "station": "navoi",
@@ -1172,114 +1276,6 @@
    ],
    "quals": [
     "south"
-   ]
-  },
-  {
-   "number": "123Ф",
-   "direction": "departure",
-   "title": "Ташкент-Центральный",
-   "brand": null,
-   "fast": false,
-   "time_local": "02:16",
-   "days": "15",
-   "via": null,
-   "station": "jizzakh",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "central"
-   ]
-  },
-  {
-   "number": "076Ф",
-   "direction": "arrival",
-   "title": "из Ташкента-Южного",
-   "brand": null,
-   "fast": false,
-   "time_local": "02:21",
-   "days": "2",
-   "via": null,
-   "station": "samarkand",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "south"
-   ]
-  },
-  {
-   "number": "125Ф",
-   "direction": "arrival",
-   "title": "из Андижана 1",
-   "brand": null,
-   "fast": false,
-   "time_local": "02:21",
-   "days": "2367",
-   "via": null,
-   "station": "samarkand",
-   "through": true,
-   "cities": [
-    "Андижан"
-   ],
-   "quals": [
-    "1"
-   ]
-  },
-  {
-   "number": "071Ф",
-   "direction": "arrival",
-   "title": "из Алата",
-   "brand": null,
-   "fast": false,
-   "time_local": "02:21",
-   "days": "124567",
-   "via": null,
-   "station": "samarkand",
-   "through": true,
-   "cities": [
-    "Алат"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
-   "number": "072Ф",
-   "direction": "arrival",
-   "title": "из Ташкента-Южного",
-   "brand": null,
-   "fast": false,
-   "time_local": "02:21",
-   "days": "134567",
-   "via": null,
-   "station": "samarkand",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "south"
-   ]
-  },
-  {
-   "number": "125Ч",
-   "direction": "arrival",
-   "title": "из Андижана 1",
-   "brand": null,
-   "fast": false,
-   "time_local": "02:21",
-   "days": "145",
-   "via": null,
-   "station": "samarkand",
-   "through": true,
-   "cities": [
-    "Андижан"
-   ],
-   "quals": [
-    "1"
    ]
   },
   {
@@ -1307,7 +1303,7 @@
    "brand": "Sharq",
    "fast": false,
    "time_local": "02:29",
-   "days": "1",
+   "days": "1234567",
    "via": null,
    "station": "bukhara",
    "through": false,
@@ -1319,13 +1315,31 @@
    ]
   },
   {
+   "number": "071Ф",
+   "direction": "departure",
+   "title": "Ташкент-Южный",
+   "brand": null,
+   "fast": false,
+   "time_local": "02:29",
+   "days": "246",
+   "via": null,
+   "station": "samarkand",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "south"
+   ]
+  },
+  {
    "number": "112Т",
    "direction": "arrival",
    "title": "из Ташкента-Центрального",
    "brand": null,
    "fast": false,
    "time_local": "02:30",
-   "days": "1234567",
+   "days": "123456",
    "via": null,
    "station": "tashkent-south",
    "through": false,
@@ -1334,6 +1348,78 @@
    ],
    "quals": [
     "central"
+   ]
+  },
+  {
+   "number": "076Ф",
+   "direction": "arrival",
+   "title": "из Ташкента-Южного",
+   "brand": null,
+   "fast": false,
+   "time_local": "02:35",
+   "days": "67",
+   "via": null,
+   "station": "samarkand",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "south"
+   ]
+  },
+  {
+   "number": "125Ф",
+   "direction": "arrival",
+   "title": "из Андижана 1",
+   "brand": null,
+   "fast": false,
+   "time_local": "02:35",
+   "days": "2367",
+   "via": null,
+   "station": "samarkand",
+   "through": true,
+   "cities": [
+    "Андижан"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
+   "number": "072Ф",
+   "direction": "arrival",
+   "title": "из Ташкента-Южного",
+   "brand": null,
+   "fast": false,
+   "time_local": "02:35",
+   "days": "135",
+   "via": null,
+   "station": "samarkand",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "south"
+   ]
+  },
+  {
+   "number": "125Ч",
+   "direction": "arrival",
+   "title": "из Андижана 1",
+   "brand": null,
+   "fast": false,
+   "time_local": "02:35",
+   "days": "145",
+   "via": null,
+   "station": "samarkand",
+   "through": true,
+   "cities": [
+    "Андижан"
+   ],
+   "quals": [
+    "1"
    ]
   },
   {
@@ -1355,31 +1441,13 @@
    ]
   },
   {
-   "number": "071Ф",
-   "direction": "departure",
-   "title": "Ташкент-Южный",
-   "brand": null,
-   "fast": false,
-   "time_local": "02:45",
-   "days": "124567",
-   "via": null,
-   "station": "samarkand",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "south"
-   ]
-  },
-  {
    "number": "124Ф",
    "direction": "arrival",
    "title": "из Ташкента-Центрального",
    "brand": null,
    "fast": false,
    "time_local": "02:46",
-   "days": "67",
+   "days": "2367",
    "via": null,
    "station": "jizzakh",
    "through": true,
@@ -1396,7 +1464,7 @@
    "title": "из Сарыасии",
    "brand": null,
    "fast": false,
-   "time_local": "02:48",
+   "time_local": "02:46",
    "days": "1234567",
    "via": null,
    "station": "qarshi",
@@ -1414,7 +1482,7 @@
    "title": "из Термеза",
    "brand": null,
    "fast": false,
-   "time_local": "02:48",
+   "time_local": "02:46",
    "days": "1234567",
    "via": null,
    "station": "qarshi",
@@ -1427,42 +1495,6 @@
    ]
   },
   {
-   "number": "126Ф",
-   "direction": "arrival",
-   "title": "из Хивы",
-   "brand": null,
-   "fast": false,
-   "time_local": "02:49",
-   "days": "1347",
-   "via": null,
-   "station": "jizzakh",
-   "through": true,
-   "cities": [
-    "Хива"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
-   "number": "126Ч",
-   "direction": "arrival",
-   "title": "из Ургенча",
-   "brand": null,
-   "fast": false,
-   "time_local": "02:49",
-   "days": "256",
-   "via": null,
-   "station": "jizzakh",
-   "through": true,
-   "cities": [
-    "Ургенч"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
    "number": "128Ф",
    "direction": "arrival",
    "title": "из Кунграда",
@@ -1475,24 +1507,6 @@
    "through": true,
    "cities": [
     "Кунград"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
-   "number": "076Ж",
-   "direction": "arrival",
-   "title": "из Хивы",
-   "brand": null,
-   "fast": false,
-   "time_local": "02:49",
-   "days": "3",
-   "via": null,
-   "station": "jizzakh",
-   "through": true,
-   "cities": [
-    "Хива"
    ],
    "quals": [
     ""
@@ -1505,7 +1519,7 @@
    "brand": null,
    "fast": false,
    "time_local": "02:50",
-   "days": "67",
+   "days": "2367",
    "via": null,
    "station": "jizzakh",
    "through": true,
@@ -1517,30 +1531,12 @@
    ]
   },
   {
-   "number": "126Ф",
-   "direction": "departure",
-   "title": "Андижан 1",
-   "brand": null,
-   "fast": false,
-   "time_local": "02:52",
-   "days": "1347",
-   "via": null,
-   "station": "jizzakh",
-   "through": true,
-   "cities": [
-    "Андижан"
-   ],
-   "quals": [
-    "1"
-   ]
-  },
-  {
    "number": "054Щ",
    "direction": "arrival",
    "title": "из Кунграда",
    "brand": null,
    "fast": false,
-   "time_local": "02:52",
+   "time_local": "02:50",
    "days": "1234567",
    "via": null,
    "station": "samarkand",
@@ -1550,24 +1546,6 @@
    ],
    "quals": [
     ""
-   ]
-  },
-  {
-   "number": "126Ч",
-   "direction": "departure",
-   "title": "Андижан 1",
-   "brand": null,
-   "fast": false,
-   "time_local": "02:52",
-   "days": "256",
-   "via": null,
-   "station": "jizzakh",
-   "through": true,
-   "cities": [
-    "Андижан"
-   ],
-   "quals": [
-    "1"
    ]
   },
   {
@@ -1589,49 +1567,13 @@
    ]
   },
   {
-   "number": "076Ж",
-   "direction": "departure",
-   "title": "Ташкент-Южный",
-   "brand": null,
-   "fast": false,
-   "time_local": "02:52",
-   "days": "3",
-   "via": null,
-   "station": "jizzakh",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "south"
-   ]
-  },
-  {
-   "number": "111Т",
-   "direction": "departure",
-   "title": "Ташкент-Центральный",
-   "brand": null,
-   "fast": false,
-   "time_local": "03:00",
-   "days": "1234567",
-   "via": null,
-   "station": "tashkent-south",
-   "through": false,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "central"
-   ]
-  },
-  {
    "number": "076Ф",
    "direction": "departure",
    "title": "Хива",
    "brand": null,
    "fast": false,
-   "time_local": "03:00",
-   "days": "2",
+   "time_local": "02:58",
+   "days": "67",
    "via": null,
    "station": "samarkand",
    "through": true,
@@ -1648,7 +1590,7 @@
    "title": "Хива",
    "brand": null,
    "fast": false,
-   "time_local": "03:00",
+   "time_local": "02:58",
    "days": "2367",
    "via": null,
    "station": "samarkand",
@@ -1666,8 +1608,8 @@
    "title": "Алат",
    "brand": null,
    "fast": false,
-   "time_local": "03:00",
-   "days": "134567",
+   "time_local": "02:58",
+   "days": "135",
    "via": null,
    "station": "samarkand",
    "through": true,
@@ -1684,7 +1626,7 @@
    "title": "Ургенч",
    "brand": null,
    "fast": false,
-   "time_local": "03:00",
+   "time_local": "02:58",
    "days": "145",
    "via": null,
    "station": "samarkand",
@@ -1697,12 +1639,62 @@
    ]
   },
   {
+   "number": "111Т",
+   "direction": "departure",
+   "title": "Ташкент-Центральный",
+   "brand": null,
+   "fast": false,
+   "time_local": "03:00",
+   "days": "123456",
+   "via": null,
+   "station": "tashkent-south",
+   "through": false,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
+   "number": "150Ф",
+   "direction": "departure",
+   "title": "Астрахань-1",
+   "brand": null,
+   "fast": false,
+   "time_local": "03:00",
+   "days": "5",
+   "via": null,
+   "station": "bukhara",
+   "through": true,
+   "cities": [],
+   "quals": []
+  },
+  {
+   "number": "054Щ",
+   "direction": "departure",
+   "title": "Ташкент-Южный",
+   "brand": null,
+   "fast": false,
+   "time_local": "03:05",
+   "days": "1234567",
+   "via": null,
+   "station": "samarkand",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "south"
+   ]
+  },
+  {
    "number": "082Г",
    "direction": "departure",
    "title": "Ташкент-Южный",
    "brand": null,
    "fast": false,
-   "time_local": "03:08",
+   "time_local": "03:12",
    "days": "1234567",
    "via": null,
    "station": "qarshi",
@@ -1720,7 +1712,7 @@
    "title": "Ташкент-Южный",
    "brand": null,
    "fast": false,
-   "time_local": "03:08",
+   "time_local": "03:12",
    "days": "1234567",
    "via": null,
    "station": "qarshi",
@@ -1733,15 +1725,105 @@
    ]
   },
   {
-   "number": "054Щ",
+   "number": "126Ф",
+   "direction": "arrival",
+   "title": "из Хивы",
+   "brand": null,
+   "fast": false,
+   "time_local": "03:19",
+   "days": "1347",
+   "via": null,
+   "station": "jizzakh",
+   "through": true,
+   "cities": [
+    "Хива"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "126Ч",
+   "direction": "arrival",
+   "title": "из Ургенча",
+   "brand": null,
+   "fast": false,
+   "time_local": "03:19",
+   "days": "256",
+   "via": null,
+   "station": "jizzakh",
+   "through": true,
+   "cities": [
+    "Ургенч"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "076Ж",
+   "direction": "arrival",
+   "title": "из Хивы",
+   "brand": null,
+   "fast": false,
+   "time_local": "03:19",
+   "days": "17",
+   "via": null,
+   "station": "jizzakh",
+   "through": true,
+   "cities": [
+    "Хива"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "126Ф",
+   "direction": "departure",
+   "title": "Андижан 1",
+   "brand": null,
+   "fast": false,
+   "time_local": "03:23",
+   "days": "1347",
+   "via": null,
+   "station": "jizzakh",
+   "through": true,
+   "cities": [
+    "Андижан"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
+   "number": "126Ч",
+   "direction": "departure",
+   "title": "Андижан 1",
+   "brand": null,
+   "fast": false,
+   "time_local": "03:23",
+   "days": "256",
+   "via": null,
+   "station": "jizzakh",
+   "through": true,
+   "cities": [
+    "Андижан"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
+   "number": "076Ж",
    "direction": "departure",
    "title": "Ташкент-Южный",
    "brand": null,
    "fast": false,
-   "time_local": "03:20",
-   "days": "1234567",
+   "time_local": "03:23",
+   "days": "17",
    "via": null,
-   "station": "samarkand",
+   "station": "jizzakh",
    "through": true,
    "cities": [
     "Ташкент"
@@ -1757,7 +1839,7 @@
    "brand": null,
    "fast": false,
    "time_local": "03:30",
-   "days": "1234567",
+   "days": "123456",
    "via": null,
    "station": "tashkent-central",
    "through": false,
@@ -1775,7 +1857,7 @@
    "brand": null,
    "fast": false,
    "time_local": "03:30",
-   "days": "12346",
+   "days": "2346",
    "via": null,
    "station": "samarkand",
    "through": true,
@@ -1847,7 +1929,7 @@
    "brand": null,
    "fast": false,
    "time_local": "03:38",
-   "days": "1",
+   "days": "1234567",
    "via": null,
    "station": "qarshi",
    "through": true,
@@ -1865,7 +1947,7 @@
    "brand": null,
    "fast": false,
    "time_local": "03:38",
-   "days": "1",
+   "days": "1234567",
    "via": null,
    "station": "qarshi",
    "through": true,
@@ -1883,7 +1965,7 @@
    "brand": null,
    "fast": false,
    "time_local": "03:48",
-   "days": "12346",
+   "days": "2346",
    "via": null,
    "station": "samarkand",
    "through": true,
@@ -1895,12 +1977,48 @@
    ]
   },
   {
+   "number": "071Ф",
+   "direction": "arrival",
+   "title": "из Алата",
+   "brand": null,
+   "fast": false,
+   "time_local": "03:48",
+   "days": "246",
+   "via": null,
+   "station": "jizzakh",
+   "through": true,
+   "cities": [
+    "Алат"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "071Ф",
+   "direction": "departure",
+   "title": "Ташкент-Южный",
+   "brand": null,
+   "fast": false,
+   "time_local": "03:50",
+   "days": "246",
+   "via": null,
+   "station": "jizzakh",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "south"
+   ]
+  },
+  {
    "number": "056Ж",
    "direction": "arrival",
    "title": "из Хивы",
    "brand": null,
    "fast": false,
-   "time_local": "03:53",
+   "time_local": "03:56",
    "days": "1457",
    "via": null,
    "station": "samarkand",
@@ -1918,7 +2036,7 @@
    "title": "из Шавата",
    "brand": null,
    "fast": false,
-   "time_local": "03:53",
+   "time_local": "03:56",
    "days": "236",
    "via": null,
    "station": "samarkand",
@@ -1931,49 +2049,13 @@
    ]
   },
   {
-   "number": "058З",
-   "direction": "arrival",
-   "title": "из Ташкента-Южного",
-   "brand": null,
-   "fast": false,
-   "time_local": "03:54",
-   "days": "1",
-   "via": null,
-   "station": "navoi",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "south"
-   ]
-  },
-  {
-   "number": "056Ч",
-   "direction": "arrival",
-   "title": "из Ташкента-Южного",
-   "brand": null,
-   "fast": false,
-   "time_local": "03:55",
-   "days": "3467",
-   "via": null,
-   "station": "navoi",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "south"
-   ]
-  },
-  {
    "number": "082Ф",
    "direction": "departure",
    "title": "Сарыасия",
    "brand": null,
    "fast": false,
    "time_local": "03:58",
-   "days": "1",
+   "days": "1234567",
    "via": null,
    "station": "qarshi",
    "through": true,
@@ -1991,7 +2073,7 @@
    "brand": null,
    "fast": false,
    "time_local": "03:58",
-   "days": "1",
+   "days": "1234567",
    "via": null,
    "station": "qarshi",
    "through": true,
@@ -2000,6 +2082,42 @@
    ],
    "quals": [
     ""
+   ]
+  },
+  {
+   "number": "058З",
+   "direction": "arrival",
+   "title": "из Ташкента-Южного",
+   "brand": null,
+   "fast": false,
+   "time_local": "03:58",
+   "days": "125",
+   "via": null,
+   "station": "navoi",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "south"
+   ]
+  },
+  {
+   "number": "056Ч",
+   "direction": "arrival",
+   "title": "из Ташкента-Южного",
+   "brand": null,
+   "fast": false,
+   "time_local": "03:58",
+   "days": "3467",
+   "via": null,
+   "station": "navoi",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "south"
    ]
   },
   {
@@ -2039,42 +2157,6 @@
    ]
   },
   {
-   "number": "126Ф",
-   "direction": "arrival",
-   "title": "из Хивы",
-   "brand": null,
-   "fast": false,
-   "time_local": "04:05",
-   "days": "1347",
-   "via": null,
-   "station": "gulistan",
-   "through": true,
-   "cities": [
-    "Хива"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
-   "number": "126Ч",
-   "direction": "arrival",
-   "title": "из Ургенча",
-   "brand": null,
-   "fast": false,
-   "time_local": "04:05",
-   "days": "256",
-   "via": null,
-   "station": "gulistan",
-   "through": true,
-   "cities": [
-    "Ургенч"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
    "number": "128Ф",
    "direction": "arrival",
    "title": "из Кунграда",
@@ -2093,60 +2175,6 @@
    ]
   },
   {
-   "number": "076Ж",
-   "direction": "arrival",
-   "title": "из Хивы",
-   "brand": null,
-   "fast": false,
-   "time_local": "04:05",
-   "days": "3",
-   "via": null,
-   "station": "gulistan",
-   "through": true,
-   "cities": [
-    "Хива"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
-   "number": "126Ф",
-   "direction": "departure",
-   "title": "Андижан 1",
-   "brand": null,
-   "fast": false,
-   "time_local": "04:07",
-   "days": "1347",
-   "via": null,
-   "station": "gulistan",
-   "through": true,
-   "cities": [
-    "Андижан"
-   ],
-   "quals": [
-    "1"
-   ]
-  },
-  {
-   "number": "126Ч",
-   "direction": "departure",
-   "title": "Андижан 1",
-   "brand": null,
-   "fast": false,
-   "time_local": "04:07",
-   "days": "256",
-   "via": null,
-   "station": "gulistan",
-   "through": true,
-   "cities": [
-    "Андижан"
-   ],
-   "quals": [
-    "1"
-   ]
-  },
-  {
    "number": "128Ф",
    "direction": "departure",
    "title": "Андижан 1",
@@ -2162,24 +2190,6 @@
    ],
    "quals": [
     "1"
-   ]
-  },
-  {
-   "number": "076Ж",
-   "direction": "departure",
-   "title": "Ташкент-Южный",
-   "brand": null,
-   "fast": false,
-   "time_local": "04:07",
-   "days": "3",
-   "via": null,
-   "station": "gulistan",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "south"
    ]
   },
   {
@@ -2206,7 +2216,7 @@
    "title": "Шават",
    "brand": null,
    "fast": false,
-   "time_local": "04:10",
+   "time_local": "04:11",
    "days": "125",
    "via": null,
    "station": "navoi",
@@ -2219,30 +2229,12 @@
    ]
   },
   {
-   "number": "056Ж",
-   "direction": "departure",
-   "title": "Ташкент-Южный",
-   "brand": null,
-   "fast": false,
-   "time_local": "04:10",
-   "days": "1457",
-   "via": null,
-   "station": "samarkand",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "south"
-   ]
-  },
-  {
    "number": "056Ч",
    "direction": "departure",
    "title": "Хива",
    "brand": null,
    "fast": false,
-   "time_local": "04:10",
+   "time_local": "04:11",
    "days": "3467",
    "via": null,
    "station": "navoi",
@@ -2252,24 +2244,6 @@
    ],
    "quals": [
     ""
-   ]
-  },
-  {
-   "number": "058Ь",
-   "direction": "departure",
-   "title": "Ташкент-Южный",
-   "brand": null,
-   "fast": false,
-   "time_local": "04:10",
-   "days": "236",
-   "via": null,
-   "station": "samarkand",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "south"
    ]
   },
   {
@@ -2291,31 +2265,13 @@
    ]
   },
   {
-   "number": "071Ф",
-   "direction": "arrival",
-   "title": "из Алата",
+   "number": "056Ж",
+   "direction": "departure",
+   "title": "Ташкент-Южный",
    "brand": null,
    "fast": false,
-   "time_local": "04:24",
-   "days": "124567",
-   "via": null,
-   "station": "jizzakh",
-   "through": true,
-   "cities": [
-    "Алат"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
-   "number": "124Ф",
-   "direction": "arrival",
-   "title": "из Ташкента-Центрального",
-   "brand": null,
-   "fast": false,
-   "time_local": "04:25",
-   "days": "67",
+   "time_local": "04:12",
+   "days": "1457",
    "via": null,
    "station": "samarkand",
    "through": true,
@@ -2323,19 +2279,19 @@
     "Ташкент"
    ],
    "quals": [
-    "central"
+    "south"
    ]
   },
   {
-   "number": "071Ф",
+   "number": "058Ь",
    "direction": "departure",
    "title": "Ташкент-Южный",
    "brand": null,
    "fast": false,
-   "time_local": "04:26",
-   "days": "124567",
+   "time_local": "04:12",
+   "days": "236",
    "via": null,
-   "station": "jizzakh",
+   "station": "samarkand",
    "through": true,
    "cities": [
     "Ташкент"
@@ -2350,7 +2306,7 @@
    "title": "из Кунграда",
    "brand": null,
    "fast": false,
-   "time_local": "04:39",
+   "time_local": "04:24",
    "days": "1234567",
    "via": null,
    "station": "jizzakh",
@@ -2363,13 +2319,49 @@
    ]
   },
   {
+   "number": "124Ф",
+   "direction": "arrival",
+   "title": "из Ташкента-Центрального",
+   "brand": null,
+   "fast": false,
+   "time_local": "04:25",
+   "days": "2367",
+   "via": null,
+   "station": "samarkand",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
+   "number": "054Щ",
+   "direction": "departure",
+   "title": "Ташкент-Южный",
+   "brand": null,
+   "fast": false,
+   "time_local": "04:26",
+   "days": "1234567",
+   "via": null,
+   "station": "jizzakh",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "south"
+   ]
+  },
+  {
    "number": "123Ф",
    "direction": "arrival",
    "title": "из Волжскийа",
    "brand": null,
    "fast": false,
-   "time_local": "04:48",
-   "days": "15",
+   "time_local": "04:35",
+   "days": "5",
    "via": null,
    "station": "tashkent-central",
    "through": false,
@@ -2381,15 +2373,105 @@
    ]
   },
   {
-   "number": "054Щ",
+   "number": "126Ф",
+   "direction": "arrival",
+   "title": "из Хивы",
+   "brand": null,
+   "fast": false,
+   "time_local": "04:36",
+   "days": "1347",
+   "via": null,
+   "station": "gulistan",
+   "through": true,
+   "cities": [
+    "Хива"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "126Ч",
+   "direction": "arrival",
+   "title": "из Ургенча",
+   "brand": null,
+   "fast": false,
+   "time_local": "04:36",
+   "days": "256",
+   "via": null,
+   "station": "gulistan",
+   "through": true,
+   "cities": [
+    "Ургенч"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "076Ж",
+   "direction": "arrival",
+   "title": "из Хивы",
+   "brand": null,
+   "fast": false,
+   "time_local": "04:36",
+   "days": "17",
+   "via": null,
+   "station": "gulistan",
+   "through": true,
+   "cities": [
+    "Хива"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "126Ф",
+   "direction": "departure",
+   "title": "Андижан 1",
+   "brand": null,
+   "fast": false,
+   "time_local": "04:38",
+   "days": "1347",
+   "via": null,
+   "station": "gulistan",
+   "through": true,
+   "cities": [
+    "Андижан"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
+   "number": "126Ч",
+   "direction": "departure",
+   "title": "Андижан 1",
+   "brand": null,
+   "fast": false,
+   "time_local": "04:38",
+   "days": "256",
+   "via": null,
+   "station": "gulistan",
+   "through": true,
+   "cities": [
+    "Андижан"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
+   "number": "076Ж",
    "direction": "departure",
    "title": "Ташкент-Южный",
    "brand": null,
    "fast": false,
-   "time_local": "04:49",
-   "days": "1234567",
+   "time_local": "04:38",
+   "days": "17",
    "via": null,
-   "station": "jizzakh",
+   "station": "gulistan",
    "through": true,
    "cities": [
     "Ташкент"
@@ -2405,7 +2487,7 @@
    "brand": null,
    "fast": false,
    "time_local": "04:50",
-   "days": "67",
+   "days": "2367",
    "via": null,
    "station": "samarkand",
    "through": true,
@@ -2435,24 +2517,6 @@
    ]
   },
   {
-   "number": "096Ф",
-   "direction": "departure",
-   "title": "Андижан 1",
-   "brand": null,
-   "fast": false,
-   "time_local": "04:55",
-   "days": "3",
-   "via": null,
-   "station": "tashkent-central",
-   "through": false,
-   "cities": [
-    "Андижан"
-   ],
-   "quals": [
-    "1"
-   ]
-  },
-  {
    "number": "315Г",
    "direction": "arrival",
    "title": "из Казани-Пасс.",
@@ -2476,7 +2540,7 @@
    "title": "из Сарыасии",
    "brand": null,
    "fast": false,
-   "time_local": "04:56",
+   "time_local": "05:00",
    "days": "1234567",
    "via": null,
    "station": "samarkand",
@@ -2494,7 +2558,7 @@
    "title": "из Термеза",
    "brand": null,
    "fast": false,
-   "time_local": "04:56",
+   "time_local": "05:00",
    "days": "1234567",
    "via": null,
    "station": "samarkand",
@@ -2507,49 +2571,13 @@
    ]
   },
   {
-   "number": "058З",
-   "direction": "arrival",
-   "title": "из Ташкента-Южного",
-   "brand": null,
-   "fast": false,
-   "time_local": "05:10",
-   "days": "1",
-   "via": null,
-   "station": "bukhara",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "south"
-   ]
-  },
-  {
-   "number": "771Ф",
-   "direction": "arrival",
-   "title": "из Бухары 1",
-   "brand": "Afrosiyob",
-   "fast": true,
-   "time_local": "05:11",
-   "days": "1234567",
-   "via": null,
-   "station": "samarkand",
-   "through": true,
-   "cities": [
-    "Бухара"
-   ],
-   "quals": [
-    "1"
-   ]
-  },
-  {
    "number": "076Ф",
    "direction": "arrival",
    "title": "из Ташкента-Южного",
    "brand": null,
    "fast": false,
-   "time_local": "05:12",
-   "days": "2",
+   "time_local": "05:02",
+   "days": "67",
    "via": null,
    "station": "navoi",
    "through": true,
@@ -2566,7 +2594,7 @@
    "title": "из Андижана 1",
    "brand": null,
    "fast": false,
-   "time_local": "05:12",
+   "time_local": "05:02",
    "days": "2367",
    "via": null,
    "station": "navoi",
@@ -2579,31 +2607,13 @@
    ]
   },
   {
-   "number": "056Ч",
-   "direction": "arrival",
-   "title": "из Ташкента-Южного",
-   "brand": null,
-   "fast": false,
-   "time_local": "05:12",
-   "days": "3467",
-   "via": null,
-   "station": "bukhara",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "south"
-   ]
-  },
-  {
    "number": "072Ф",
    "direction": "arrival",
    "title": "из Ташкента-Южного",
    "brand": null,
    "fast": false,
-   "time_local": "05:12",
-   "days": "134567",
+   "time_local": "05:02",
+   "days": "135",
    "via": null,
    "station": "navoi",
    "through": true,
@@ -2620,13 +2630,175 @@
    "title": "из Андижана 1",
    "brand": null,
    "fast": false,
-   "time_local": "05:12",
+   "time_local": "05:02",
    "days": "145",
    "via": null,
    "station": "navoi",
    "through": true,
    "cities": [
     "Андижан"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
+   "number": "058З",
+   "direction": "arrival",
+   "title": "из Ташкента-Южного",
+   "brand": null,
+   "fast": false,
+   "time_local": "05:03",
+   "days": "125",
+   "via": null,
+   "station": "bukhara",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "south"
+   ]
+  },
+  {
+   "number": "056Ч",
+   "direction": "arrival",
+   "title": "из Ташкента-Южного",
+   "brand": null,
+   "fast": false,
+   "time_local": "05:03",
+   "days": "3467",
+   "via": null,
+   "station": "bukhara",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "south"
+   ]
+  },
+  {
+   "number": "071Ф",
+   "direction": "arrival",
+   "title": "из Алата",
+   "brand": null,
+   "fast": false,
+   "time_local": "05:03",
+   "days": "246",
+   "via": null,
+   "station": "gulistan",
+   "through": true,
+   "cities": [
+    "Алат"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "076Ф",
+   "direction": "departure",
+   "title": "Хива",
+   "brand": null,
+   "fast": false,
+   "time_local": "05:06",
+   "days": "67",
+   "via": null,
+   "station": "navoi",
+   "through": true,
+   "cities": [
+    "Хива"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "125Ф",
+   "direction": "departure",
+   "title": "Хива",
+   "brand": null,
+   "fast": false,
+   "time_local": "05:06",
+   "days": "2367",
+   "via": null,
+   "station": "navoi",
+   "through": true,
+   "cities": [
+    "Хива"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "072Ф",
+   "direction": "departure",
+   "title": "Алат",
+   "brand": null,
+   "fast": false,
+   "time_local": "05:06",
+   "days": "135",
+   "via": null,
+   "station": "navoi",
+   "through": true,
+   "cities": [
+    "Алат"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "071Ф",
+   "direction": "departure",
+   "title": "Ташкент-Южный",
+   "brand": null,
+   "fast": false,
+   "time_local": "05:06",
+   "days": "246",
+   "via": null,
+   "station": "gulistan",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "south"
+   ]
+  },
+  {
+   "number": "125Ч",
+   "direction": "departure",
+   "title": "Ургенч",
+   "brand": null,
+   "fast": false,
+   "time_local": "05:06",
+   "days": "145",
+   "via": null,
+   "station": "navoi",
+   "through": true,
+   "cities": [
+    "Ургенч"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "771Ф",
+   "direction": "arrival",
+   "title": "из Бухары 1",
+   "brand": "Afrosiyob",
+   "fast": true,
+   "time_local": "05:11",
+   "days": "1234567",
+   "via": null,
+   "station": "samarkand",
+   "through": true,
+   "cities": [
+    "Бухара"
    ],
    "quals": [
     "1"
@@ -2651,42 +2823,6 @@
    ]
   },
   {
-   "number": "076Ф",
-   "direction": "departure",
-   "title": "Хива",
-   "brand": null,
-   "fast": false,
-   "time_local": "05:17",
-   "days": "2",
-   "via": null,
-   "station": "navoi",
-   "through": true,
-   "cities": [
-    "Хива"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
-   "number": "125Ф",
-   "direction": "departure",
-   "title": "Хива",
-   "brand": null,
-   "fast": false,
-   "time_local": "05:17",
-   "days": "2367",
-   "via": null,
-   "station": "navoi",
-   "through": true,
-   "cities": [
-    "Хива"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
    "number": "130Ф",
    "direction": "departure",
    "title": "Андижан 1",
@@ -2705,49 +2841,13 @@
    ]
   },
   {
-   "number": "072Ф",
-   "direction": "departure",
-   "title": "Алат",
-   "brand": null,
-   "fast": false,
-   "time_local": "05:17",
-   "days": "134567",
-   "via": null,
-   "station": "navoi",
-   "through": true,
-   "cities": [
-    "Алат"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
-   "number": "125Ч",
-   "direction": "departure",
-   "title": "Ургенч",
-   "brand": null,
-   "fast": false,
-   "time_local": "05:17",
-   "days": "145",
-   "via": null,
-   "station": "navoi",
-   "through": true,
-   "cities": [
-    "Ургенч"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
    "number": "711Ф",
    "direction": "departure",
    "title": "Ташкент-Центральный",
    "brand": "Sharq",
    "fast": false,
    "time_local": "05:20",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "bukhara",
    "through": false,
@@ -2756,6 +2856,24 @@
    ],
    "quals": [
     "central"
+   ]
+  },
+  {
+   "number": "096Ф",
+   "direction": "departure",
+   "title": "Андижан 1",
+   "brand": null,
+   "fast": false,
+   "time_local": "05:20",
+   "days": "3",
+   "via": null,
+   "station": "tashkent-central",
+   "through": false,
+   "cities": [
+    "Андижан"
+   ],
+   "quals": [
+    "1"
    ]
   },
   {
@@ -2777,42 +2895,6 @@
    ]
   },
   {
-   "number": "126Ф",
-   "direction": "arrival",
-   "title": "из Хивы",
-   "brand": null,
-   "fast": false,
-   "time_local": "05:23",
-   "days": "1347",
-   "via": null,
-   "station": "tashkent-south",
-   "through": true,
-   "cities": [
-    "Хива"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
-   "number": "126Ч",
-   "direction": "arrival",
-   "title": "из Ургенча",
-   "brand": null,
-   "fast": false,
-   "time_local": "05:23",
-   "days": "256",
-   "via": null,
-   "station": "tashkent-south",
-   "through": true,
-   "cities": [
-    "Ургенч"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
    "number": "128Ф",
    "direction": "arrival",
    "title": "из Кунграда",
@@ -2825,24 +2907,6 @@
    "through": true,
    "cities": [
     "Кунград"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
-   "number": "076Ж",
-   "direction": "arrival",
-   "title": "из Хивы",
-   "brand": null,
-   "fast": false,
-   "time_local": "05:23",
-   "days": "3",
-   "via": null,
-   "station": "tashkent-south",
-   "through": false,
-   "cities": [
-    "Хива"
    ],
    "quals": [
     ""
@@ -2864,24 +2928,6 @@
    ],
    "quals": [
     "1"
-   ]
-  },
-  {
-   "number": "056Ж",
-   "direction": "arrival",
-   "title": "из Хивы",
-   "brand": null,
-   "fast": false,
-   "time_local": "05:29",
-   "days": "1457",
-   "via": null,
-   "station": "jizzakh",
-   "through": true,
-   "cities": [
-    "Хива"
-   ],
-   "quals": [
-    ""
    ]
   },
   {
@@ -2921,15 +2967,15 @@
    ]
   },
   {
-   "number": "058Ь",
-   "direction": "arrival",
-   "title": "из Шавата",
+   "number": "058З",
+   "direction": "departure",
+   "title": "Шават",
    "brand": null,
    "fast": false,
-   "time_local": "05:29",
-   "days": "236",
+   "time_local": "05:30",
+   "days": "125",
    "via": null,
-   "station": "jizzakh",
+   "station": "bukhara",
    "through": true,
    "cities": [
     "Шават"
@@ -2939,15 +2985,51 @@
    ]
   },
   {
-   "number": "058З",
+   "number": "056Ч",
    "direction": "departure",
-   "title": "Шават",
+   "title": "Хива",
    "brand": null,
    "fast": false,
    "time_local": "05:30",
-   "days": "1",
+   "days": "3467",
    "via": null,
    "station": "bukhara",
+   "through": true,
+   "cities": [
+    "Хива"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "056Ж",
+   "direction": "arrival",
+   "title": "из Хивы",
+   "brand": null,
+   "fast": false,
+   "time_local": "05:31",
+   "days": "1457",
+   "via": null,
+   "station": "jizzakh",
+   "through": true,
+   "cities": [
+    "Хива"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "058Ь",
+   "direction": "arrival",
+   "title": "из Шавата",
+   "brand": null,
+   "fast": false,
+   "time_local": "05:31",
+   "days": "236",
+   "via": null,
+   "station": "jizzakh",
    "through": true,
    "cities": [
     "Шават"
@@ -2962,7 +3044,7 @@
    "title": "Ташкент-Южный",
    "brand": null,
    "fast": false,
-   "time_local": "05:31",
+   "time_local": "05:33",
    "days": "1457",
    "via": null,
    "station": "jizzakh",
@@ -2980,7 +3062,7 @@
    "title": "Ташкент-Южный",
    "brand": null,
    "fast": false,
-   "time_local": "05:31",
+   "time_local": "05:33",
    "days": "236",
    "via": null,
    "station": "jizzakh",
@@ -2993,24 +3075,6 @@
    ]
   },
   {
-   "number": "056Ч",
-   "direction": "departure",
-   "title": "Хива",
-   "brand": null,
-   "fast": false,
-   "time_local": "05:32",
-   "days": "3467",
-   "via": null,
-   "station": "bukhara",
-   "through": true,
-   "cities": [
-    "Хива"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
    "number": "127Ф",
    "direction": "departure",
    "title": "Кунград",
@@ -3020,6 +3084,24 @@
    "days": "23467",
    "via": null,
    "station": "samarkand",
+   "through": true,
+   "cities": [
+    "Кунград"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "054Щ",
+   "direction": "arrival",
+   "title": "из Кунграда",
+   "brand": null,
+   "fast": false,
+   "time_local": "05:39",
+   "days": "1234567",
+   "via": null,
+   "station": "gulistan",
    "through": true,
    "cities": [
     "Кунград"
@@ -3047,31 +3129,13 @@
    ]
   },
   {
-   "number": "071Ф",
-   "direction": "arrival",
-   "title": "из Алата",
-   "brand": null,
-   "fast": false,
-   "time_local": "05:45",
-   "days": "124567",
-   "via": null,
-   "station": "gulistan",
-   "through": true,
-   "cities": [
-    "Алат"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
-   "number": "071Ф",
+   "number": "054Щ",
    "direction": "departure",
    "title": "Ташкент-Южный",
    "brand": null,
    "fast": false,
-   "time_local": "05:47",
-   "days": "124567",
+   "time_local": "05:41",
+   "days": "1234567",
    "via": null,
    "station": "gulistan",
    "through": true,
@@ -3080,6 +3144,60 @@
    ],
    "quals": [
     "south"
+   ]
+  },
+  {
+   "number": "126Ф",
+   "direction": "arrival",
+   "title": "из Хивы",
+   "brand": null,
+   "fast": false,
+   "time_local": "05:54",
+   "days": "1347",
+   "via": null,
+   "station": "tashkent-south",
+   "through": true,
+   "cities": [
+    "Хива"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "126Ч",
+   "direction": "arrival",
+   "title": "из Ургенча",
+   "brand": null,
+   "fast": false,
+   "time_local": "05:54",
+   "days": "256",
+   "via": null,
+   "station": "tashkent-south",
+   "through": true,
+   "cities": [
+    "Ургенч"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "076Ж",
+   "direction": "arrival",
+   "title": "из Хивы",
+   "brand": null,
+   "fast": false,
+   "time_local": "05:54",
+   "days": "17",
+   "via": null,
+   "station": "tashkent-south",
+   "through": false,
+   "cities": [
+    "Хива"
+   ],
+   "quals": [
+    ""
    ]
   },
   {
@@ -3109,9 +3227,81 @@
    "brand": null,
    "fast": false,
    "time_local": "06:06",
-   "days": "12346",
+   "days": "2346",
    "via": null,
    "station": "qarshi",
+   "through": true,
+   "cities": [
+    "Андижан"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
+   "number": "076Ф",
+   "direction": "arrival",
+   "title": "из Ташкента-Южного",
+   "brand": null,
+   "fast": false,
+   "time_local": "06:08",
+   "days": "67",
+   "via": null,
+   "station": "bukhara",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "south"
+   ]
+  },
+  {
+   "number": "125Ф",
+   "direction": "arrival",
+   "title": "из Андижана 1",
+   "brand": null,
+   "fast": false,
+   "time_local": "06:08",
+   "days": "2367",
+   "via": null,
+   "station": "bukhara",
+   "through": true,
+   "cities": [
+    "Андижан"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
+   "number": "072Ф",
+   "direction": "arrival",
+   "title": "из Ташкента-Южного",
+   "brand": null,
+   "fast": false,
+   "time_local": "06:08",
+   "days": "135",
+   "via": null,
+   "station": "bukhara",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "south"
+   ]
+  },
+  {
+   "number": "125Ч",
+   "direction": "arrival",
+   "title": "из Андижана 1",
+   "brand": null,
+   "fast": false,
+   "time_local": "06:08",
+   "days": "145",
+   "via": null,
+   "station": "bukhara",
    "through": true,
    "cities": [
     "Андижан"
@@ -3127,7 +3317,7 @@
    "brand": "Afrosiyob",
    "fast": true,
    "time_local": "06:10",
-   "days": "567",
+   "days": "56",
    "via": null,
    "station": "tashkent-central",
    "through": false,
@@ -3139,90 +3329,18 @@
    ]
   },
   {
-   "number": "054Щ",
-   "direction": "arrival",
-   "title": "из Кунграда",
-   "brand": null,
-   "fast": false,
-   "time_local": "06:10",
-   "days": "1234567",
-   "via": null,
-   "station": "gulistan",
-   "through": true,
-   "cities": [
-    "Кунград"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
-   "number": "054Щ",
-   "direction": "departure",
-   "title": "Ташкент-Южный",
-   "brand": null,
-   "fast": false,
-   "time_local": "06:12",
-   "days": "1234567",
-   "via": null,
-   "station": "gulistan",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "south"
-   ]
-  },
-  {
    "number": "711Ф",
    "direction": "arrival",
    "title": "из Бухары 1",
    "brand": "Sharq",
    "fast": false,
    "time_local": "06:17",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "navoi",
    "through": true,
    "cities": [
     "Бухара"
-   ],
-   "quals": [
-    "1"
-   ]
-  },
-  {
-   "number": "126Ф",
-   "direction": "departure",
-   "title": "Андижан 1",
-   "brand": null,
-   "fast": false,
-   "time_local": "06:18",
-   "days": "1347",
-   "via": null,
-   "station": "tashkent-south",
-   "through": true,
-   "cities": [
-    "Андижан"
-   ],
-   "quals": [
-    "1"
-   ]
-  },
-  {
-   "number": "126Ч",
-   "direction": "departure",
-   "title": "Андижан 1",
-   "brand": null,
-   "fast": false,
-   "time_local": "06:18",
-   "days": "256",
-   "via": null,
-   "station": "tashkent-south",
-   "through": true,
-   "cities": [
-    "Андижан"
    ],
    "quals": [
     "1"
@@ -3265,75 +3383,75 @@
    ]
   },
   {
-   "number": "076Ф",
+   "number": "071Ф",
    "direction": "arrival",
-   "title": "из Ташкента-Южного",
+   "title": "из Алата",
    "brand": null,
    "fast": false,
-   "time_local": "06:28",
-   "days": "2",
+   "time_local": "06:23",
+   "days": "246",
+   "via": null,
+   "station": "tashkent-south",
+   "through": false,
+   "cities": [
+    "Алат"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "076Ф",
+   "direction": "departure",
+   "title": "Хива",
+   "brand": null,
+   "fast": false,
+   "time_local": "06:32",
+   "days": "67",
    "via": null,
    "station": "bukhara",
    "through": true,
    "cities": [
-    "Ташкент"
+    "Хива"
    ],
    "quals": [
-    "south"
+    ""
    ]
   },
   {
    "number": "125Ф",
-   "direction": "arrival",
-   "title": "из Андижана 1",
+   "direction": "departure",
+   "title": "Хива",
    "brand": null,
    "fast": false,
-   "time_local": "06:28",
+   "time_local": "06:32",
    "days": "2367",
    "via": null,
    "station": "bukhara",
    "through": true,
    "cities": [
-    "Андижан"
+    "Хива"
    ],
    "quals": [
-    "1"
-   ]
-  },
-  {
-   "number": "072Ф",
-   "direction": "arrival",
-   "title": "из Ташкента-Южного",
-   "brand": null,
-   "fast": false,
-   "time_local": "06:28",
-   "days": "134567",
-   "via": null,
-   "station": "bukhara",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "south"
+    ""
    ]
   },
   {
    "number": "125Ч",
-   "direction": "arrival",
-   "title": "из Андижана 1",
+   "direction": "departure",
+   "title": "Ургенч",
    "brand": null,
    "fast": false,
-   "time_local": "06:28",
+   "time_local": "06:32",
    "days": "145",
    "via": null,
    "station": "bukhara",
    "through": true,
    "cities": [
-    "Андижан"
+    "Ургенч"
    ],
    "quals": [
-    "1"
+    ""
    ]
   },
   {
@@ -3391,31 +3509,13 @@
    ]
   },
   {
-   "number": "301З",
-   "direction": "arrival",
-   "title": "из Душанбе 1",
-   "brand": null,
-   "fast": false,
-   "time_local": "06:34",
-   "days": "2",
-   "via": null,
-   "station": "qarshi",
-   "through": true,
-   "cities": [
-    "Душанбе"
-   ],
-   "quals": [
-    "1"
-   ]
-  },
-  {
    "number": "129Ф",
    "direction": "departure",
    "title": "Термез",
    "brand": null,
    "fast": false,
    "time_local": "06:36",
-   "days": "12346",
+   "days": "2346",
    "via": null,
    "station": "qarshi",
    "through": true,
@@ -3427,39 +3527,39 @@
    ]
   },
   {
-   "number": "076Ф",
+   "number": "126Ф",
    "direction": "departure",
-   "title": "Хива",
+   "title": "Андижан 1",
    "brand": null,
    "fast": false,
-   "time_local": "06:48",
-   "days": "2",
+   "time_local": "06:42",
+   "days": "1347",
    "via": null,
-   "station": "bukhara",
+   "station": "tashkent-south",
    "through": true,
    "cities": [
-    "Хива"
+    "Андижан"
    ],
    "quals": [
-    ""
+    "1"
    ]
   },
   {
-   "number": "125Ф",
+   "number": "126Ч",
    "direction": "departure",
-   "title": "Хива",
+   "title": "Андижан 1",
    "brand": null,
    "fast": false,
-   "time_local": "06:48",
-   "days": "2367",
+   "time_local": "06:42",
+   "days": "256",
    "via": null,
-   "station": "bukhara",
+   "station": "tashkent-south",
    "through": true,
    "cities": [
-    "Хива"
+    "Андижан"
    ],
    "quals": [
-    ""
+    "1"
    ]
   },
   {
@@ -3499,21 +3599,21 @@
    ]
   },
   {
-   "number": "125Ч",
-   "direction": "departure",
-   "title": "Ургенч",
+   "number": "301З",
+   "direction": "arrival",
+   "title": "из Душанбе 1",
    "brand": null,
    "fast": false,
-   "time_local": "06:48",
-   "days": "145",
+   "time_local": "06:49",
+   "days": "2",
    "via": null,
-   "station": "bukhara",
+   "station": "qarshi",
    "through": true,
    "cities": [
-    "Ургенч"
+    "Душанбе"
    ],
    "quals": [
-    ""
+    "1"
    ]
   },
   {
@@ -3553,48 +3653,12 @@
    ]
   },
   {
-   "number": "301З",
-   "direction": "departure",
-   "title": "Ташкент-Центральный",
-   "brand": null,
-   "fast": false,
-   "time_local": "06:54",
-   "days": "2",
-   "via": null,
-   "station": "qarshi",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "central"
-   ]
-  },
-  {
-   "number": "124Ф",
-   "direction": "arrival",
-   "title": "из Ташкента-Центрального",
-   "brand": null,
-   "fast": false,
-   "time_local": "06:55",
-   "days": "67",
-   "via": null,
-   "station": "navoi",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "central"
-   ]
-  },
-  {
    "number": "752Ж",
    "direction": "departure",
    "title": "Хива",
    "brand": "Jaloliddin Manguberdi",
    "fast": true,
-   "time_local": "07:00",
+   "time_local": "06:55",
    "days": "1234567",
    "via": null,
    "station": "tashkent-central",
@@ -3607,16 +3671,52 @@
    ]
   },
   {
-   "number": "071Ф",
+   "number": "124Ф",
    "direction": "arrival",
-   "title": "из Алата",
+   "title": "из Ташкента-Центрального",
    "brand": null,
    "fast": false,
-   "time_local": "07:03",
-   "days": "124567",
+   "time_local": "06:55",
+   "days": "2367",
+   "via": null,
+   "station": "navoi",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
+   "number": "054Щ",
+   "direction": "arrival",
+   "title": "из Кунграда",
+   "brand": null,
+   "fast": false,
+   "time_local": "06:57",
+   "days": "1234567",
    "via": null,
    "station": "tashkent-south",
    "through": false,
+   "cities": [
+    "Кунград"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "072Ф",
+   "direction": "departure",
+   "title": "Алат",
+   "brand": null,
+   "fast": false,
+   "time_local": "07:00",
+   "days": "135",
+   "via": null,
+   "station": "bukhara",
+   "through": true,
    "cities": [
     "Алат"
    ],
@@ -3667,7 +3767,7 @@
    "brand": null,
    "fast": false,
    "time_local": "07:06",
-   "days": "67",
+   "days": "2367",
    "via": null,
    "station": "navoi",
    "through": true,
@@ -3715,6 +3815,24 @@
    ]
   },
   {
+   "number": "730Ф",
+   "direction": "departure",
+   "title": "Андижан 1",
+   "brand": "O'zbekiston",
+   "fast": false,
+   "time_local": "07:10",
+   "days": "234567",
+   "via": null,
+   "station": "tashkent-central",
+   "through": false,
+   "cities": [
+    "Андижан"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
    "number": "751М",
    "direction": "departure",
    "title": "Ташкент-Центральный",
@@ -3733,21 +3851,21 @@
    ]
   },
   {
-   "number": "072Ф",
+   "number": "301З",
    "direction": "departure",
-   "title": "Алат",
+   "title": "Ташкент-Центральный",
    "brand": null,
    "fast": false,
-   "time_local": "07:18",
-   "days": "134567",
+   "time_local": "07:15",
+   "days": "2",
    "via": null,
-   "station": "bukhara",
+   "station": "qarshi",
    "through": true,
    "cities": [
-    "Алат"
+    "Ташкент"
    ],
    "quals": [
-    ""
+    "central"
    ]
   },
   {
@@ -3757,7 +3875,7 @@
    "brand": "O'zbekiston",
    "fast": false,
    "time_local": "07:20",
-   "days": "234567",
+   "days": "23456",
    "via": null,
    "station": "tashkent-central",
    "through": false,
@@ -3775,7 +3893,7 @@
    "brand": "O'zbekiston",
    "fast": false,
    "time_local": "07:20",
-   "days": "4567",
+   "days": "456",
    "via": null,
    "station": "andijan",
    "through": false,
@@ -3829,30 +3947,12 @@
    "brand": "Nasaf",
    "fast": false,
    "time_local": "07:28",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "samarkand",
    "through": true,
    "cities": [
     "Карши"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
-   "number": "054Щ",
-   "direction": "arrival",
-   "title": "из Кунграда",
-   "brand": null,
-   "fast": false,
-   "time_local": "07:28",
-   "days": "1234567",
-   "via": null,
-   "station": "tashkent-south",
-   "through": false,
-   "cities": [
-    "Кунград"
    ],
    "quals": [
     ""
@@ -3913,6 +4013,24 @@
    ]
   },
   {
+   "number": "731Ф",
+   "direction": "departure",
+   "title": "Ташкент-Центральный",
+   "brand": "O'zbekiston",
+   "fast": false,
+   "time_local": "07:40",
+   "days": "134567",
+   "via": null,
+   "station": "andijan",
+   "through": false,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
    "number": "751М",
    "direction": "departure",
    "title": "Ташкент-Центральный",
@@ -3936,7 +4054,7 @@
    "title": "из Бухары 1",
    "brand": "Afrosiyob",
    "fast": true,
-   "time_local": "07:42",
+   "time_local": "07:41",
    "days": "1234567",
    "via": null,
    "station": "tashkent-central",
@@ -3951,7 +4069,7 @@
   {
    "number": "768Ф",
    "direction": "departure",
-   "title": "Самарканд",
+   "title": "Бухара 1",
    "brand": "Afrosiyob",
    "fast": true,
    "time_local": "07:55",
@@ -3960,10 +4078,10 @@
    "station": "tashkent-central",
    "through": false,
    "cities": [
-    "Самарканд"
+    "Бухара"
    ],
    "quals": [
-    ""
+    "1"
    ]
   },
   {
@@ -3973,7 +4091,7 @@
    "brand": "O'zbekiston",
    "fast": false,
    "time_local": "07:57",
-   "days": "4567",
+   "days": "456",
    "via": null,
    "station": "margilan",
    "through": true,
@@ -3991,7 +4109,7 @@
    "brand": "O'zbekiston",
    "fast": false,
    "time_local": "08:00",
-   "days": "4567",
+   "days": "456",
    "via": null,
    "station": "margilan",
    "through": true,
@@ -4008,8 +4126,8 @@
    "title": "из Ташкента-Центрального",
    "brand": null,
    "fast": false,
-   "time_local": "08:03",
-   "days": "67",
+   "time_local": "08:07",
+   "days": "2367",
    "via": null,
    "station": "bukhara",
    "through": true,
@@ -4021,13 +4139,13 @@
    ]
   },
   {
-   "number": "094Ф",
+   "number": "098Ф",
    "direction": "departure",
    "title": "Андижан 1",
    "brand": null,
    "fast": false,
    "time_local": "08:10",
-   "days": "1",
+   "days": "6",
    "via": null,
    "station": "tashkent-central",
    "through": false,
@@ -4075,13 +4193,13 @@
    ]
   },
   {
-   "number": "098Ф",
+   "number": "094Ф",
    "direction": "departure",
    "title": "Андижан 1",
    "brand": null,
    "fast": false,
    "time_local": "08:10",
-   "days": "6",
+   "days": "16",
    "via": null,
    "station": "tashkent-central",
    "through": false,
@@ -4111,13 +4229,31 @@
    ]
   },
   {
+   "number": "780Ф",
+   "direction": "departure",
+   "title": "Самарканд",
+   "brand": null,
+   "fast": false,
+   "time_local": "08:17",
+   "days": "1",
+   "via": null,
+   "station": "tashkent-central",
+   "through": false,
+   "cities": [
+    "Самарканд"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
    "number": "770Ф",
    "direction": "departure",
    "title": "Самарканд",
    "brand": "Afrosiyob",
    "fast": true,
    "time_local": "08:20",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "tashkent-central",
    "through": false,
@@ -4207,7 +4343,7 @@
    "brand": "Afrosiyob",
    "fast": true,
    "time_local": "08:23",
-   "days": "567",
+   "days": "56",
    "via": null,
    "station": "samarkand",
    "through": true,
@@ -4261,7 +4397,7 @@
    "brand": "Nasaf",
    "fast": false,
    "time_local": "08:25",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "tashkent-central",
    "through": false,
@@ -4279,7 +4415,7 @@
    "brand": "O'zbekiston",
    "fast": false,
    "time_local": "08:32",
-   "days": "4567",
+   "days": "456",
    "via": null,
    "station": "kokand",
    "through": true,
@@ -4297,7 +4433,7 @@
    "brand": null,
    "fast": false,
    "time_local": "08:33",
-   "days": "67",
+   "days": "2367",
    "via": null,
    "station": "bukhara",
    "through": true,
@@ -4315,7 +4451,7 @@
    "brand": "Afrosiyob",
    "fast": true,
    "time_local": "08:33",
-   "days": "567",
+   "days": "56",
    "via": null,
    "station": "samarkand",
    "through": true,
@@ -4351,7 +4487,7 @@
    "brand": "O'zbekiston",
    "fast": false,
    "time_local": "08:35",
-   "days": "4567",
+   "days": "456",
    "via": null,
    "station": "kokand",
    "through": true,
@@ -4369,7 +4505,7 @@
    "brand": null,
    "fast": false,
    "time_local": "08:37",
-   "days": "1",
+   "days": "1234567",
    "via": null,
    "station": "nukus",
    "through": true,
@@ -4381,18 +4517,18 @@
    ]
   },
   {
-   "number": "301З",
+   "number": "731Ф",
    "direction": "arrival",
-   "title": "из Душанбе 1",
-   "brand": null,
+   "title": "из Андижана 1",
+   "brand": "O'zbekiston",
    "fast": false,
-   "time_local": "08:42",
-   "days": "2",
+   "time_local": "08:44",
+   "days": "134567",
    "via": null,
-   "station": "samarkand",
+   "station": "kokand",
    "through": true,
    "cities": [
-    "Душанбе"
+    "Андижан"
    ],
    "quals": [
     "1"
@@ -4405,7 +4541,7 @@
    "brand": "Sharq",
    "fast": false,
    "time_local": "08:45",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "tashkent-central",
    "through": false,
@@ -4459,9 +4595,27 @@
    "brand": "Afrosiyob",
    "fast": true,
    "time_local": "08:47",
-   "days": "1234567",
+   "days": "123456",
    "via": null,
    "station": "gulistan",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
+   "number": "731Ф",
+   "direction": "departure",
+   "title": "Ташкент-Центральный",
+   "brand": "O'zbekiston",
+   "fast": false,
+   "time_local": "08:47",
+   "days": "134567",
+   "via": null,
+   "station": "kokand",
    "through": true,
    "cities": [
     "Ташкент"
@@ -4477,7 +4631,7 @@
    "brand": "Afrosiyob",
    "fast": true,
    "time_local": "08:48",
-   "days": "1234567",
+   "days": "123456",
    "via": null,
    "station": "gulistan",
    "through": true,
@@ -4531,7 +4685,7 @@
    "brand": null,
    "fast": false,
    "time_local": "08:57",
-   "days": "1",
+   "days": "1234567",
    "via": null,
    "station": "nukus",
    "through": true,
@@ -4561,33 +4715,33 @@
    ]
   },
   {
+   "number": "301З",
+   "direction": "arrival",
+   "title": "из Душанбе 1",
+   "brand": null,
+   "fast": false,
+   "time_local": "09:03",
+   "days": "2",
+   "via": null,
+   "station": "samarkand",
+   "through": true,
+   "cities": [
+    "Душанбе"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
    "number": "770Ф",
    "direction": "arrival",
    "title": "из Ташкента-Центрального",
    "brand": "Afrosiyob",
    "fast": true,
    "time_local": "09:12",
-   "days": "7",
-   "via": null,
-   "station": "gulistan",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "central"
-   ]
-  },
-  {
-   "number": "752Ж",
-   "direction": "arrival",
-   "title": "из Ташкента-Центрального",
-   "brand": "Jaloliddin Manguberdi",
-   "fast": true,
-   "time_local": "09:13",
    "days": "1234567",
    "via": null,
-   "station": "samarkand",
+   "station": "gulistan",
    "through": true,
    "cities": [
     "Ташкент"
@@ -4603,7 +4757,7 @@
    "brand": "Afrosiyob",
    "fast": true,
    "time_local": "09:13",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "gulistan",
    "through": true,
@@ -4615,49 +4769,13 @@
    ]
   },
   {
-   "number": "730Ф",
-   "direction": "departure",
-   "title": "Андижан 1",
-   "brand": "O'zbekiston",
-   "fast": false,
-   "time_local": "09:20",
-   "days": "1234567",
-   "via": null,
-   "station": "tashkent-central",
-   "through": false,
-   "cities": [
-    "Андижан"
-   ],
-   "quals": [
-    "1"
-   ]
-  },
-  {
-   "number": "096Ф",
+   "number": "752Ж",
    "direction": "arrival",
    "title": "из Ташкента-Центрального",
-   "brand": null,
-   "fast": false,
-   "time_local": "09:21",
-   "days": "3",
-   "via": null,
-   "station": "namangan",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "central"
-   ]
-  },
-  {
-   "number": "301З",
-   "direction": "departure",
-   "title": "Ташкент-Центральный",
-   "brand": null,
-   "fast": false,
-   "time_local": "09:22",
-   "days": "2",
+   "brand": "Jaloliddin Manguberdi",
+   "fast": true,
+   "time_local": "09:14",
+   "days": "1234567",
    "via": null,
    "station": "samarkand",
    "through": true,
@@ -4674,7 +4792,7 @@
    "title": "Хива",
    "brand": "Jaloliddin Manguberdi",
    "fast": true,
-   "time_local": "09:23",
+   "time_local": "09:24",
    "days": "1234567",
    "via": null,
    "station": "samarkand",
@@ -4687,21 +4805,21 @@
    ]
   },
   {
-   "number": "096Ф",
+   "number": "301З",
    "direction": "departure",
-   "title": "Андижан 1",
+   "title": "Ташкент-Центральный",
    "brand": null,
    "fast": false,
-   "time_local": "09:26",
-   "days": "3",
+   "time_local": "09:28",
+   "days": "2",
    "via": null,
-   "station": "namangan",
+   "station": "samarkand",
    "through": true,
    "cities": [
-    "Андижан"
+    "Ташкент"
    ],
    "quals": [
-    "1"
+    "central"
    ]
   },
   {
@@ -4711,7 +4829,7 @@
    "brand": "Nasaf",
    "fast": false,
    "time_local": "09:29",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "gulistan",
    "through": true,
@@ -4729,7 +4847,7 @@
    "brand": "Nasaf",
    "fast": false,
    "time_local": "09:31",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "gulistan",
    "through": true,
@@ -4747,7 +4865,7 @@
    "brand": "Afrosiyob",
    "fast": true,
    "time_local": "09:32",
-   "days": "567",
+   "days": "56",
    "via": null,
    "station": "navoi",
    "through": true,
@@ -4765,7 +4883,7 @@
    "brand": "Nasaf",
    "fast": false,
    "time_local": "09:35",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "jizzakh",
    "through": true,
@@ -4783,7 +4901,7 @@
    "brand": "Sharq",
    "fast": false,
    "time_local": "09:35",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "jizzakh",
    "through": true,
@@ -4801,7 +4919,7 @@
    "brand": "Afrosiyob",
    "fast": true,
    "time_local": "09:35",
-   "days": "567",
+   "days": "56",
    "via": null,
    "station": "navoi",
    "through": true,
@@ -4819,7 +4937,7 @@
    "brand": "Afrosiyob",
    "fast": true,
    "time_local": "09:37",
-   "days": "1234567",
+   "days": "123456",
    "via": null,
    "station": "jizzakh",
    "through": true,
@@ -4837,7 +4955,7 @@
    "brand": "Nasaf",
    "fast": false,
    "time_local": "09:38",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "jizzakh",
    "through": true,
@@ -4855,7 +4973,7 @@
    "brand": "Sharq",
    "fast": false,
    "time_local": "09:38",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "jizzakh",
    "through": true,
@@ -4873,7 +4991,7 @@
    "brand": "Afrosiyob",
    "fast": true,
    "time_local": "09:39",
-   "days": "1234567",
+   "days": "123456",
    "via": null,
    "station": "jizzakh",
    "through": true,
@@ -4921,6 +5039,24 @@
    ]
   },
   {
+   "number": "096Ф",
+   "direction": "arrival",
+   "title": "из Ташкента-Центрального",
+   "brand": null,
+   "fast": false,
+   "time_local": "09:41",
+   "days": "3",
+   "via": null,
+   "station": "namangan",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
    "number": "766Ф",
    "direction": "arrival",
    "title": "из Ташкента-Центрального",
@@ -4939,13 +5075,31 @@
    ]
   },
   {
+   "number": "096Ф",
+   "direction": "departure",
+   "title": "Андижан 1",
+   "brand": null,
+   "fast": false,
+   "time_local": "09:46",
+   "days": "3",
+   "via": null,
+   "station": "namangan",
+   "through": true,
+   "cities": [
+    "Андижан"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
    "number": "710Ф",
    "direction": "arrival",
    "title": "из Ташкента-Центрального",
    "brand": "Sharq",
    "fast": false,
    "time_local": "09:49",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "gulistan",
    "through": true,
@@ -4963,7 +5117,7 @@
    "brand": "Sharq",
    "fast": false,
    "time_local": "09:52",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "gulistan",
    "through": true,
@@ -4999,7 +5153,7 @@
    "brand": "Afrosiyob",
    "fast": true,
    "time_local": "10:02",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "jizzakh",
    "through": true,
@@ -5017,7 +5171,7 @@
    "brand": "Afrosiyob",
    "fast": true,
    "time_local": "10:04",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "jizzakh",
    "through": true,
@@ -5071,10 +5225,28 @@
    "brand": "Afrosiyob",
    "fast": true,
    "time_local": "10:10",
-   "days": "567",
+   "days": "56",
    "via": null,
    "station": "bukhara",
    "through": false,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
+   "number": "768Ф",
+   "direction": "arrival",
+   "title": "из Ташкента-Центрального",
+   "brand": "Afrosiyob",
+   "fast": true,
+   "time_local": "10:14",
+   "days": "1234567",
+   "via": null,
+   "station": "samarkand",
+   "through": true,
    "cities": [
     "Ташкент"
    ],
@@ -5101,21 +5273,57 @@
    ]
   },
   {
-   "number": "768Ф",
+   "number": "730Ф",
    "direction": "arrival",
    "title": "из Ташкента-Центрального",
-   "brand": "Afrosiyob",
-   "fast": true,
-   "time_local": "10:25",
-   "days": "1234567",
+   "brand": "O'zbekiston",
+   "fast": false,
+   "time_local": "10:21",
+   "days": "234567",
    "via": null,
-   "station": "samarkand",
-   "through": false,
+   "station": "kokand",
+   "through": true,
    "cities": [
     "Ташкент"
    ],
    "quals": [
     "central"
+   ]
+  },
+  {
+   "number": "730Ф",
+   "direction": "departure",
+   "title": "Андижан 1",
+   "brand": "O'zbekiston",
+   "fast": false,
+   "time_local": "10:24",
+   "days": "234567",
+   "via": null,
+   "station": "kokand",
+   "through": true,
+   "cities": [
+    "Андижан"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
+   "number": "768Ф",
+   "direction": "departure",
+   "title": "Бухара 1",
+   "brand": "Afrosiyob",
+   "fast": true,
+   "time_local": "10:24",
+   "days": "1234567",
+   "via": null,
+   "station": "samarkand",
+   "through": true,
+   "cities": [
+    "Бухара"
+   ],
+   "quals": [
+    "1"
    ]
   },
   {
@@ -5125,7 +5333,7 @@
    "brand": "O'zbekiston",
    "fast": false,
    "time_local": "10:26",
-   "days": "234567",
+   "days": "23456",
    "via": null,
    "station": "kokand",
    "through": true,
@@ -5143,7 +5351,7 @@
    "brand": "Nasaf",
    "fast": false,
    "time_local": "10:28",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "jizzakh",
    "through": true,
@@ -5161,7 +5369,7 @@
    "brand": "O'zbekiston",
    "fast": false,
    "time_local": "10:29",
-   "days": "234567",
+   "days": "23456",
    "via": null,
    "station": "kokand",
    "through": true,
@@ -5179,7 +5387,7 @@
    "brand": "Nasaf",
    "fast": false,
    "time_local": "10:31",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "jizzakh",
    "through": true,
@@ -5188,6 +5396,24 @@
    ],
    "quals": [
     ""
+   ]
+  },
+  {
+   "number": "780Ф",
+   "direction": "arrival",
+   "title": "из Ташкента-Центрального",
+   "brand": null,
+   "fast": false,
+   "time_local": "10:38",
+   "days": "1",
+   "via": null,
+   "station": "samarkand",
+   "through": false,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
    ]
   },
   {
@@ -5209,13 +5435,31 @@
    ]
   },
   {
+   "number": "754Ж",
+   "direction": "departure",
+   "title": "Хива",
+   "brand": null,
+   "fast": false,
+   "time_local": "10:45",
+   "days": "46",
+   "via": null,
+   "station": "tashkent-central",
+   "through": false,
+   "cities": [
+    "Хива"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
    "number": "710Ф",
    "direction": "arrival",
    "title": "из Ташкента-Центрального",
    "brand": "Sharq",
    "fast": false,
    "time_local": "10:49",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "jizzakh",
    "through": true,
@@ -5233,7 +5477,7 @@
    "brand": "Afrosiyob",
    "fast": true,
    "time_local": "10:50",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "samarkand",
    "through": false,
@@ -5251,7 +5495,7 @@
    "brand": "Sharq",
    "fast": false,
    "time_local": "10:52",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "jizzakh",
    "through": true,
@@ -5287,7 +5531,7 @@
    "brand": "Nasaf",
    "fast": false,
    "time_local": "10:55",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "gulistan",
    "through": true,
@@ -5305,7 +5549,7 @@
    "brand": "Sharq",
    "fast": false,
    "time_local": "10:55",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "gulistan",
    "through": true,
@@ -5317,15 +5561,15 @@
    ]
   },
   {
-   "number": "751М",
-   "direction": "departure",
-   "title": "Ташкент-Центральный",
-   "brand": "Jaloliddin Manguberdi",
-   "fast": true,
-   "time_local": "10:57",
-   "days": "1234567",
+   "number": "730Ф",
+   "direction": "arrival",
+   "title": "из Ташкента-Центрального",
+   "brand": "O'zbekiston",
+   "fast": false,
+   "time_local": "10:56",
+   "days": "234567",
    "via": null,
-   "station": "bukhara",
+   "station": "margilan",
    "through": true,
    "cities": [
     "Ташкент"
@@ -5359,7 +5603,7 @@
    "brand": "Nasaf",
    "fast": false,
    "time_local": "10:58",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "gulistan",
    "through": true,
@@ -5377,9 +5621,27 @@
    "brand": "Sharq",
    "fast": false,
    "time_local": "10:58",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "gulistan",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
+   "number": "751М",
+   "direction": "departure",
+   "title": "Ташкент-Центральный",
+   "brand": "Jaloliddin Manguberdi",
+   "fast": true,
+   "time_local": "10:58",
+   "days": "1234567",
+   "via": null,
+   "station": "bukhara",
    "through": true,
    "cities": [
     "Ташкент"
@@ -5395,12 +5657,30 @@
    "brand": "Afrosiyob",
    "fast": true,
    "time_local": "10:59",
-   "days": "1234567",
+   "days": "123456",
    "via": null,
    "station": "samarkand",
    "through": true,
    "cities": [
     "Бухара"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
+   "number": "730Ф",
+   "direction": "departure",
+   "title": "Андижан 1",
+   "brand": "O'zbekiston",
+   "fast": false,
+   "time_local": "10:59",
+   "days": "234567",
+   "via": null,
+   "station": "margilan",
+   "through": true,
+   "cities": [
+    "Андижан"
    ],
    "quals": [
     "1"
@@ -5425,51 +5705,15 @@
    ]
   },
   {
-   "number": "301З",
-   "direction": "arrival",
-   "title": "из Душанбе 1",
-   "brand": null,
-   "fast": false,
-   "time_local": "11:01",
-   "days": "2",
-   "via": null,
-   "station": "jizzakh",
-   "through": true,
-   "cities": [
-    "Душанбе"
-   ],
-   "quals": [
-    "1"
-   ]
-  },
-  {
    "number": "730З",
    "direction": "arrival",
    "title": "из Ташкента-Центрального",
    "brand": "O'zbekiston",
    "fast": false,
    "time_local": "11:02",
-   "days": "234567",
+   "days": "23456",
    "via": null,
    "station": "margilan",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "central"
-   ]
-  },
-  {
-   "number": "301З",
-   "direction": "departure",
-   "title": "Ташкент-Центральный",
-   "brand": null,
-   "fast": false,
-   "time_local": "11:03",
-   "days": "2",
-   "via": null,
-   "station": "jizzakh",
    "through": true,
    "cities": [
     "Ташкент"
@@ -5485,7 +5729,7 @@
    "brand": "O'zbekiston",
    "fast": false,
    "time_local": "11:05",
-   "days": "234567",
+   "days": "23456",
    "via": null,
    "station": "margilan",
    "through": true,
@@ -5497,57 +5741,57 @@
    ]
   },
   {
-   "number": "123Ф",
+   "number": "301З",
    "direction": "arrival",
-   "title": "из Волжскийа",
+   "title": "из Душанбе 1",
    "brand": null,
    "fast": false,
-   "time_local": "11:09",
-   "days": "47",
+   "time_local": "11:05",
+   "days": "2",
+   "via": null,
+   "station": "jizzakh",
+   "through": true,
+   "cities": [
+    "Душанбе"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
+   "number": "301З",
+   "direction": "departure",
+   "title": "Ташкент-Центральный",
+   "brand": null,
+   "fast": false,
+   "time_local": "11:08",
+   "days": "2",
+   "via": null,
+   "station": "jizzakh",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
+   "number": "150Ф",
+   "direction": "arrival",
+   "title": "из Ташкента-Центрального",
+   "brand": null,
+   "fast": false,
+   "time_local": "11:10",
+   "days": "5",
    "via": null,
    "station": "nukus",
    "through": true,
    "cities": [
-    "Волжский"
+    "Ташкент"
    ],
    "quals": [
-    ""
-   ]
-  },
-  {
-   "number": "126Ф",
-   "direction": "arrival",
-   "title": "из Хивы",
-   "brand": null,
-   "fast": false,
-   "time_local": "11:12",
-   "days": "1347",
-   "via": null,
-   "station": "kokand",
-   "through": true,
-   "cities": [
-    "Хива"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
-   "number": "126Ч",
-   "direction": "arrival",
-   "title": "из Ургенча",
-   "brand": null,
-   "fast": false,
-   "time_local": "11:12",
-   "days": "256",
-   "via": null,
-   "station": "kokand",
-   "through": true,
-   "cities": [
-    "Ургенч"
-   ],
-   "quals": [
-    ""
+    "central"
    ]
   },
   {
@@ -5569,39 +5813,21 @@
    ]
   },
   {
-   "number": "126Ф",
-   "direction": "departure",
-   "title": "Андижан 1",
+   "number": "123Ф",
+   "direction": "arrival",
+   "title": "из Волжскийа",
    "brand": null,
    "fast": false,
-   "time_local": "11:16",
-   "days": "1347",
+   "time_local": "11:15",
+   "days": "4",
    "via": null,
-   "station": "kokand",
+   "station": "nukus",
    "through": true,
    "cities": [
-    "Андижан"
+    "Волжский"
    ],
    "quals": [
-    "1"
-   ]
-  },
-  {
-   "number": "126Ч",
-   "direction": "departure",
-   "title": "Андижан 1",
-   "brand": null,
-   "fast": false,
-   "time_local": "11:16",
-   "days": "256",
-   "via": null,
-   "station": "kokand",
-   "through": true,
-   "cities": [
-    "Андижан"
-   ],
-   "quals": [
-    "1"
+    ""
    ]
   },
   {
@@ -5611,7 +5837,7 @@
    "brand": null,
    "fast": false,
    "time_local": "11:20",
-   "days": "1",
+   "days": "125",
    "via": null,
    "station": "urgench",
    "through": true,
@@ -5628,7 +5854,7 @@
    "title": "из Ташкента-Южного",
    "brand": null,
    "fast": false,
-   "time_local": "11:25",
+   "time_local": "11:20",
    "days": "3467",
    "via": null,
    "station": "urgench",
@@ -5641,13 +5867,45 @@
    ]
   },
   {
-   "number": "096Ф",
+   "number": "768Ф",
    "direction": "arrival",
    "title": "из Ташкента-Центрального",
+   "brand": "Afrosiyob",
+   "fast": true,
+   "time_local": "11:23",
+   "days": "1234567",
+   "via": null,
+   "station": "navoi",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
+   "number": "150Ф",
+   "direction": "departure",
+   "title": "Астрахань-1",
    "brand": null,
    "fast": false,
-   "time_local": "11:30",
-   "days": "3",
+   "time_local": "11:28",
+   "days": "5",
+   "via": null,
+   "station": "nukus",
+   "through": true,
+   "cities": [],
+   "quals": []
+  },
+  {
+   "number": "730Ф",
+   "direction": "arrival",
+   "title": "из Ташкента-Центрального",
+   "brand": "O'zbekiston",
+   "fast": false,
+   "time_local": "11:33",
+   "days": "234567",
    "via": null,
    "station": "andijan",
    "through": false,
@@ -5659,13 +5917,31 @@
    ]
   },
   {
+   "number": "768Ф",
+   "direction": "departure",
+   "title": "Бухара 1",
+   "brand": "Afrosiyob",
+   "fast": true,
+   "time_local": "11:33",
+   "days": "1234567",
+   "via": null,
+   "station": "navoi",
+   "through": true,
+   "cities": [
+    "Бухара"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
    "number": "716Ф",
    "direction": "arrival",
    "title": "из Ташкента-Центрального",
    "brand": "Nasaf",
    "fast": false,
    "time_local": "11:34",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "samarkand",
    "through": true,
@@ -5677,36 +5953,36 @@
    ]
   },
   {
-   "number": "123Ф",
-   "direction": "departure",
-   "title": "Ташкент-Центральный",
+   "number": "126Ф",
+   "direction": "arrival",
+   "title": "из Хивы",
    "brand": null,
    "fast": false,
-   "time_local": "11:34",
-   "days": "47",
+   "time_local": "11:38",
+   "days": "1347",
    "via": null,
-   "station": "nukus",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "central"
-   ]
-  },
-  {
-   "number": "056Ч",
-   "direction": "departure",
-   "title": "Хива",
-   "brand": null,
-   "fast": false,
-   "time_local": "11:35",
-   "days": "3467",
-   "via": null,
-   "station": "urgench",
+   "station": "kokand",
    "through": true,
    "cities": [
     "Хива"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "126Ч",
+   "direction": "arrival",
+   "title": "из Ургенча",
+   "brand": null,
+   "fast": false,
+   "time_local": "11:38",
+   "days": "256",
+   "via": null,
+   "station": "kokand",
+   "through": true,
+   "cities": [
+    "Ургенч"
    ],
    "quals": [
     ""
@@ -5731,13 +6007,31 @@
    ]
   },
   {
+   "number": "123Ф",
+   "direction": "departure",
+   "title": "Ташкент-Центральный",
+   "brand": null,
+   "fast": false,
+   "time_local": "11:40",
+   "days": "4",
+   "via": null,
+   "station": "nukus",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
    "number": "730З",
    "direction": "arrival",
    "title": "из Ташкента-Центрального",
    "brand": "O'zbekiston",
    "fast": false,
    "time_local": "11:42",
-   "days": "234567",
+   "days": "23456",
    "via": null,
    "station": "andijan",
    "through": false,
@@ -5749,13 +6043,49 @@
    ]
   },
   {
+   "number": "126Ф",
+   "direction": "departure",
+   "title": "Андижан 1",
+   "brand": null,
+   "fast": false,
+   "time_local": "11:43",
+   "days": "1347",
+   "via": null,
+   "station": "kokand",
+   "through": true,
+   "cities": [
+    "Андижан"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
+   "number": "126Ч",
+   "direction": "departure",
+   "title": "Андижан 1",
+   "brand": null,
+   "fast": false,
+   "time_local": "11:43",
+   "days": "256",
+   "via": null,
+   "station": "kokand",
+   "through": true,
+   "cities": [
+    "Андижан"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
    "number": "716Ф",
    "direction": "departure",
    "title": "Карши",
    "brand": "Nasaf",
    "fast": false,
    "time_local": "11:49",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "samarkand",
    "through": true,
@@ -5767,13 +6097,31 @@
    ]
   },
   {
+   "number": "753М",
+   "direction": "departure",
+   "title": "Ташкент-Центральный",
+   "brand": null,
+   "fast": false,
+   "time_local": "11:50",
+   "days": "57",
+   "via": null,
+   "station": "khiva",
+   "through": false,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
    "number": "058З",
    "direction": "departure",
    "title": "Шават",
    "brand": null,
    "fast": false,
    "time_local": "11:50",
-   "days": "1",
+   "days": "125",
    "via": null,
    "station": "urgench",
    "through": true,
@@ -5809,10 +6157,28 @@
    "brand": "Sharq",
    "fast": false,
    "time_local": "11:55",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "samarkand",
    "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
+   "number": "096Ф",
+   "direction": "arrival",
+   "title": "из Ташкента-Центрального",
+   "brand": null,
+   "fast": false,
+   "time_local": "11:56",
+   "days": "3",
+   "via": null,
+   "station": "andijan",
+   "through": false,
    "cities": [
     "Ташкент"
    ],
@@ -5845,7 +6211,7 @@
    "brand": "Afrosiyob",
    "fast": true,
    "time_local": "11:58",
-   "days": "1234567",
+   "days": "123456",
    "via": null,
    "station": "navoi",
    "through": true,
@@ -5863,7 +6229,7 @@
    "brand": "Afrosiyob",
    "fast": true,
    "time_local": "12:01",
-   "days": "1234567",
+   "days": "123456",
    "via": null,
    "station": "navoi",
    "through": true,
@@ -5875,67 +6241,13 @@
    ]
   },
   {
-   "number": "126Ф",
-   "direction": "arrival",
-   "title": "из Хивы",
-   "brand": null,
-   "fast": false,
-   "time_local": "12:03",
-   "days": "1347",
-   "via": null,
-   "station": "margilan",
-   "through": true,
-   "cities": [
-    "Хива"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
-   "number": "126Ч",
-   "direction": "arrival",
-   "title": "из Ургенча",
-   "brand": null,
-   "fast": false,
-   "time_local": "12:03",
-   "days": "256",
-   "via": null,
-   "station": "margilan",
-   "through": true,
-   "cities": [
-    "Ургенч"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
-   "number": "056Ч",
-   "direction": "arrival",
-   "title": "из Ташкента-Южного",
-   "brand": null,
-   "fast": false,
-   "time_local": "12:05",
-   "days": "3467",
-   "via": null,
-   "station": "khiva",
-   "through": false,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "south"
-   ]
-  },
-  {
    "number": "703Ф",
    "direction": "arrival",
    "title": "из Карши",
    "brand": "Nasaf",
    "fast": false,
    "time_local": "12:07",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "tashkent-central",
    "through": false,
@@ -5953,7 +6265,7 @@
    "brand": "Sharq",
    "fast": false,
    "time_local": "12:07",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "tashkent-central",
    "through": false,
@@ -5965,12 +6277,264 @@
    ]
   },
   {
+   "number": "768Ф",
+   "direction": "arrival",
+   "title": "из Ташкента-Центрального",
+   "brand": "Afrosiyob",
+   "fast": true,
+   "time_local": "12:08",
+   "days": "1234567",
+   "via": null,
+   "station": "bukhara",
+   "through": false,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
+   "number": "753М",
+   "direction": "arrival",
+   "title": "из Хивы",
+   "brand": null,
+   "fast": false,
+   "time_local": "12:10",
+   "days": "57",
+   "via": null,
+   "station": "urgench",
+   "through": true,
+   "cities": [
+    "Хива"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "731Г",
+   "direction": "arrival",
+   "title": "из Андижана 1",
+   "brand": "O'zbekiston",
+   "fast": false,
+   "time_local": "12:12",
+   "days": "456",
+   "via": null,
+   "station": "tashkent-central",
+   "through": false,
+   "cities": [
+    "Андижан"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
+   "number": "731Ф",
+   "direction": "arrival",
+   "title": "из Андижана 1",
+   "brand": "O'zbekiston",
+   "fast": false,
+   "time_local": "12:12",
+   "days": "134567",
+   "via": null,
+   "station": "tashkent-central",
+   "through": false,
+   "cities": [
+    "Андижан"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
+   "number": "056Ч",
+   "direction": "departure",
+   "title": "Хива",
+   "brand": null,
+   "fast": false,
+   "time_local": "12:12",
+   "days": "3467",
+   "via": null,
+   "station": "urgench",
+   "through": true,
+   "cities": [
+    "Хива"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "710Ф",
+   "direction": "departure",
+   "title": "Бухара 1",
+   "brand": "Sharq",
+   "fast": false,
+   "time_local": "12:13",
+   "days": "1234567",
+   "via": null,
+   "station": "samarkand",
+   "through": true,
+   "cities": [
+    "Бухара"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
+   "number": "753М",
+   "direction": "departure",
+   "title": "Ташкент-Центральный",
+   "brand": null,
+   "fast": false,
+   "time_local": "12:20",
+   "days": "57",
+   "via": null,
+   "station": "urgench",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
+   "number": "301З",
+   "direction": "arrival",
+   "title": "из Душанбе 1",
+   "brand": null,
+   "fast": false,
+   "time_local": "12:21",
+   "days": "2",
+   "via": null,
+   "station": "gulistan",
+   "through": true,
+   "cities": [
+    "Душанбе"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
+   "number": "301З",
+   "direction": "departure",
+   "title": "Ташкент-Центральный",
+   "brand": null,
+   "fast": false,
+   "time_local": "12:23",
+   "days": "2",
+   "via": null,
+   "station": "gulistan",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
+   "number": "751М",
+   "direction": "arrival",
+   "title": "из Хивы",
+   "brand": "Jaloliddin Manguberdi",
+   "fast": true,
+   "time_local": "12:28",
+   "days": "1234567",
+   "via": null,
+   "station": "samarkand",
+   "through": true,
+   "cities": [
+    "Хива"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "770Ф",
+   "direction": "arrival",
+   "title": "из Ташкента-Центрального",
+   "brand": "Afrosiyob",
+   "fast": true,
+   "time_local": "12:36",
+   "days": "123456",
+   "via": null,
+   "station": "bukhara",
+   "through": false,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
+   "number": "126Ф",
+   "direction": "arrival",
+   "title": "из Хивы",
+   "brand": null,
+   "fast": false,
+   "time_local": "12:36",
+   "days": "1347",
+   "via": null,
+   "station": "margilan",
+   "through": true,
+   "cities": [
+    "Хива"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "126Ч",
+   "direction": "arrival",
+   "title": "из Ургенча",
+   "brand": null,
+   "fast": false,
+   "time_local": "12:36",
+   "days": "256",
+   "via": null,
+   "station": "margilan",
+   "through": true,
+   "cities": [
+    "Ургенч"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "751М",
+   "direction": "departure",
+   "title": "Ташкент-Центральный",
+   "brand": "Jaloliddin Manguberdi",
+   "fast": true,
+   "time_local": "12:38",
+   "days": "1234567",
+   "via": null,
+   "station": "samarkand",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
    "number": "126Ф",
    "direction": "departure",
    "title": "Андижан 1",
    "brand": null,
    "fast": false,
-   "time_local": "12:09",
+   "time_local": "12:41",
    "days": "1347",
    "via": null,
    "station": "margilan",
@@ -5988,7 +6552,7 @@
    "title": "Андижан 1",
    "brand": null,
    "fast": false,
-   "time_local": "12:09",
+   "time_local": "12:41",
    "days": "256",
    "via": null,
    "station": "margilan",
@@ -6001,147 +6565,21 @@
    ]
   },
   {
-   "number": "731Г",
+   "number": "056Ч",
    "direction": "arrival",
-   "title": "из Андижана 1",
-   "brand": "O'zbekiston",
-   "fast": false,
-   "time_local": "12:12",
-   "days": "4567",
-   "via": null,
-   "station": "tashkent-central",
-   "through": false,
-   "cities": [
-    "Андижан"
-   ],
-   "quals": [
-    "1"
-   ]
-  },
-  {
-   "number": "710Ф",
-   "direction": "departure",
-   "title": "Бухара 1",
-   "brand": "Sharq",
-   "fast": false,
-   "time_local": "12:13",
-   "days": "7",
-   "via": null,
-   "station": "samarkand",
-   "through": true,
-   "cities": [
-    "Бухара"
-   ],
-   "quals": [
-    "1"
-   ]
-  },
-  {
-   "number": "301З",
-   "direction": "arrival",
-   "title": "из Душанбе 1",
+   "title": "из Ташкента-Южного",
    "brand": null,
    "fast": false,
-   "time_local": "12:26",
-   "days": "2",
+   "time_local": "12:42",
+   "days": "3467",
    "via": null,
-   "station": "gulistan",
-   "through": true,
-   "cities": [
-    "Душанбе"
-   ],
-   "quals": [
-    "1"
-   ]
-  },
-  {
-   "number": "730Ф",
-   "direction": "arrival",
-   "title": "из Ташкента-Центрального",
-   "brand": "O'zbekiston",
-   "fast": false,
-   "time_local": "12:28",
-   "days": "1234567",
-   "via": null,
-   "station": "kokand",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "central"
-   ]
-  },
-  {
-   "number": "301З",
-   "direction": "departure",
-   "title": "Ташкент-Центральный",
-   "brand": null,
-   "fast": false,
-   "time_local": "12:28",
-   "days": "2",
-   "via": null,
-   "station": "gulistan",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "central"
-   ]
-  },
-  {
-   "number": "730Ф",
-   "direction": "departure",
-   "title": "Андижан 1",
-   "brand": "O'zbekiston",
-   "fast": false,
-   "time_local": "12:30",
-   "days": "1234567",
-   "via": null,
-   "station": "kokand",
-   "through": true,
-   "cities": [
-    "Андижан"
-   ],
-   "quals": [
-    "1"
-   ]
-  },
-  {
-   "number": "770Ф",
-   "direction": "arrival",
-   "title": "из Ташкента-Центрального",
-   "brand": "Afrosiyob",
-   "fast": true,
-   "time_local": "12:36",
-   "days": "1234567",
-   "via": null,
-   "station": "bukhara",
+   "station": "khiva",
    "through": false,
    "cities": [
     "Ташкент"
    ],
    "quals": [
-    "central"
-   ]
-  },
-  {
-   "number": "751М",
-   "direction": "arrival",
-   "title": "из Хивы",
-   "brand": "Jaloliddin Manguberdi",
-   "fast": true,
-   "time_local": "12:41",
-   "days": "1234567",
-   "via": null,
-   "station": "samarkand",
-   "through": true,
-   "cities": [
-    "Хива"
-   ],
-   "quals": [
-    ""
+    "south"
    ]
   },
   {
@@ -6168,8 +6606,8 @@
    "title": "из Ташкента-Южного",
    "brand": null,
    "fast": false,
-   "time_local": "12:46",
-   "days": "2",
+   "time_local": "12:45",
+   "days": "67",
    "via": null,
    "station": "urgench",
    "through": true,
@@ -6186,7 +6624,7 @@
    "title": "из Андижана 1",
    "brand": null,
    "fast": false,
-   "time_local": "12:46",
+   "time_local": "12:45",
    "days": "2367",
    "via": null,
    "station": "urgench",
@@ -6204,7 +6642,7 @@
    "title": "из Андижана 1",
    "brand": null,
    "fast": false,
-   "time_local": "12:46",
+   "time_local": "12:45",
    "days": "145",
    "via": null,
    "station": "urgench",
@@ -6214,6 +6652,24 @@
    ],
    "quals": [
     "1"
+   ]
+  },
+  {
+   "number": "094Ф",
+   "direction": "arrival",
+   "title": "из Ташкента-Центрального",
+   "brand": null,
+   "fast": false,
+   "time_local": "12:49",
+   "days": "16",
+   "via": null,
+   "station": "namangan",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
    ]
   },
   {
@@ -6253,13 +6709,31 @@
    ]
   },
   {
+   "number": "094Ф",
+   "direction": "departure",
+   "title": "Андижан 1",
+   "brand": null,
+   "fast": false,
+   "time_local": "12:54",
+   "days": "16",
+   "via": null,
+   "station": "namangan",
+   "through": true,
+   "cities": [
+    "Андижан"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
    "number": "076Ф",
    "direction": "departure",
    "title": "Хива",
    "brand": null,
    "fast": false,
-   "time_local": "12:56",
-   "days": "2",
+   "time_local": "12:55",
+   "days": "67",
    "via": null,
    "station": "urgench",
    "through": true,
@@ -6276,7 +6750,7 @@
    "title": "Хива",
    "brand": null,
    "fast": false,
-   "time_local": "12:56",
+   "time_local": "12:55",
    "days": "2367",
    "via": null,
    "station": "urgench",
@@ -6303,67 +6777,13 @@
    "quals": []
   },
   {
-   "number": "126Ф",
-   "direction": "arrival",
-   "title": "из Хивы",
-   "brand": null,
-   "fast": false,
-   "time_local": "12:59",
-   "days": "1347",
-   "via": null,
-   "station": "andijan",
-   "through": false,
-   "cities": [
-    "Хива"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
-   "number": "126Ч",
-   "direction": "arrival",
-   "title": "из Ургенча",
-   "brand": null,
-   "fast": false,
-   "time_local": "12:59",
-   "days": "256",
-   "via": null,
-   "station": "andijan",
-   "through": false,
-   "cities": [
-    "Ургенч"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
-   "number": "730Ф",
+   "number": "754Ж",
    "direction": "arrival",
    "title": "из Ташкента-Центрального",
-   "brand": "O'zbekiston",
+   "brand": null,
    "fast": false,
-   "time_local": "13:00",
-   "days": "1234567",
-   "via": null,
-   "station": "margilan",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "central"
-   ]
-  },
-  {
-   "number": "751М",
-   "direction": "departure",
-   "title": "Ташкент-Центральный",
-   "brand": "Jaloliddin Manguberdi",
-   "fast": true,
-   "time_local": "13:01",
-   "days": "1234567",
+   "time_local": "12:58",
+   "days": "46",
    "via": null,
    "station": "samarkand",
    "through": true,
@@ -6372,24 +6792,6 @@
    ],
    "quals": [
     "central"
-   ]
-  },
-  {
-   "number": "730Ф",
-   "direction": "departure",
-   "title": "Андижан 1",
-   "brand": "O'zbekiston",
-   "fast": false,
-   "time_local": "13:02",
-   "days": "1234567",
-   "via": null,
-   "station": "margilan",
-   "through": true,
-   "cities": [
-    "Андижан"
-   ],
-   "quals": [
-    "1"
    ]
   },
   {
@@ -6411,24 +6813,6 @@
    ]
   },
   {
-   "number": "094Ф",
-   "direction": "arrival",
-   "title": "из Ташкента-Центрального",
-   "brand": null,
-   "fast": false,
-   "time_local": "13:06",
-   "days": "1",
-   "via": null,
-   "station": "namangan",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "central"
-   ]
-  },
-  {
    "number": "098Ф",
    "direction": "arrival",
    "title": "из Ташкента-Центрального",
@@ -6447,24 +6831,6 @@
    ]
   },
   {
-   "number": "094Ф",
-   "direction": "departure",
-   "title": "Андижан 1",
-   "brand": null,
-   "fast": false,
-   "time_local": "13:11",
-   "days": "1",
-   "via": null,
-   "station": "namangan",
-   "through": true,
-   "cities": [
-    "Андижан"
-   ],
-   "quals": [
-    "1"
-   ]
-  },
-  {
    "number": "098Ф",
    "direction": "departure",
    "title": "Андижан 1",
@@ -6480,6 +6846,24 @@
    ],
    "quals": [
     "1"
+   ]
+  },
+  {
+   "number": "754Ж",
+   "direction": "departure",
+   "title": "Хива",
+   "brand": null,
+   "fast": false,
+   "time_local": "13:13",
+   "days": "46",
+   "via": null,
+   "station": "samarkand",
+   "through": true,
+   "cities": [
+    "Хива"
+   ],
+   "quals": [
+    ""
    ]
   },
   {
@@ -6489,7 +6873,7 @@
    "brand": "Nasaf",
    "fast": false,
    "time_local": "13:18",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "qarshi",
    "through": false,
@@ -6524,8 +6908,8 @@
    "title": "из Ташкента-Южного",
    "brand": null,
    "fast": false,
-   "time_local": "13:26",
-   "days": "2",
+   "time_local": "13:25",
+   "days": "67",
    "via": null,
    "station": "khiva",
    "through": false,
@@ -6542,7 +6926,7 @@
    "title": "из Андижана 1",
    "brand": null,
    "fast": false,
-   "time_local": "13:26",
+   "time_local": "13:25",
    "days": "2367",
    "via": null,
    "station": "khiva",
@@ -6561,7 +6945,7 @@
    "brand": "Sharq",
    "fast": false,
    "time_local": "13:31",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "navoi",
    "through": true,
@@ -6573,13 +6957,49 @@
    ]
   },
   {
+   "number": "126Ф",
+   "direction": "arrival",
+   "title": "из Хивы",
+   "brand": null,
+   "fast": false,
+   "time_local": "13:31",
+   "days": "1347",
+   "via": null,
+   "station": "andijan",
+   "through": false,
+   "cities": [
+    "Хива"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "126Ч",
+   "direction": "arrival",
+   "title": "из Ургенча",
+   "brand": null,
+   "fast": false,
+   "time_local": "13:31",
+   "days": "256",
+   "via": null,
+   "station": "andijan",
+   "through": false,
+   "cities": [
+    "Ургенч"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
    "number": "710Ф",
    "direction": "departure",
    "title": "Бухара 1",
    "brand": "Sharq",
    "fast": false,
    "time_local": "13:34",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "navoi",
    "through": true,
@@ -6591,21 +7011,21 @@
    ]
   },
   {
-   "number": "730Ф",
+   "number": "301З",
    "direction": "arrival",
-   "title": "из Ташкента-Центрального",
-   "brand": "O'zbekiston",
+   "title": "из Душанбе 1",
+   "brand": null,
    "fast": false,
-   "time_local": "13:35",
-   "days": "1234567",
+   "time_local": "13:46",
+   "days": "2",
    "via": null,
-   "station": "andijan",
+   "station": "tashkent-central",
    "through": false,
    "cities": [
-    "Ташкент"
+    "Душанбе"
    ],
    "quals": [
-    "central"
+    "1"
    ]
   },
   {
@@ -6645,24 +7065,6 @@
    ]
   },
   {
-   "number": "301З",
-   "direction": "arrival",
-   "title": "из Душанбе 1",
-   "brand": null,
-   "fast": false,
-   "time_local": "13:51",
-   "days": "2",
-   "via": null,
-   "station": "tashkent-central",
-   "through": false,
-   "cities": [
-    "Душанбе"
-   ],
-   "quals": [
-    "1"
-   ]
-  },
-  {
    "number": "128Ф",
    "direction": "arrival",
    "title": "из Кунграда",
@@ -6686,11 +7088,29 @@
    "title": "из Ташкента-Центрального",
    "brand": "Jaloliddin Manguberdi",
    "fast": true,
-   "time_local": "14:12",
+   "time_local": "14:28",
    "days": "1234567",
    "via": null,
    "station": "urgench",
    "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
+   "number": "710Ф",
+   "direction": "arrival",
+   "title": "из Ташкента-Центрального",
+   "brand": "Sharq",
+   "fast": false,
+   "time_local": "14:31",
+   "days": "1234567",
+   "via": null,
+   "station": "bukhara",
+   "through": false,
    "cities": [
     "Ташкент"
    ],
@@ -6704,7 +7124,7 @@
    "title": "Хива",
    "brand": "Jaloliddin Manguberdi",
    "fast": true,
-   "time_local": "14:22",
+   "time_local": "14:38",
    "days": "1234567",
    "via": null,
    "station": "urgench",
@@ -6714,24 +7134,6 @@
    ],
    "quals": [
     ""
-   ]
-  },
-  {
-   "number": "710Ф",
-   "direction": "arrival",
-   "title": "из Ташкента-Центрального",
-   "brand": "Sharq",
-   "fast": false,
-   "time_local": "14:31",
-   "days": "7",
-   "via": null,
-   "station": "bukhara",
-   "through": false,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "central"
    ]
   },
   {
@@ -6767,16 +7169,16 @@
    "quals": []
   },
   {
-   "number": "752Ж",
+   "number": "754Ж",
    "direction": "arrival",
    "title": "из Ташкента-Центрального",
-   "brand": "Jaloliddin Manguberdi",
-   "fast": true,
-   "time_local": "14:42",
-   "days": "1234567",
+   "brand": null,
+   "fast": false,
+   "time_local": "14:43",
+   "days": "46",
    "via": null,
-   "station": "khiva",
-   "through": false,
+   "station": "bukhara",
+   "through": true,
    "cities": [
     "Ташкент"
    ],
@@ -6809,7 +7211,7 @@
    "brand": null,
    "fast": false,
    "time_local": "14:50",
-   "days": "67",
+   "days": "2367",
    "via": null,
    "station": "urgench",
    "through": true,
@@ -6821,12 +7223,48 @@
    ]
   },
   {
+   "number": "752Ж",
+   "direction": "arrival",
+   "title": "из Ташкента-Центрального",
+   "brand": "Jaloliddin Manguberdi",
+   "fast": true,
+   "time_local": "14:58",
+   "days": "1234567",
+   "via": null,
+   "station": "khiva",
+   "through": false,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
+   "number": "751М",
+   "direction": "arrival",
+   "title": "из Хивы",
+   "brand": "Jaloliddin Manguberdi",
+   "fast": true,
+   "time_local": "14:59",
+   "days": "1234567",
+   "via": null,
+   "station": "tashkent-central",
+   "through": false,
+   "cities": [
+    "Хива"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
    "number": "126Ч",
    "direction": "departure",
    "title": "Андижан 1",
    "brand": null,
    "fast": false,
-   "time_local": "14:50",
+   "time_local": "15:00",
    "days": "145",
    "via": null,
    "station": "urgench",
@@ -6839,12 +7277,66 @@
    ]
   },
   {
+   "number": "754Ж",
+   "direction": "departure",
+   "title": "Хива",
+   "brand": null,
+   "fast": false,
+   "time_local": "15:03",
+   "days": "46",
+   "via": null,
+   "station": "bukhara",
+   "through": true,
+   "cities": [
+    "Хива"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "094Ф",
+   "direction": "arrival",
+   "title": "из Ташкента-Центрального",
+   "brand": null,
+   "fast": false,
+   "time_local": "15:05",
+   "days": "16",
+   "via": null,
+   "station": "andijan",
+   "through": false,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
+   "number": "123Ф",
+   "direction": "arrival",
+   "title": "из Волжскийа",
+   "brand": null,
+   "fast": false,
+   "time_local": "15:06",
+   "days": "4",
+   "via": null,
+   "station": "urgench",
+   "through": true,
+   "cities": [
+    "Волжский"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
    "number": "054Щ",
    "direction": "arrival",
    "title": "из Кунграда",
    "brand": null,
    "fast": false,
-   "time_local": "14:53",
+   "time_local": "15:06",
    "days": "1234567",
    "via": null,
    "station": "nukus",
@@ -6857,31 +7349,13 @@
    ]
   },
   {
-   "number": "123Ф",
-   "direction": "arrival",
-   "title": "из Волжскийа",
-   "brand": null,
-   "fast": false,
-   "time_local": "15:02",
-   "days": "47",
-   "via": null,
-   "station": "urgench",
-   "through": true,
-   "cities": [
-    "Волжский"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
    "number": "769Ф",
    "direction": "departure",
    "title": "Ташкент-Центральный",
    "brand": "Afrosiyob",
    "fast": true,
    "time_local": "15:09",
-   "days": "1234567",
+   "days": "123456",
    "via": null,
    "station": "bukhara",
    "through": false,
@@ -6893,33 +7367,15 @@
    ]
   },
   {
-   "number": "054Щ",
+   "number": "767Ф",
    "direction": "departure",
-   "title": "Ташкент-Южный",
-   "brand": null,
-   "fast": false,
-   "time_local": "15:13",
+   "title": "Ташкент-Центральный",
+   "brand": "Afrosiyob",
+   "fast": true,
+   "time_local": "15:10",
    "days": "1234567",
    "via": null,
-   "station": "nukus",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "south"
-   ]
-  },
-  {
-   "number": "094Ф",
-   "direction": "arrival",
-   "title": "из Ташкента-Центрального",
-   "brand": null,
-   "fast": false,
-   "time_local": "15:15",
-   "days": "1",
-   "via": null,
-   "station": "andijan",
+   "station": "bukhara",
    "through": false,
    "cities": [
     "Ташкент"
@@ -6947,16 +7403,16 @@
    ]
   },
   {
-   "number": "751М",
+   "number": "753М",
    "direction": "arrival",
    "title": "из Хивы",
-   "brand": "Jaloliddin Manguberdi",
-   "fast": true,
-   "time_local": "15:22",
-   "days": "1234567",
+   "brand": null,
+   "fast": false,
+   "time_local": "15:18",
+   "days": "57",
    "via": null,
-   "station": "tashkent-central",
-   "through": false,
+   "station": "bukhara",
+   "through": true,
    "cities": [
     "Хива"
    ],
@@ -6965,48 +7421,12 @@
    ]
   },
   {
-   "number": "076Ж",
-   "direction": "departure",
-   "title": "Ташкент-Южный",
-   "brand": null,
-   "fast": false,
-   "time_local": "15:32",
-   "days": "2",
-   "via": null,
-   "station": "khiva",
-   "through": false,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "south"
-   ]
-  },
-  {
-   "number": "123Ф",
-   "direction": "departure",
-   "title": "Ташкент-Центральный",
-   "brand": null,
-   "fast": false,
-   "time_local": "15:33",
-   "days": "47",
-   "via": null,
-   "station": "urgench",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "central"
-   ]
-  },
-  {
-   "number": "729Ь",
+   "number": "729Ф",
    "direction": "departure",
    "title": "Ташкент-Центральный",
    "brand": "O'zbekiston",
    "fast": false,
-   "time_local": "15:33",
+   "time_local": "15:20",
    "days": "234567",
    "via": null,
    "station": "andijan",
@@ -7019,34 +7439,106 @@
    ]
   },
   {
-   "number": "126Ф",
+   "number": "054Щ",
    "direction": "departure",
-   "title": "Андижан 1",
+   "title": "Ташкент-Южный",
    "brand": null,
    "fast": false,
-   "time_local": "15:33",
-   "days": "2367",
+   "time_local": "15:26",
+   "days": "1234567",
    "via": null,
-   "station": "khiva",
-   "through": false,
+   "station": "nukus",
+   "through": true,
    "cities": [
-    "Андижан"
+    "Ташкент"
    ],
    "quals": [
-    "1"
+    "south"
    ]
   },
   {
-   "number": "729Ф",
+   "number": "729Ь",
    "direction": "departure",
    "title": "Ташкент-Центральный",
    "brand": "O'zbekiston",
    "fast": false,
-   "time_local": "15:38",
-   "days": "1234567",
+   "time_local": "15:33",
+   "days": "23456",
    "via": null,
    "station": "andijan",
    "through": false,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
+   "number": "125Ф",
+   "direction": "departure",
+   "title": "Хива",
+   "brand": null,
+   "fast": false,
+   "time_local": "15:37",
+   "days": "1256",
+   "via": null,
+   "station": "andijan",
+   "through": false,
+   "cities": [
+    "Хива"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "125Ч",
+   "direction": "departure",
+   "title": "Ургенч",
+   "brand": null,
+   "fast": false,
+   "time_local": "15:37",
+   "days": "347",
+   "via": null,
+   "station": "andijan",
+   "through": false,
+   "cities": [
+    "Ургенч"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "753М",
+   "direction": "departure",
+   "title": "Ташкент-Центральный",
+   "brand": null,
+   "fast": false,
+   "time_local": "15:38",
+   "days": "57",
+   "via": null,
+   "station": "bukhara",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
+   "number": "123Ф",
+   "direction": "departure",
+   "title": "Ташкент-Центральный",
+   "brand": null,
+   "fast": false,
+   "time_local": "15:40",
+   "days": "4",
+   "via": null,
+   "station": "urgench",
+   "through": true,
    "cities": [
     "Ташкент"
    ],
@@ -7079,6 +7571,42 @@
    "brand": "Afrosiyob",
    "fast": true,
    "time_local": "15:44",
+   "days": "123456",
+   "via": null,
+   "station": "navoi",
+   "through": true,
+   "cities": [
+    "Бухара"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
+   "number": "076Ж",
+   "direction": "departure",
+   "title": "Ташкент-Южный",
+   "brand": null,
+   "fast": false,
+   "time_local": "15:44",
+   "days": "67",
+   "via": null,
+   "station": "khiva",
+   "through": false,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "south"
+   ]
+  },
+  {
+   "number": "767Ф",
+   "direction": "arrival",
+   "title": "из Бухары 1",
+   "brand": "Afrosiyob",
+   "fast": true,
+   "time_local": "15:45",
    "days": "1234567",
    "via": null,
    "station": "navoi",
@@ -7091,12 +7619,48 @@
    ]
   },
   {
+   "number": "126Ф",
+   "direction": "departure",
+   "title": "Андижан 1",
+   "brand": null,
+   "fast": false,
+   "time_local": "15:45",
+   "days": "2367",
+   "via": null,
+   "station": "khiva",
+   "through": false,
+   "cities": [
+    "Андижан"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
    "number": "769Ф",
    "direction": "departure",
    "title": "Ташкент-Центральный",
    "brand": "Afrosiyob",
    "fast": true,
    "time_local": "15:47",
+   "days": "123456",
+   "via": null,
+   "station": "navoi",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
+   "number": "767Ф",
+   "direction": "departure",
+   "title": "Ташкент-Центральный",
+   "brand": "Afrosiyob",
+   "fast": true,
+   "time_local": "15:48",
    "days": "1234567",
    "via": null,
    "station": "navoi",
@@ -7109,57 +7673,39 @@
    ]
   },
   {
-   "number": "125Ф",
-   "direction": "departure",
-   "title": "Хива",
-   "brand": null,
-   "fast": false,
-   "time_local": "15:50",
-   "days": "1256",
-   "via": null,
-   "station": "andijan",
-   "through": false,
-   "cities": [
-    "Хива"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
-   "number": "125Ч",
-   "direction": "departure",
-   "title": "Ургенч",
-   "brand": null,
-   "fast": false,
-   "time_local": "15:50",
-   "days": "347",
-   "via": null,
-   "station": "andijan",
-   "through": false,
-   "cities": [
-    "Ургенч"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
-   "number": "076Ж",
+   "number": "729Ф",
    "direction": "arrival",
-   "title": "из Хивы",
-   "brand": null,
+   "title": "из Андижана 1",
+   "brand": "O'zbekiston",
    "fast": false,
-   "time_local": "15:55",
-   "days": "2",
+   "time_local": "15:54",
+   "days": "234567",
    "via": null,
-   "station": "urgench",
+   "station": "margilan",
    "through": true,
    "cities": [
-    "Хива"
+    "Андижан"
    ],
    "quals": [
-    ""
+    "1"
+   ]
+  },
+  {
+   "number": "729Ф",
+   "direction": "departure",
+   "title": "Ташкент-Центральный",
+   "brand": "O'zbekiston",
+   "fast": false,
+   "time_local": "15:57",
+   "days": "234567",
+   "via": null,
+   "station": "margilan",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
    ]
   },
   {
@@ -7181,49 +7727,13 @@
    ]
   },
   {
-   "number": "126Ф",
-   "direction": "arrival",
-   "title": "из Хивы",
-   "brand": null,
-   "fast": false,
-   "time_local": "16:03",
-   "days": "2367",
-   "via": null,
-   "station": "urgench",
-   "through": true,
-   "cities": [
-    "Хива"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
    "number": "729Ь",
    "direction": "arrival",
    "title": "из Андижана 1",
    "brand": "O'zbekiston",
    "fast": false,
    "time_local": "16:10",
-   "days": "234567",
-   "via": null,
-   "station": "margilan",
-   "through": true,
-   "cities": [
-    "Андижан"
-   ],
-   "quals": [
-    "1"
-   ]
-  },
-  {
-   "number": "729Ф",
-   "direction": "arrival",
-   "title": "из Андижана 1",
-   "brand": "O'zbekiston",
-   "fast": false,
-   "time_local": "16:11",
-   "days": "1234567",
+   "days": "23456",
    "via": null,
    "station": "margilan",
    "through": true,
@@ -7244,24 +7754,6 @@
    "days": "2",
    "via": null,
    "station": "gulistan",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "central"
-   ]
-  },
-  {
-   "number": "729Ф",
-   "direction": "departure",
-   "title": "Ташкент-Центральный",
-   "brand": "O'zbekiston",
-   "fast": false,
-   "time_local": "16:13",
-   "days": "1234567",
-   "via": null,
-   "station": "margilan",
    "through": true,
    "cities": [
     "Ташкент"
@@ -7295,7 +7787,7 @@
    "brand": "O'zbekiston",
    "fast": false,
    "time_local": "16:13",
-   "days": "234567",
+   "days": "23456",
    "via": null,
    "station": "margilan",
    "through": true,
@@ -7304,6 +7796,42 @@
    ],
    "quals": [
     "central"
+   ]
+  },
+  {
+   "number": "126Ф",
+   "direction": "arrival",
+   "title": "из Хивы",
+   "brand": null,
+   "fast": false,
+   "time_local": "16:15",
+   "days": "2367",
+   "via": null,
+   "station": "urgench",
+   "through": true,
+   "cities": [
+    "Хива"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "076Ж",
+   "direction": "arrival",
+   "title": "из Хивы",
+   "brand": null,
+   "fast": false,
+   "time_local": "16:15",
+   "days": "67",
+   "via": null,
+   "station": "urgench",
+   "through": true,
+   "cities": [
+    "Хива"
+   ],
+   "quals": [
+    ""
    ]
   },
   {
@@ -7325,84 +7853,12 @@
    ]
   },
   {
-   "number": "126Ф",
-   "direction": "departure",
-   "title": "Андижан 1",
-   "brand": null,
-   "fast": false,
-   "time_local": "16:23",
-   "days": "2367",
-   "via": null,
-   "station": "urgench",
-   "through": true,
-   "cities": [
-    "Андижан"
-   ],
-   "quals": [
-    "1"
-   ]
-  },
-  {
-   "number": "076Ж",
-   "direction": "departure",
-   "title": "Ташкент-Южный",
-   "brand": null,
-   "fast": false,
-   "time_local": "16:23",
-   "days": "2",
-   "via": null,
-   "station": "urgench",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "south"
-   ]
-  },
-  {
-   "number": "093Ф",
-   "direction": "departure",
-   "title": "Ташкент-Центральный",
-   "brand": null,
-   "fast": false,
-   "time_local": "16:34",
-   "days": "6",
-   "via": null,
-   "station": "andijan",
-   "through": false,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "central"
-   ]
-  },
-  {
-   "number": "129Ф",
-   "direction": "departure",
-   "title": "Термез",
-   "brand": null,
-   "fast": false,
-   "time_local": "16:34",
-   "days": "12357",
-   "via": null,
-   "station": "andijan",
-   "through": false,
-   "cities": [
-    "Термез"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
    "number": "125Ф",
    "direction": "arrival",
    "title": "из Андижана 1",
    "brand": null,
    "fast": false,
-   "time_local": "16:40",
+   "time_local": "16:27",
    "days": "1256",
    "via": null,
    "station": "margilan",
@@ -7420,7 +7876,7 @@
    "title": "из Андижана 1",
    "brand": null,
    "fast": false,
-   "time_local": "16:40",
+   "time_local": "16:27",
    "days": "347",
    "via": null,
    "station": "margilan",
@@ -7438,8 +7894,8 @@
    "title": "из Андижана 1",
    "brand": "O'zbekiston",
    "fast": false,
-   "time_local": "16:43",
-   "days": "1234567",
+   "time_local": "16:29",
+   "days": "234567",
    "via": null,
    "station": "kokand",
    "through": true,
@@ -7456,7 +7912,7 @@
    "title": "Хива",
    "brand": null,
    "fast": false,
-   "time_local": "16:43",
+   "time_local": "16:31",
    "days": "1256",
    "via": null,
    "station": "margilan",
@@ -7474,7 +7930,7 @@
    "title": "Ургенч",
    "brand": null,
    "fast": false,
-   "time_local": "16:43",
+   "time_local": "16:31",
    "days": "347",
    "via": null,
    "station": "margilan",
@@ -7492,8 +7948,8 @@
    "title": "Ташкент-Центральный",
    "brand": "O'zbekiston",
    "fast": false,
-   "time_local": "16:45",
-   "days": "1234567",
+   "time_local": "16:32",
+   "days": "234567",
    "via": null,
    "station": "kokand",
    "through": true,
@@ -7505,13 +7961,67 @@
    ]
   },
   {
+   "number": "129Ф",
+   "direction": "departure",
+   "title": "Термез",
+   "brand": null,
+   "fast": false,
+   "time_local": "16:34",
+   "days": "1235",
+   "via": null,
+   "station": "andijan",
+   "through": false,
+   "cities": [
+    "Термез"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "126Ф",
+   "direction": "departure",
+   "title": "Андижан 1",
+   "brand": null,
+   "fast": false,
+   "time_local": "16:35",
+   "days": "2367",
+   "via": null,
+   "station": "urgench",
+   "through": true,
+   "cities": [
+    "Андижан"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
+   "number": "076Ж",
+   "direction": "departure",
+   "title": "Ташкент-Южный",
+   "brand": null,
+   "fast": false,
+   "time_local": "16:35",
+   "days": "67",
+   "via": null,
+   "station": "urgench",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "south"
+   ]
+  },
+  {
    "number": "729Ь",
    "direction": "arrival",
    "title": "из Андижана 1",
    "brand": "O'zbekiston",
    "fast": false,
    "time_local": "16:45",
-   "days": "234567",
+   "days": "23456",
    "via": null,
    "station": "kokand",
    "through": true,
@@ -7529,6 +8039,24 @@
    "brand": "Afrosiyob",
    "fast": true,
    "time_local": "16:46",
+   "days": "123456",
+   "via": null,
+   "station": "samarkand",
+   "through": true,
+   "cities": [
+    "Бухара"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
+   "number": "767Ф",
+   "direction": "arrival",
+   "title": "из Бухары 1",
+   "brand": "Afrosiyob",
+   "fast": true,
+   "time_local": "16:47",
    "days": "1234567",
    "via": null,
    "station": "samarkand",
@@ -7547,7 +8075,7 @@
    "brand": "O'zbekiston",
    "fast": false,
    "time_local": "16:48",
-   "days": "234567",
+   "days": "23456",
    "via": null,
    "station": "kokand",
    "through": true,
@@ -7577,12 +8105,12 @@
    ]
   },
   {
-   "number": "769Ф",
+   "number": "767Ф",
    "direction": "departure",
    "title": "Ташкент-Центральный",
    "brand": "Afrosiyob",
    "fast": true,
-   "time_local": "16:56",
+   "time_local": "16:57",
    "days": "1234567",
    "via": null,
    "station": "samarkand",
@@ -7631,6 +8159,24 @@
    ]
   },
   {
+   "number": "753М",
+   "direction": "arrival",
+   "title": "из Хивы",
+   "brand": null,
+   "fast": false,
+   "time_local": "17:08",
+   "days": "57",
+   "via": null,
+   "station": "samarkand",
+   "through": true,
+   "cities": [
+    "Хива"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
    "number": "054Ф",
    "direction": "arrival",
    "title": "из Ташкента-Южного",
@@ -7664,6 +8210,24 @@
    ],
    "quals": [
     ""
+   ]
+  },
+  {
+   "number": "753М",
+   "direction": "departure",
+   "title": "Ташкент-Центральный",
+   "brand": null,
+   "fast": false,
+   "time_local": "17:18",
+   "days": "57",
+   "via": null,
+   "station": "samarkand",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
    ]
   },
   {
@@ -7709,9 +8273,45 @@
    "brand": null,
    "fast": false,
    "time_local": "17:23",
-   "days": "12357",
+   "days": "1235",
    "via": null,
    "station": "margilan",
+   "through": true,
+   "cities": [
+    "Андижан"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
+   "number": "125Ф",
+   "direction": "arrival",
+   "title": "из Андижана 1",
+   "brand": null,
+   "fast": false,
+   "time_local": "17:24",
+   "days": "1256",
+   "via": null,
+   "station": "kokand",
+   "through": true,
+   "cities": [
+    "Андижан"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
+   "number": "125Ч",
+   "direction": "arrival",
+   "title": "из Андижана 1",
+   "brand": null,
+   "fast": false,
+   "time_local": "17:24",
+   "days": "347",
+   "via": null,
+   "station": "kokand",
    "through": true,
    "cities": [
     "Андижан"
@@ -7745,12 +8345,48 @@
    "brand": null,
    "fast": false,
    "time_local": "17:26",
-   "days": "12357",
+   "days": "1235",
    "via": null,
    "station": "margilan",
    "through": true,
    "cities": [
     "Термез"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "125Ф",
+   "direction": "departure",
+   "title": "Хива",
+   "brand": null,
+   "fast": false,
+   "time_local": "17:28",
+   "days": "1256",
+   "via": null,
+   "station": "kokand",
+   "through": true,
+   "cities": [
+    "Хива"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "125Ч",
+   "direction": "departure",
+   "title": "Ургенч",
+   "brand": null,
+   "fast": false,
+   "time_local": "17:28",
+   "days": "347",
+   "via": null,
+   "station": "kokand",
+   "through": true,
+   "cities": [
+    "Ургенч"
    ],
    "quals": [
     ""
@@ -7811,102 +8447,12 @@
    ]
   },
   {
-   "number": "125Ф",
-   "direction": "arrival",
-   "title": "из Андижана 1",
-   "brand": null,
-   "fast": false,
-   "time_local": "17:30",
-   "days": "1256",
-   "via": null,
-   "station": "kokand",
-   "through": true,
-   "cities": [
-    "Андижан"
-   ],
-   "quals": [
-    "1"
-   ]
-  },
-  {
-   "number": "125Ч",
-   "direction": "arrival",
-   "title": "из Андижана 1",
-   "brand": null,
-   "fast": false,
-   "time_local": "17:30",
-   "days": "347",
-   "via": null,
-   "station": "kokand",
-   "through": true,
-   "cities": [
-    "Андижан"
-   ],
-   "quals": [
-    "1"
-   ]
-  },
-  {
-   "number": "125Ф",
-   "direction": "departure",
-   "title": "Хива",
-   "brand": null,
-   "fast": false,
-   "time_local": "17:33",
-   "days": "1256",
-   "via": null,
-   "station": "kokand",
-   "through": true,
-   "cities": [
-    "Хива"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
-   "number": "125Ч",
-   "direction": "departure",
-   "title": "Ургенч",
-   "brand": null,
-   "fast": false,
-   "time_local": "17:33",
-   "days": "347",
-   "via": null,
-   "station": "kokand",
-   "through": true,
-   "cities": [
-    "Ургенч"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
-   "number": "767Ф",
-   "direction": "departure",
-   "title": "Ташкент-Центральный",
-   "brand": "Afrosiyob",
-   "fast": true,
-   "time_local": "17:40",
-   "days": "1234567",
-   "via": null,
-   "station": "samarkand",
-   "through": false,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "central"
-   ]
-  },
-  {
    "number": "302З",
    "direction": "departure",
    "title": "Душанбе 1",
    "brand": null,
    "fast": false,
-   "time_local": "17:41",
+   "time_local": "17:35",
    "days": "2",
    "via": null,
    "station": "jizzakh",
@@ -7924,10 +8470,46 @@
    "title": "Ташкент-Центральный",
    "brand": null,
    "fast": false,
-   "time_local": "17:45",
+   "time_local": "17:35",
    "days": "34",
    "via": null,
    "station": "andijan",
+   "through": false,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
+   "number": "093Ф",
+   "direction": "departure",
+   "title": "Ташкент-Центральный",
+   "brand": null,
+   "fast": false,
+   "time_local": "17:35",
+   "days": "456",
+   "via": null,
+   "station": "andijan",
+   "through": false,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
+   "number": "769Ф",
+   "direction": "departure",
+   "title": "Ташкент-Центральный",
+   "brand": "Afrosiyob",
+   "fast": true,
+   "time_local": "17:40",
+   "days": "1234567",
+   "via": null,
+   "station": "samarkand",
    "through": false,
    "cities": [
     "Ташкент"
@@ -8047,6 +8629,20 @@
    ]
   },
   {
+   "number": "150Ф",
+   "direction": "departure",
+   "title": "Астрахань-1",
+   "brand": null,
+   "fast": false,
+   "time_local": "18:00",
+   "days": "4",
+   "via": null,
+   "station": "tashkent-central",
+   "through": false,
+   "cities": [],
+   "quals": []
+  },
+  {
    "number": "765Ф",
    "direction": "arrival",
    "title": "из Бухары 1",
@@ -8065,6 +8661,24 @@
    ]
   },
   {
+   "number": "754Ж",
+   "direction": "arrival",
+   "title": "из Ташкента-Центрального",
+   "brand": null,
+   "fast": false,
+   "time_local": "18:12",
+   "days": "46",
+   "via": null,
+   "station": "urgench",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
    "number": "093Ф",
    "direction": "arrival",
    "title": "из Андижана 1",
@@ -8089,7 +8703,7 @@
    "brand": null,
    "fast": false,
    "time_local": "18:13",
-   "days": "12357",
+   "days": "1235",
    "via": null,
    "station": "kokand",
    "through": true,
@@ -8107,10 +8721,28 @@
    "brand": "Afrosiyob",
    "fast": true,
    "time_local": "18:14",
-   "days": "567",
+   "days": "56",
    "via": null,
    "station": "bukhara",
    "through": false,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
+   "number": "093Ф",
+   "direction": "departure",
+   "title": "Ташкент-Центральный",
+   "brand": null,
+   "fast": false,
+   "time_local": "18:15",
+   "days": "6",
+   "via": null,
+   "station": "kokand",
+   "through": true,
    "cities": [
     "Ташкент"
    ],
@@ -8137,31 +8769,13 @@
    ]
   },
   {
-   "number": "093Ф",
-   "direction": "departure",
-   "title": "Ташкент-Центральный",
-   "brand": null,
-   "fast": false,
-   "time_local": "18:15",
-   "days": "6",
-   "via": null,
-   "station": "kokand",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "central"
-   ]
-  },
-  {
    "number": "129Ф",
    "direction": "departure",
    "title": "Термез",
    "brand": null,
    "fast": false,
    "time_local": "18:15",
-   "days": "12357",
+   "days": "1235",
    "via": null,
    "station": "kokand",
    "through": true,
@@ -8173,7 +8787,43 @@
    ]
   },
   {
+   "number": "754Ж",
+   "direction": "departure",
+   "title": "Хива",
+   "brand": null,
+   "fast": false,
+   "time_local": "18:22",
+   "days": "46",
+   "via": null,
+   "station": "urgench",
+   "through": true,
+   "cities": [
+    "Хива"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
    "number": "767Ф",
+   "direction": "arrival",
+   "title": "из Самарканда",
+   "brand": "Afrosiyob",
+   "fast": true,
+   "time_local": "18:26",
+   "days": "123456",
+   "via": null,
+   "station": "jizzakh",
+   "through": true,
+   "cities": [
+    "Самарканд"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "769Ф",
    "direction": "arrival",
    "title": "из Самарканда",
    "brand": "Afrosiyob",
@@ -8197,6 +8847,24 @@
    "brand": "Afrosiyob",
    "fast": true,
    "time_local": "18:28",
+   "days": "123456",
+   "via": null,
+   "station": "jizzakh",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
+   "number": "769Ф",
+   "direction": "departure",
+   "title": "Ташкент-Центральный",
+   "brand": "Afrosiyob",
+   "fast": true,
+   "time_local": "18:28",
    "days": "1234567",
    "via": null,
    "station": "jizzakh",
@@ -8209,21 +8877,21 @@
    ]
   },
   {
-   "number": "056Ж",
+   "number": "779Ф",
    "direction": "departure",
-   "title": "Ташкент-Южный",
+   "title": "Ташкент-Центральный",
    "brand": null,
    "fast": false,
-   "time_local": "18:30",
-   "days": "3467",
+   "time_local": "18:32",
+   "days": "1",
    "via": null,
-   "station": "khiva",
+   "station": "samarkand",
    "through": false,
    "cities": [
     "Ташкент"
    ],
    "quals": [
-    "south"
+    "central"
    ]
   },
   {
@@ -8353,6 +9021,42 @@
    ]
   },
   {
+   "number": "732Ф",
+   "direction": "departure",
+   "title": "Андижан 1",
+   "brand": null,
+   "fast": false,
+   "time_local": "18:40",
+   "days": "234567",
+   "via": null,
+   "station": "tashkent-central",
+   "through": false,
+   "cities": [
+    "Андижан"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
+   "number": "754Ж",
+   "direction": "arrival",
+   "title": "из Ташкента-Центрального",
+   "brand": null,
+   "fast": false,
+   "time_local": "18:42",
+   "days": "46",
+   "via": null,
+   "station": "khiva",
+   "through": false,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
    "number": "763Ф",
    "direction": "departure",
    "title": "Ташкент-Центральный",
@@ -8377,7 +9081,7 @@
    "brand": "Afrosiyob",
    "fast": true,
    "time_local": "18:49",
-   "days": "567",
+   "days": "56",
    "via": null,
    "station": "navoi",
    "through": true,
@@ -8407,31 +9111,13 @@
    ]
   },
   {
-   "number": "058Ь",
-   "direction": "arrival",
-   "title": "из Шавата",
-   "brand": null,
-   "fast": false,
-   "time_local": "18:50",
-   "days": "125",
-   "via": null,
-   "station": "urgench",
-   "through": true,
-   "cities": [
-    "Шават"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
    "number": "777Ф",
    "direction": "departure",
    "title": "Ташкент-Центральный",
    "brand": "Afrosiyob",
    "fast": true,
    "time_local": "18:52",
-   "days": "567",
+   "days": "56",
    "via": null,
    "station": "navoi",
    "through": true,
@@ -8444,20 +9130,20 @@
   },
   {
    "number": "056Ж",
-   "direction": "arrival",
-   "title": "из Хивы",
+   "direction": "departure",
+   "title": "Ташкент-Южный",
    "brand": null,
    "fast": false,
-   "time_local": "19:00",
+   "time_local": "18:55",
    "days": "3467",
    "via": null,
-   "station": "urgench",
-   "through": true,
+   "station": "khiva",
+   "through": false,
    "cities": [
-    "Хива"
+    "Ташкент"
    ],
    "quals": [
-    ""
+    "south"
    ]
   },
   {
@@ -8467,9 +9153,45 @@
    "brand": null,
    "fast": false,
    "time_local": "19:02",
-   "days": "67",
+   "days": "2367",
    "via": null,
    "station": "nukus",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
+   "number": "058Ь",
+   "direction": "arrival",
+   "title": "из Шавата",
+   "brand": null,
+   "fast": false,
+   "time_local": "19:07",
+   "days": "125",
+   "via": null,
+   "station": "urgench",
+   "through": true,
+   "cities": [
+    "Шават"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "302З",
+   "direction": "arrival",
+   "title": "из Ташкента-Центрального",
+   "brand": null,
+   "fast": false,
+   "time_local": "19:10",
+   "days": "2",
+   "via": null,
+   "station": "samarkand",
    "through": true,
    "cities": [
     "Ташкент"
@@ -8497,7 +9219,7 @@
    ]
   },
   {
-   "number": "769Ф",
+   "number": "767Ф",
    "direction": "arrival",
    "title": "из Бухары 1",
    "brand": "Afrosiyob",
@@ -8521,6 +9243,24 @@
    "brand": "Afrosiyob",
    "fast": true,
    "time_local": "19:18",
+   "days": "123456",
+   "via": null,
+   "station": "gulistan",
+   "through": true,
+   "cities": [
+    "Самарканд"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "769Ф",
+   "direction": "arrival",
+   "title": "из Самарканда",
+   "brand": "Afrosiyob",
+   "fast": true,
+   "time_local": "19:18",
    "days": "1234567",
    "via": null,
    "station": "gulistan",
@@ -8533,15 +9273,15 @@
    ]
   },
   {
-   "number": "302З",
-   "direction": "arrival",
-   "title": "из Ташкента-Центрального",
-   "brand": null,
-   "fast": false,
-   "time_local": "19:18",
-   "days": "2",
+   "number": "767Ф",
+   "direction": "departure",
+   "title": "Ташкент-Центральный",
+   "brand": "Afrosiyob",
+   "fast": true,
+   "time_local": "19:19",
+   "days": "123456",
    "via": null,
-   "station": "samarkand",
+   "station": "gulistan",
    "through": true,
    "cities": [
     "Ташкент"
@@ -8551,7 +9291,7 @@
    ]
   },
   {
-   "number": "767Ф",
+   "number": "769Ф",
    "direction": "departure",
    "title": "Ташкент-Центральный",
    "brand": "Afrosiyob",
@@ -8588,11 +9328,65 @@
   },
   {
    "number": "056Ж",
+   "direction": "arrival",
+   "title": "из Хивы",
+   "brand": null,
+   "fast": false,
+   "time_local": "19:25",
+   "days": "3467",
+   "via": null,
+   "station": "urgench",
+   "through": true,
+   "cities": [
+    "Хива"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "124Ф",
+   "direction": "departure",
+   "title": "Волжский",
+   "brand": null,
+   "fast": false,
+   "time_local": "19:28",
+   "days": "2367",
+   "via": null,
+   "station": "nukus",
+   "through": true,
+   "cities": [
+    "Волжский"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "753М",
+   "direction": "arrival",
+   "title": "из Хивы",
+   "brand": null,
+   "fast": false,
+   "time_local": "19:33",
+   "days": "57",
+   "via": null,
+   "station": "tashkent-central",
+   "through": false,
+   "cities": [
+    "Хива"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "056Ж",
    "direction": "departure",
    "title": "Ташкент-Южный",
    "brand": null,
    "fast": false,
-   "time_local": "19:23",
+   "time_local": "19:37",
    "days": "3467",
    "via": null,
    "station": "urgench",
@@ -8610,7 +9404,7 @@
    "title": "Ташкент-Южный",
    "brand": null,
    "fast": false,
-   "time_local": "19:23",
+   "time_local": "19:37",
    "days": "125",
    "via": null,
    "station": "urgench",
@@ -8623,21 +9417,39 @@
    ]
   },
   {
-   "number": "124Ф",
-   "direction": "departure",
-   "title": "Волжский",
+   "number": "095Ф",
+   "direction": "arrival",
+   "title": "из Андижана 1",
    "brand": null,
    "fast": false,
-   "time_local": "19:28",
-   "days": "67",
+   "time_local": "19:45",
+   "days": "34",
    "via": null,
-   "station": "nukus",
+   "station": "namangan",
    "through": true,
    "cities": [
-    "Волжский"
+    "Андижан"
    ],
    "quals": [
-    ""
+    "1"
+   ]
+  },
+  {
+   "number": "093Ф",
+   "direction": "arrival",
+   "title": "из Андижана 1",
+   "brand": null,
+   "fast": false,
+   "time_local": "19:45",
+   "days": "456",
+   "via": null,
+   "station": "namangan",
+   "through": true,
+   "cities": [
+    "Андижан"
+   ],
+   "quals": [
+    "1"
    ]
   },
   {
@@ -8653,42 +9465,6 @@
    "through": false,
    "cities": [
     "Бухара"
-   ],
-   "quals": [
-    "1"
-   ]
-  },
-  {
-   "number": "302З",
-   "direction": "departure",
-   "title": "Душанбе 1",
-   "brand": null,
-   "fast": false,
-   "time_local": "19:48",
-   "days": "2",
-   "via": null,
-   "station": "samarkand",
-   "through": true,
-   "cities": [
-    "Душанбе"
-   ],
-   "quals": [
-    "1"
-   ]
-  },
-  {
-   "number": "095Ф",
-   "direction": "arrival",
-   "title": "из Андижана 1",
-   "brand": null,
-   "fast": false,
-   "time_local": "19:49",
-   "days": "34",
-   "via": null,
-   "station": "namangan",
-   "through": true,
-   "cities": [
-    "Андижан"
    ],
    "quals": [
     "1"
@@ -8731,6 +9507,42 @@
    ]
   },
   {
+   "number": "095Ф",
+   "direction": "departure",
+   "title": "Ташкент-Центральный",
+   "brand": null,
+   "fast": false,
+   "time_local": "19:50",
+   "days": "34",
+   "via": null,
+   "station": "namangan",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
+   "number": "093Ф",
+   "direction": "departure",
+   "title": "Ташкент-Центральный",
+   "brand": null,
+   "fast": false,
+   "time_local": "19:50",
+   "days": "456",
+   "via": null,
+   "station": "namangan",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
    "number": "127Ф",
    "direction": "arrival",
    "title": "из Андижана 1",
@@ -8755,7 +9567,7 @@
    "brand": "Afrosiyob",
    "fast": true,
    "time_local": "19:51",
-   "days": "567",
+   "days": "56",
    "via": null,
    "station": "samarkand",
    "through": true,
@@ -8767,39 +9579,21 @@
    ]
   },
   {
-   "number": "729Ф",
-   "direction": "arrival",
-   "title": "из Андижана 1",
-   "brand": "O'zbekiston",
-   "fast": false,
-   "time_local": "19:53",
-   "days": "1234567",
-   "via": null,
-   "station": "tashkent-central",
-   "through": false,
-   "cities": [
-    "Андижан"
-   ],
-   "quals": [
-    "1"
-   ]
-  },
-  {
-   "number": "095Ф",
+   "number": "302З",
    "direction": "departure",
-   "title": "Ташкент-Центральный",
+   "title": "Душанбе 1",
    "brand": null,
    "fast": false,
    "time_local": "19:53",
-   "days": "34",
+   "days": "2",
    "via": null,
-   "station": "namangan",
+   "station": "samarkand",
    "through": true,
    "cities": [
-    "Ташкент"
+    "Душанбе"
    ],
    "quals": [
-    "central"
+    "1"
    ]
   },
   {
@@ -8845,6 +9639,24 @@
    "brand": "O'zbekiston",
    "fast": false,
    "time_local": "19:55",
+   "days": "23456",
+   "via": null,
+   "station": "tashkent-central",
+   "through": false,
+   "cities": [
+    "Андижан"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
+   "number": "729Ф",
+   "direction": "arrival",
+   "title": "из Андижана 1",
+   "brand": "O'zbekiston",
+   "fast": false,
+   "time_local": "19:56",
    "days": "234567",
    "via": null,
    "station": "tashkent-central",
@@ -8881,7 +9693,7 @@
    "brand": "Afrosiyob",
    "fast": true,
    "time_local": "20:01",
-   "days": "567",
+   "days": "56",
    "via": null,
    "station": "samarkand",
    "through": true,
@@ -8911,12 +9723,12 @@
    ]
   },
   {
-   "number": "767Ф",
+   "number": "769Ф",
    "direction": "arrival",
    "title": "из Самарканда",
    "brand": "Afrosiyob",
    "fast": true,
-   "time_local": "20:12",
+   "time_local": "20:11",
    "days": "1234567",
    "via": null,
    "station": "tashkent-central",
@@ -8935,7 +9747,7 @@
    "brand": null,
    "fast": false,
    "time_local": "20:12",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "samarkand",
    "through": true,
@@ -9006,7 +9818,7 @@
    "title": "из Бухары 1",
    "brand": "Afrosiyob",
    "fast": true,
-   "time_local": "20:30",
+   "time_local": "20:29",
    "days": "1234567",
    "via": null,
    "station": "tashkent-central",
@@ -9025,7 +9837,7 @@
    "brand": null,
    "fast": false,
    "time_local": "20:30",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "samarkand",
    "through": true,
@@ -9055,6 +9867,24 @@
    ]
   },
   {
+   "number": "150Ф",
+   "direction": "arrival",
+   "title": "из Ташкента-Центрального",
+   "brand": null,
+   "fast": false,
+   "time_local": "20:38",
+   "days": "4",
+   "via": null,
+   "station": "jizzakh",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
    "number": "091Ф",
    "direction": "arrival",
    "title": "из Андижана 1",
@@ -9071,6 +9901,38 @@
    "quals": [
     "1"
    ]
+  },
+  {
+   "number": "779Ф",
+   "direction": "arrival",
+   "title": "из Самарканда",
+   "brand": null,
+   "fast": false,
+   "time_local": "20:47",
+   "days": "1",
+   "via": null,
+   "station": "tashkent-central",
+   "through": false,
+   "cities": [
+    "Самарканд"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "150Ф",
+   "direction": "departure",
+   "title": "Астрахань-1",
+   "brand": null,
+   "fast": false,
+   "time_local": "20:48",
+   "days": "4",
+   "via": null,
+   "station": "jizzakh",
+   "through": true,
+   "cities": [],
+   "quals": []
   },
   {
    "number": "091Ф",
@@ -9091,30 +9953,12 @@
    ]
   },
   {
-   "number": "123Ф",
-   "direction": "arrival",
-   "title": "из Волжскийа",
-   "brand": null,
-   "fast": false,
-   "time_local": "20:51",
-   "days": "47",
-   "via": null,
-   "station": "bukhara",
-   "through": true,
-   "cities": [
-    "Волжский"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
    "number": "763Ф",
    "direction": "arrival",
    "title": "из Карши",
    "brand": "Afrosiyob",
    "fast": true,
-   "time_local": "21:04",
+   "time_local": "21:03",
    "days": "123456",
    "via": null,
    "station": "tashkent-central",
@@ -9132,7 +9976,7 @@
    "title": "из Китаба",
    "brand": "Afrosiyob",
    "fast": true,
-   "time_local": "21:04",
+   "time_local": "21:03",
    "days": "7",
    "via": null,
    "station": "tashkent-central",
@@ -9142,24 +9986,6 @@
    ],
    "quals": [
     ""
-   ]
-  },
-  {
-   "number": "123Ф",
-   "direction": "departure",
-   "title": "Ташкент-Центральный",
-   "brand": null,
-   "fast": false,
-   "time_local": "21:11",
-   "days": "47",
-   "via": null,
-   "station": "bukhara",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "central"
    ]
   },
   {
@@ -9193,6 +10019,24 @@
    "through": false,
    "cities": [
     "Термез"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "123Ф",
+   "direction": "arrival",
+   "title": "из Волжскийа",
+   "brand": null,
+   "fast": false,
+   "time_local": "21:19",
+   "days": "4",
+   "via": null,
+   "station": "bukhara",
+   "through": true,
+   "cities": [
+    "Волжский"
    ],
    "quals": [
     ""
@@ -9235,24 +10079,6 @@
    ]
   },
   {
-   "number": "076Ж",
-   "direction": "arrival",
-   "title": "из Хивы",
-   "brand": null,
-   "fast": false,
-   "time_local": "21:32",
-   "days": "2",
-   "via": null,
-   "station": "bukhara",
-   "through": true,
-   "cities": [
-    "Хива"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
    "number": "712Ф",
    "direction": "arrival",
    "title": "из Ташкента-Центрального",
@@ -9271,15 +10097,15 @@
    ]
   },
   {
-   "number": "302З",
-   "direction": "arrival",
-   "title": "из Ташкента-Центрального",
+   "number": "123Ф",
+   "direction": "departure",
+   "title": "Ташкент-Центральный",
    "brand": null,
    "fast": false,
-   "time_local": "21:36",
-   "days": "2",
+   "time_local": "21:39",
+   "days": "4",
    "via": null,
-   "station": "qarshi",
+   "station": "bukhara",
    "through": true,
    "cities": [
     "Ташкент"
@@ -9307,42 +10133,6 @@
    ]
   },
   {
-   "number": "126Ф",
-   "direction": "arrival",
-   "title": "из Хивы",
-   "brand": null,
-   "fast": false,
-   "time_local": "21:40",
-   "days": "2367",
-   "via": null,
-   "station": "bukhara",
-   "through": true,
-   "cities": [
-    "Хива"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
-   "number": "126Ч",
-   "direction": "arrival",
-   "title": "из Ургенча",
-   "brand": null,
-   "fast": false,
-   "time_local": "21:40",
-   "days": "145",
-   "via": null,
-   "station": "bukhara",
-   "through": true,
-   "cities": [
-    "Ургенч"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
    "number": "128Ф",
    "direction": "arrival",
    "title": "из Кунграда",
@@ -9355,6 +10145,42 @@
    "through": true,
    "cities": [
     "Кунград"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "302З",
+   "direction": "arrival",
+   "title": "из Ташкента-Центрального",
+   "brand": null,
+   "fast": false,
+   "time_local": "21:41",
+   "days": "2",
+   "via": null,
+   "station": "qarshi",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
+   "number": "056Ч",
+   "direction": "departure",
+   "title": "Хива",
+   "brand": null,
+   "fast": false,
+   "time_local": "21:45",
+   "days": "2356",
+   "via": null,
+   "station": "tashkent-south",
+   "through": false,
+   "cities": [
+    "Хива"
    ],
    "quals": [
     ""
@@ -9379,21 +10205,75 @@
    ]
   },
   {
-   "number": "056Ч",
-   "direction": "departure",
-   "title": "Хива",
+   "number": "732Ф",
+   "direction": "arrival",
+   "title": "из Ташкента-Центрального",
    "brand": null,
    "fast": false,
-   "time_local": "21:45",
-   "days": "2356",
+   "time_local": "21:51",
+   "days": "234567",
    "via": null,
-   "station": "tashkent-south",
-   "through": false,
+   "station": "kokand",
+   "through": true,
    "cities": [
-    "Хива"
+    "Ташкент"
    ],
    "quals": [
-    ""
+    "central"
+   ]
+  },
+  {
+   "number": "125Ф",
+   "direction": "arrival",
+   "title": "из Андижана 1",
+   "brand": null,
+   "fast": false,
+   "time_local": "21:53",
+   "days": "1256",
+   "via": null,
+   "station": "tashkent-south",
+   "through": true,
+   "cities": [
+    "Андижан"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
+   "number": "125Ч",
+   "direction": "arrival",
+   "title": "из Андижана 1",
+   "brand": null,
+   "fast": false,
+   "time_local": "21:53",
+   "days": "347",
+   "via": null,
+   "station": "tashkent-south",
+   "through": true,
+   "cities": [
+    "Андижан"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
+   "number": "732Ф",
+   "direction": "departure",
+   "title": "Андижан 1",
+   "brand": null,
+   "fast": false,
+   "time_local": "21:54",
+   "days": "234567",
+   "via": null,
+   "station": "kokand",
+   "through": true,
+   "cities": [
+    "Андижан"
+   ],
+   "quals": [
+    "1"
    ]
   },
   {
@@ -9415,42 +10295,6 @@
    ]
   },
   {
-   "number": "126Ф",
-   "direction": "departure",
-   "title": "Андижан 1",
-   "brand": null,
-   "fast": false,
-   "time_local": "21:55",
-   "days": "2367",
-   "via": null,
-   "station": "bukhara",
-   "through": true,
-   "cities": [
-    "Андижан"
-   ],
-   "quals": [
-    "1"
-   ]
-  },
-  {
-   "number": "126Ч",
-   "direction": "departure",
-   "title": "Андижан 1",
-   "brand": null,
-   "fast": false,
-   "time_local": "21:55",
-   "days": "145",
-   "via": null,
-   "station": "bukhara",
-   "through": true,
-   "cities": [
-    "Андижан"
-   ],
-   "quals": [
-    "1"
-   ]
-  },
-  {
    "number": "128Ф",
    "direction": "departure",
    "title": "Андижан 1",
@@ -9463,42 +10307,6 @@
    "through": true,
    "cities": [
     "Андижан"
-   ],
-   "quals": [
-    "1"
-   ]
-  },
-  {
-   "number": "076Ж",
-   "direction": "departure",
-   "title": "Ташкент-Южный",
-   "brand": null,
-   "fast": false,
-   "time_local": "21:55",
-   "days": "2",
-   "via": null,
-   "station": "bukhara",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "south"
-   ]
-  },
-  {
-   "number": "302З",
-   "direction": "departure",
-   "title": "Душанбе 1",
-   "brand": null,
-   "fast": false,
-   "time_local": "21:56",
-   "days": "2",
-   "via": null,
-   "station": "qarshi",
-   "through": true,
-   "cities": [
-    "Душанбе"
    ],
    "quals": [
     "1"
@@ -9541,42 +10349,6 @@
    ]
   },
   {
-   "number": "125Ф",
-   "direction": "arrival",
-   "title": "из Андижана 1",
-   "brand": null,
-   "fast": false,
-   "time_local": "21:58",
-   "days": "1256",
-   "via": null,
-   "station": "tashkent-south",
-   "through": true,
-   "cities": [
-    "Андижан"
-   ],
-   "quals": [
-    "1"
-   ]
-  },
-  {
-   "number": "125Ч",
-   "direction": "arrival",
-   "title": "из Андижана 1",
-   "brand": null,
-   "fast": false,
-   "time_local": "21:58",
-   "days": "347",
-   "via": null,
-   "station": "tashkent-south",
-   "through": true,
-   "cities": [
-    "Андижан"
-   ],
-   "quals": [
-    "1"
-   ]
-  },
-  {
    "number": "732З",
    "direction": "departure",
    "title": "Андижан 1",
@@ -9595,13 +10367,49 @@
    ]
   },
   {
+   "number": "302З",
+   "direction": "departure",
+   "title": "Душанбе 1",
+   "brand": null,
+   "fast": false,
+   "time_local": "22:01",
+   "days": "2",
+   "via": null,
+   "station": "qarshi",
+   "through": true,
+   "cities": [
+    "Душанбе"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
+   "number": "150Ф",
+   "direction": "arrival",
+   "title": "из Ташкента-Центрального",
+   "brand": null,
+   "fast": false,
+   "time_local": "22:05",
+   "days": "4",
+   "via": null,
+   "station": "samarkand",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
    "number": "054Ф",
    "direction": "arrival",
    "title": "из Ташкента-Южного",
    "brand": null,
    "fast": false,
    "time_local": "22:07",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "navoi",
    "through": true,
@@ -9613,13 +10421,67 @@
    ]
   },
   {
+   "number": "126Ф",
+   "direction": "arrival",
+   "title": "из Хивы",
+   "brand": null,
+   "fast": false,
+   "time_local": "22:08",
+   "days": "2367",
+   "via": null,
+   "station": "bukhara",
+   "through": true,
+   "cities": [
+    "Хива"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "126Ч",
+   "direction": "arrival",
+   "title": "из Ургенча",
+   "brand": null,
+   "fast": false,
+   "time_local": "22:08",
+   "days": "145",
+   "via": null,
+   "station": "bukhara",
+   "through": true,
+   "cities": [
+    "Ургенч"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "076Ж",
+   "direction": "arrival",
+   "title": "из Хивы",
+   "brand": null,
+   "fast": false,
+   "time_local": "22:08",
+   "days": "67",
+   "via": null,
+   "station": "bukhara",
+   "through": true,
+   "cities": [
+    "Хива"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
    "number": "054Ф",
    "direction": "departure",
    "title": "Кунград",
    "brand": null,
    "fast": false,
    "time_local": "22:12",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "navoi",
    "through": true,
@@ -9649,31 +10511,13 @@
    ]
   },
   {
-   "number": "123Ф",
-   "direction": "arrival",
-   "title": "из Волжскийа",
-   "brand": null,
-   "fast": false,
-   "time_local": "22:13",
-   "days": "47",
-   "via": null,
-   "station": "navoi",
-   "through": true,
-   "cities": [
-    "Волжский"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
    "number": "777Ф",
    "direction": "arrival",
    "title": "из Бухары 1",
    "brand": "Afrosiyob",
    "fast": true,
    "time_local": "22:16",
-   "days": "567",
+   "days": "56",
    "via": null,
    "station": "tashkent-central",
    "through": false,
@@ -9682,24 +10526,6 @@
    ],
    "quals": [
     "1"
-   ]
-  },
-  {
-   "number": "123Ф",
-   "direction": "departure",
-   "title": "Ташкент-Центральный",
-   "brand": null,
-   "fast": false,
-   "time_local": "22:17",
-   "days": "47",
-   "via": null,
-   "station": "navoi",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "central"
    ]
   },
   {
@@ -9721,24 +10547,6 @@
    ]
   },
   {
-   "number": "071Ф",
-   "direction": "arrival",
-   "title": "из Алата",
-   "brand": null,
-   "fast": false,
-   "time_local": "22:21",
-   "days": "134567",
-   "via": null,
-   "station": "bukhara",
-   "through": true,
-   "cities": [
-    "Алат"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
    "number": "772Ф",
    "direction": "departure",
    "title": "Бухара 1",
@@ -9757,6 +10565,24 @@
    ]
   },
   {
+   "number": "071Ф",
+   "direction": "arrival",
+   "title": "из Алата",
+   "brand": null,
+   "fast": false,
+   "time_local": "22:23",
+   "days": "135",
+   "via": null,
+   "station": "bukhara",
+   "through": true,
+   "cities": [
+    "Алат"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
    "number": "092Ф",
    "direction": "departure",
    "title": "Андижан 1",
@@ -9766,6 +10592,42 @@
    "days": "1",
    "via": null,
    "station": "namangan",
+   "through": true,
+   "cities": [
+    "Андижан"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
+   "number": "732Ф",
+   "direction": "arrival",
+   "title": "из Ташкента-Центрального",
+   "brand": null,
+   "fast": false,
+   "time_local": "22:26",
+   "days": "234567",
+   "via": null,
+   "station": "margilan",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
+   ]
+  },
+  {
+   "number": "732Ф",
+   "direction": "departure",
+   "title": "Андижан 1",
+   "brand": null,
+   "fast": false,
+   "time_local": "22:29",
+   "days": "234567",
+   "via": null,
+   "station": "margilan",
    "through": true,
    "cities": [
     "Андижан"
@@ -9808,6 +10670,24 @@
    ],
    "quals": [
     "south"
+   ]
+  },
+  {
+   "number": "123Ф",
+   "direction": "arrival",
+   "title": "из Волжскийа",
+   "brand": null,
+   "fast": false,
+   "time_local": "22:30",
+   "days": "4",
+   "via": null,
+   "station": "navoi",
+   "through": true,
+   "cities": [
+    "Волжский"
+   ],
+   "quals": [
+    ""
    ]
   },
   {
@@ -9865,39 +10745,75 @@
    ]
   },
   {
-   "number": "076Ф",
+   "number": "126Ф",
    "direction": "departure",
-   "title": "Хива",
+   "title": "Андижан 1",
    "brand": null,
    "fast": false,
-   "time_local": "22:34",
-   "days": "1",
+   "time_local": "22:32",
+   "days": "2367",
    "via": null,
-   "station": "tashkent-south",
-   "through": false,
+   "station": "bukhara",
+   "through": true,
    "cities": [
-    "Хива"
+    "Андижан"
    ],
    "quals": [
-    ""
+    "1"
    ]
   },
   {
-   "number": "072Ф",
+   "number": "126Ч",
    "direction": "departure",
-   "title": "Алат",
+   "title": "Андижан 1",
    "brand": null,
    "fast": false,
-   "time_local": "22:34",
-   "days": "234567",
+   "time_local": "22:32",
+   "days": "145",
    "via": null,
-   "station": "tashkent-south",
-   "through": false,
+   "station": "bukhara",
+   "through": true,
    "cities": [
-    "Алат"
+    "Андижан"
    ],
    "quals": [
-    ""
+    "1"
+   ]
+  },
+  {
+   "number": "076Ж",
+   "direction": "departure",
+   "title": "Ташкент-Южный",
+   "brand": null,
+   "fast": false,
+   "time_local": "22:32",
+   "days": "67",
+   "via": null,
+   "station": "bukhara",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "south"
+   ]
+  },
+  {
+   "number": "123Ф",
+   "direction": "departure",
+   "title": "Ташкент-Центральный",
+   "brand": null,
+   "fast": false,
+   "time_local": "22:35",
+   "days": "4",
+   "via": null,
+   "station": "navoi",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "central"
    ]
   },
   {
@@ -9919,40 +10835,18 @@
    ]
   },
   {
-   "number": "125Ф",
+   "number": "150Ф",
    "direction": "departure",
-   "title": "Хива",
+   "title": "Астрахань-1",
    "brand": null,
    "fast": false,
    "time_local": "22:35",
-   "days": "1256",
+   "days": "4",
    "via": null,
-   "station": "tashkent-south",
+   "station": "samarkand",
    "through": true,
-   "cities": [
-    "Хива"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
-   "number": "125Ч",
-   "direction": "departure",
-   "title": "Ургенч",
-   "brand": null,
-   "fast": false,
-   "time_local": "22:35",
-   "days": "347",
-   "via": null,
-   "station": "tashkent-south",
-   "through": true,
-   "cities": [
-    "Ургенч"
-   ],
-   "quals": [
-    ""
-   ]
+   "cities": [],
+   "quals": []
   },
   {
    "number": "712Ф",
@@ -9973,31 +10867,13 @@
    ]
   },
   {
-   "number": "093Ф",
-   "direction": "arrival",
-   "title": "из Андижана 1",
-   "brand": null,
-   "fast": false,
-   "time_local": "22:38",
-   "days": "6",
-   "via": null,
-   "station": "tashkent-central",
-   "through": false,
-   "cities": [
-    "Андижан"
-   ],
-   "quals": [
-    "1"
-   ]
-  },
-  {
    "number": "129Ф",
    "direction": "arrival",
    "title": "из Андижана 1",
    "brand": null,
    "fast": false,
    "time_local": "22:38",
-   "days": "12357",
+   "days": "1235",
    "via": null,
    "station": "tashkent-south",
    "through": true,
@@ -10024,6 +10900,78 @@
    ],
    "quals": [
     "1"
+   ]
+  },
+  {
+   "number": "076Ф",
+   "direction": "departure",
+   "title": "Хива",
+   "brand": null,
+   "fast": false,
+   "time_local": "22:41",
+   "days": "56",
+   "via": null,
+   "station": "tashkent-south",
+   "through": false,
+   "cities": [
+    "Хива"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "125Ф",
+   "direction": "departure",
+   "title": "Хива",
+   "brand": null,
+   "fast": false,
+   "time_local": "22:42",
+   "days": "1256",
+   "via": null,
+   "station": "tashkent-south",
+   "through": true,
+   "cities": [
+    "Хива"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "072Ф",
+   "direction": "departure",
+   "title": "Алат",
+   "brand": null,
+   "fast": false,
+   "time_local": "22:42",
+   "days": "247",
+   "via": null,
+   "station": "tashkent-south",
+   "through": false,
+   "cities": [
+    "Алат"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "125Ч",
+   "direction": "departure",
+   "title": "Ургенч",
+   "brand": null,
+   "fast": false,
+   "time_local": "22:42",
+   "days": "347",
+   "via": null,
+   "station": "tashkent-south",
+   "through": true,
+   "cities": [
+    "Ургенч"
+   ],
+   "quals": [
+    ""
    ]
   },
   {
@@ -10063,60 +11011,6 @@
    ]
   },
   {
-   "number": "071Ф",
-   "direction": "departure",
-   "title": "Ташкент-Южный",
-   "brand": null,
-   "fast": false,
-   "time_local": "22:51",
-   "days": "134567",
-   "via": null,
-   "station": "bukhara",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "south"
-   ]
-  },
-  {
-   "number": "126Ф",
-   "direction": "arrival",
-   "title": "из Хивы",
-   "brand": null,
-   "fast": false,
-   "time_local": "22:55",
-   "days": "2367",
-   "via": null,
-   "station": "navoi",
-   "through": true,
-   "cities": [
-    "Хива"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
-   "number": "126Ч",
-   "direction": "arrival",
-   "title": "из Ургенча",
-   "brand": null,
-   "fast": false,
-   "time_local": "22:55",
-   "days": "145",
-   "via": null,
-   "station": "navoi",
-   "through": true,
-   "cities": [
-    "Ургенч"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
    "number": "128Ф",
    "direction": "arrival",
    "title": "из Кунграда",
@@ -10135,75 +11029,21 @@
    ]
   },
   {
-   "number": "076Ж",
-   "direction": "arrival",
-   "title": "из Хивы",
+   "number": "071Ф",
+   "direction": "departure",
+   "title": "Ташкент-Южный",
    "brand": null,
    "fast": false,
    "time_local": "22:55",
-   "days": "2",
+   "days": "135",
    "via": null,
-   "station": "navoi",
-   "through": true,
-   "cities": [
-    "Хива"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
-   "number": "126Ф",
-   "direction": "departure",
-   "title": "Андижан 1",
-   "brand": null,
-   "fast": false,
-   "time_local": "23:01",
-   "days": "2367",
-   "via": null,
-   "station": "navoi",
-   "through": true,
-   "cities": [
-    "Андижан"
-   ],
-   "quals": [
-    "1"
-   ]
-  },
-  {
-   "number": "058З",
-   "direction": "arrival",
-   "title": "из Ташкента-Южного",
-   "brand": null,
-   "fast": false,
-   "time_local": "23:01",
-   "days": "147",
-   "via": null,
-   "station": "gulistan",
+   "station": "bukhara",
    "through": true,
    "cities": [
     "Ташкент"
    ],
    "quals": [
     "south"
-   ]
-  },
-  {
-   "number": "126Ч",
-   "direction": "departure",
-   "title": "Андижан 1",
-   "brand": null,
-   "fast": false,
-   "time_local": "23:01",
-   "days": "145",
-   "via": null,
-   "station": "navoi",
-   "through": true,
-   "cities": [
-    "Андижан"
-   ],
-   "quals": [
-    "1"
    ]
   },
   {
@@ -10243,15 +11083,15 @@
    ]
   },
   {
-   "number": "076Ж",
-   "direction": "departure",
-   "title": "Ташкент-Южный",
+   "number": "058З",
+   "direction": "arrival",
+   "title": "из Ташкента-Южного",
    "brand": null,
    "fast": false,
    "time_local": "23:01",
-   "days": "2",
+   "days": "147",
    "via": null,
-   "station": "navoi",
+   "station": "gulistan",
    "through": true,
    "cities": [
     "Ташкент"
@@ -10261,21 +11101,21 @@
    ]
   },
   {
-   "number": "058З",
-   "direction": "departure",
-   "title": "Шават",
+   "number": "732Ф",
+   "direction": "arrival",
+   "title": "из Ташкента-Центрального",
    "brand": null,
    "fast": false,
    "time_local": "23:03",
-   "days": "147",
+   "days": "234567",
    "via": null,
-   "station": "gulistan",
-   "through": true,
+   "station": "andijan",
+   "through": false,
    "cities": [
-    "Шават"
+    "Ташкент"
    ],
    "quals": [
-    ""
+    "central"
    ]
   },
   {
@@ -10297,21 +11137,21 @@
    ]
   },
   {
-   "number": "054Ф",
-   "direction": "arrival",
-   "title": "из Ташкента-Южного",
+   "number": "058З",
+   "direction": "departure",
+   "title": "Шават",
    "brand": null,
    "fast": false,
-   "time_local": "23:05",
-   "days": "7",
+   "time_local": "23:03",
+   "days": "147",
    "via": null,
-   "station": "bukhara",
+   "station": "gulistan",
    "through": true,
    "cities": [
-    "Ташкент"
+    "Шават"
    ],
    "quals": [
-    "south"
+    ""
    ]
   },
   {
@@ -10330,6 +11170,24 @@
    ],
    "quals": [
     "1"
+   ]
+  },
+  {
+   "number": "054Ф",
+   "direction": "arrival",
+   "title": "из Ташкента-Южного",
+   "brand": null,
+   "fast": false,
+   "time_local": "23:07",
+   "days": "1234567",
+   "via": null,
+   "station": "bukhara",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "south"
    ]
   },
   {
@@ -10393,24 +11251,6 @@
    "brand": null,
    "fast": false,
    "time_local": "23:35",
-   "days": "7",
-   "via": null,
-   "station": "bukhara",
-   "through": true,
-   "cities": [
-    "Кунград"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
-   "number": "054Щ",
-   "direction": "arrival",
-   "title": "из Кунграда",
-   "brand": null,
-   "fast": false,
-   "time_local": "23:35",
    "days": "1234567",
    "via": null,
    "station": "bukhara",
@@ -10423,13 +11263,67 @@
    ]
   },
   {
+   "number": "126Ф",
+   "direction": "arrival",
+   "title": "из Хивы",
+   "brand": null,
+   "fast": false,
+   "time_local": "23:38",
+   "days": "2367",
+   "via": null,
+   "station": "navoi",
+   "through": true,
+   "cities": [
+    "Хива"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "126Ч",
+   "direction": "arrival",
+   "title": "из Ургенча",
+   "brand": null,
+   "fast": false,
+   "time_local": "23:38",
+   "days": "145",
+   "via": null,
+   "station": "navoi",
+   "through": true,
+   "cities": [
+    "Ургенч"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "076Ж",
+   "direction": "arrival",
+   "title": "из Хивы",
+   "brand": null,
+   "fast": false,
+   "time_local": "23:38",
+   "days": "67",
+   "via": null,
+   "station": "navoi",
+   "through": true,
+   "cities": [
+    "Хива"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
    "number": "712Ф",
    "direction": "arrival",
    "title": "из Ташкента-Центрального",
    "brand": "Sharq",
    "fast": false,
    "time_local": "23:42",
-   "days": "7",
+   "days": "1234567",
    "via": null,
    "station": "samarkand",
    "through": true,
@@ -10447,7 +11341,7 @@
    "brand": null,
    "fast": false,
    "time_local": "23:43",
-   "days": "12357",
+   "days": "1235",
    "via": null,
    "station": "tashkent-south",
    "through": true,
@@ -10459,33 +11353,15 @@
    ]
   },
   {
-   "number": "076Ф",
-   "direction": "arrival",
-   "title": "из Ташкента-Южного",
+   "number": "126Ф",
+   "direction": "departure",
+   "title": "Андижан 1",
    "brand": null,
    "fast": false,
-   "time_local": "23:47",
-   "days": "1",
+   "time_local": "23:44",
+   "days": "2367",
    "via": null,
-   "station": "gulistan",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "south"
-   ]
-  },
-  {
-   "number": "125Ф",
-   "direction": "arrival",
-   "title": "из Андижана 1",
-   "brand": null,
-   "fast": false,
-   "time_local": "23:47",
-   "days": "1256",
-   "via": null,
-   "station": "gulistan",
+   "station": "navoi",
    "through": true,
    "cities": [
     "Андижан"
@@ -10495,39 +11371,39 @@
    ]
   },
   {
-   "number": "072Ф",
-   "direction": "arrival",
-   "title": "из Ташкента-Южного",
+   "number": "126Ч",
+   "direction": "departure",
+   "title": "Андижан 1",
    "brand": null,
    "fast": false,
-   "time_local": "23:47",
-   "days": "234567",
+   "time_local": "23:44",
+   "days": "145",
    "via": null,
-   "station": "gulistan",
-   "through": true,
-   "cities": [
-    "Ташкент"
-   ],
-   "quals": [
-    "south"
-   ]
-  },
-  {
-   "number": "125Ч",
-   "direction": "arrival",
-   "title": "из Андижана 1",
-   "brand": null,
-   "fast": false,
-   "time_local": "23:47",
-   "days": "347",
-   "via": null,
-   "station": "gulistan",
+   "station": "navoi",
    "through": true,
    "cities": [
     "Андижан"
    ],
    "quals": [
     "1"
+   ]
+  },
+  {
+   "number": "076Ж",
+   "direction": "departure",
+   "title": "Ташкент-Южный",
+   "brand": null,
+   "fast": false,
+   "time_local": "23:44",
+   "days": "67",
+   "via": null,
+   "station": "navoi",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "south"
    ]
   },
   {
@@ -10603,13 +11479,121 @@
    ]
   },
   {
+   "number": "715Ф",
+   "direction": "arrival",
+   "title": "из Карши",
+   "brand": "Nasaf",
+   "fast": false,
+   "time_local": "23:54",
+   "days": "1234567",
+   "via": null,
+   "station": "tashkent-central",
+   "through": false,
+   "cities": [
+    "Карши"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
+   "number": "076Ф",
+   "direction": "arrival",
+   "title": "из Ташкента-Южного",
+   "brand": null,
+   "fast": false,
+   "time_local": "23:54",
+   "days": "56",
+   "via": null,
+   "station": "gulistan",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "south"
+   ]
+  },
+  {
+   "number": "125Ф",
+   "direction": "arrival",
+   "title": "из Андижана 1",
+   "brand": null,
+   "fast": false,
+   "time_local": "23:54",
+   "days": "1256",
+   "via": null,
+   "station": "gulistan",
+   "through": true,
+   "cities": [
+    "Андижан"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
+   "number": "072Ф",
+   "direction": "arrival",
+   "title": "из Ташкента-Южного",
+   "brand": null,
+   "fast": false,
+   "time_local": "23:54",
+   "days": "247",
+   "via": null,
+   "station": "gulistan",
+   "through": true,
+   "cities": [
+    "Ташкент"
+   ],
+   "quals": [
+    "south"
+   ]
+  },
+  {
+   "number": "125Ч",
+   "direction": "arrival",
+   "title": "из Андижана 1",
+   "brand": null,
+   "fast": false,
+   "time_local": "23:54",
+   "days": "347",
+   "via": null,
+   "station": "gulistan",
+   "through": true,
+   "cities": [
+    "Андижан"
+   ],
+   "quals": [
+    "1"
+   ]
+  },
+  {
+   "number": "054Щ",
+   "direction": "arrival",
+   "title": "из Кунграда",
+   "brand": null,
+   "fast": false,
+   "time_local": "23:56",
+   "days": "1234567",
+   "via": null,
+   "station": "bukhara",
+   "through": true,
+   "cities": [
+    "Кунград"
+   ],
+   "quals": [
+    ""
+   ]
+  },
+  {
    "number": "076Ф",
    "direction": "departure",
    "title": "Хива",
    "brand": null,
    "fast": false,
-   "time_local": "23:50",
-   "days": "1",
+   "time_local": "23:57",
+   "days": "56",
    "via": null,
    "station": "gulistan",
    "through": true,
@@ -10626,7 +11610,7 @@
    "title": "Хива",
    "brand": null,
    "fast": false,
-   "time_local": "23:50",
+   "time_local": "23:57",
    "days": "1256",
    "via": null,
    "station": "gulistan",
@@ -10644,8 +11628,8 @@
    "title": "Алат",
    "brand": null,
    "fast": false,
-   "time_local": "23:50",
-   "days": "234567",
+   "time_local": "23:57",
+   "days": "247",
    "via": null,
    "station": "gulistan",
    "through": true,
@@ -10662,31 +11646,13 @@
    "title": "Ургенч",
    "brand": null,
    "fast": false,
-   "time_local": "23:50",
+   "time_local": "23:57",
    "days": "347",
    "via": null,
    "station": "gulistan",
    "through": true,
    "cities": [
     "Ургенч"
-   ],
-   "quals": [
-    ""
-   ]
-  },
-  {
-   "number": "715Ф",
-   "direction": "arrival",
-   "title": "из Карши",
-   "brand": "Nasaf",
-   "fast": false,
-   "time_local": "23:54",
-   "days": "1234567",
-   "via": null,
-   "station": "tashkent-central",
-   "through": false,
-   "cities": [
-    "Карши"
    ],
    "quals": [
     ""
