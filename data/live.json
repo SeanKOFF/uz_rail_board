@@ -65,7 +65,7 @@
    "route": "ТАШКЕНТ -САМАРКАНД -БУХАРА",
    "date": "08.12.2026",
    "time_local": "08:37",
-   "platform": "3",
+   "platform": "6",
    "sold_out": false,
    "planned": "08:45",
    "deviation": -8
@@ -75,7 +75,7 @@
    "route": "ТАШКЕНТ -САМАРКАНД -КАРШИ",
    "date": "08.12.2026",
    "time_local": "08:58",
-   "platform": null,
+   "platform": "3",
    "sold_out": false,
    "planned": "08:25",
    "deviation": 33
@@ -85,7 +85,7 @@
    "route": "ТАШКЕНТ -АЛМАТЫ",
    "date": "08.12.2026",
    "time_local": "14:41",
-   "platform": null,
+   "platform": "2",
    "sold_out": false,
    "planned": "14:41",
    "deviation": null
@@ -95,7 +95,7 @@
    "route": "ТАШКЕНТ - ДУШАНБЕ",
    "date": "08.12.2026",
    "time_local": "14:48",
-   "platform": null,
+   "platform": "1",
    "sold_out": false,
    "planned": "14:48",
    "deviation": null
@@ -115,7 +115,7 @@
    "route": "ТАШКЕНТ -САМАРКАНД-КАРШИ -БУХАРА",
    "date": "08.12.2026",
    "time_local": "20:32",
-   "platform": null,
+   "platform": "6",
    "sold_out": false,
    "planned": "20:32",
    "deviation": null
@@ -125,7 +125,7 @@
    "route": "ТАШКЕНТ - САМАРКАНД -БУХАРА",
    "date": "09.12.2026",
    "time_local": "06:10",
-   "platform": null,
+   "platform": "1",
    "sold_out": false,
    "planned": "06:10",
    "deviation": null
@@ -135,7 +135,7 @@
    "route": "ТОШКЕНТ СЕВЕРНЫЙ - АНДИЖАН",
    "date": "09.12.2026",
    "time_local": "18:40",
-   "platform": null,
+   "platform": "3",
    "sold_out": false,
    "planned": "18:40",
    "deviation": null
@@ -145,7 +145,7 @@
    "route": "ТОШКЕНТ -НАМАНГАН-АНДИЖАН",
    "date": "13.12.2026",
    "time_local": "17:50",
-   "platform": null,
+   "platform": "1",
    "sold_out": false,
    "planned": "17:55",
    "deviation": -5
