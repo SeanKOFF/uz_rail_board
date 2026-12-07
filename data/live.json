@@ -1,16 +1,6 @@
 {
  "tashkent-central": [
   {
-   "number": "772Ф",
-   "route": "TАШКЕНТ - САМАРКАНД-БУХАРА",
-   "date": "07.12.2026",
-   "time_local": "19:48",
-   "platform": "1",
-   "sold_out": false,
-   "planned": "19:48",
-   "deviation": null
-  },
-  {
    "number": "712Ф",
    "route": "ТАШКЕНТ -САМАРКАНД-КАРШИ -БУХАРА",
    "date": "07.12.2026",
@@ -37,8 +27,8 @@
    "time_local": "07:00",
    "platform": "1",
    "sold_out": false,
-   "planned": "07:00",
-   "deviation": null
+   "planned": "06:55",
+   "deviation": 5
   },
   {
    "number": "730Ф",
@@ -121,6 +111,16 @@
    "deviation": null
   },
   {
+   "number": "772Ф",
+   "route": "TАШКЕНТ - САМАРКАНД-БУХАРА",
+   "date": "08.12.2026",
+   "time_local": "19:48",
+   "platform": null,
+   "sold_out": false,
+   "planned": "19:48",
+   "deviation": null
+  },
+  {
    "number": "778Ф",
    "route": "ТАШКЕНТ - САМАРКАНД -БУХАРА",
    "date": "09.12.2026",
@@ -179,8 +179,8 @@
    "time_local": "22:35",
    "platform": null,
    "sold_out": true,
-   "planned": "22:35",
-   "deviation": null
+   "planned": "22:42",
+   "deviation": -7
   },
   {
    "number": "125Ч",
@@ -189,8 +189,8 @@
    "time_local": "22:35",
    "platform": "1",
    "sold_out": false,
-   "planned": "22:35",
-   "deviation": null
+   "planned": "22:42",
+   "deviation": -7
   },
   {
    "number": "129Ф",
@@ -219,8 +219,8 @@
    "time_local": "06:18",
    "platform": null,
    "sold_out": false,
-   "planned": "06:18",
-   "deviation": null
+   "planned": "06:42",
+   "deviation": -24
   },
   {
    "number": "130Ф",
@@ -259,8 +259,8 @@
    "time_local": "06:18",
    "platform": null,
    "sold_out": false,
-   "planned": "06:18",
-   "deviation": null
+   "planned": "06:42",
+   "deviation": -24
   },
   {
    "number": "125Ч",
@@ -269,21 +269,11 @@
    "time_local": "22:35",
    "platform": null,
    "sold_out": false,
-   "planned": "22:35",
-   "deviation": null
+   "planned": "22:42",
+   "deviation": -7
   }
  ],
  "samarkand": [
-  {
-   "number": "709Ф",
-   "route": "САМАРКАНД - ТОШКЕНТ-ШИ",
-   "date": "07.12.2026",
-   "time_local": "19:23",
-   "platform": null,
-   "sold_out": false,
-   "planned": "19:23",
-   "deviation": null
-  },
   {
    "number": "715Ф",
    "route": "САМАРКАНД - ТОШКЕНТ-ШИ",
@@ -331,8 +321,8 @@
    "time_local": "01:30",
    "platform": null,
    "sold_out": false,
-   "planned": "01:30",
-   "deviation": null
+   "planned": "02:00",
+   "deviation": -30
   },
   {
    "number": "058З",
@@ -361,8 +351,8 @@
    "time_local": "02:45",
    "platform": null,
    "sold_out": false,
-   "planned": "02:45",
-   "deviation": null
+   "planned": "02:29",
+   "deviation": 16
   },
   {
    "number": "125Ф",
@@ -371,8 +361,8 @@
    "time_local": "03:00",
    "platform": null,
    "sold_out": false,
-   "planned": "03:00",
-   "deviation": null
+   "planned": "02:58",
+   "deviation": 2
   },
   {
    "number": "076Ф",
@@ -381,8 +371,8 @@
    "time_local": "03:00",
    "platform": null,
    "sold_out": false,
-   "planned": "03:00",
-   "deviation": null
+   "planned": "02:58",
+   "deviation": 2
   },
   {
    "number": "129Ф",
@@ -401,8 +391,8 @@
    "time_local": "04:10",
    "platform": null,
    "sold_out": false,
-   "planned": "04:10",
-   "deviation": null
+   "planned": "04:12",
+   "deviation": -2
   },
   {
    "number": "301З",
@@ -411,8 +401,8 @@
    "time_local": "09:22",
    "platform": null,
    "sold_out": false,
-   "planned": "09:22",
-   "deviation": null
+   "planned": "09:28",
+   "deviation": -6
   },
   {
    "number": "302З",
@@ -421,8 +411,8 @@
    "time_local": "19:48",
    "platform": null,
    "sold_out": false,
-   "planned": "19:48",
-   "deviation": null
+   "planned": "19:53",
+   "deviation": -5
   },
   {
    "number": "126Ф",
@@ -431,8 +421,8 @@
    "time_local": "01:30",
    "platform": null,
    "sold_out": false,
-   "planned": "01:30",
-   "deviation": null
+   "planned": "02:00",
+   "deviation": -30
   },
   {
    "number": "076Ж",
@@ -441,8 +431,8 @@
    "time_local": "01:30",
    "platform": null,
    "sold_out": false,
-   "planned": "01:30",
-   "deviation": null
+   "planned": "02:00",
+   "deviation": -30
   },
   {
    "number": "056Ч",
@@ -451,8 +441,8 @@
    "time_local": "02:02",
    "platform": null,
    "sold_out": false,
-   "planned": "02:02",
-   "deviation": null
+   "planned": "01:58",
+   "deviation": 4
   },
   {
    "number": "072Ф",
@@ -461,8 +451,8 @@
    "time_local": "03:00",
    "platform": null,
    "sold_out": false,
-   "planned": "03:00",
-   "deviation": null
+   "planned": "02:58",
+   "deviation": 2
   },
   {
    "number": "124Ф",
@@ -501,8 +491,8 @@
    "time_local": "03:00",
    "platform": null,
    "sold_out": false,
-   "planned": "03:00",
-   "deviation": null
+   "planned": "02:58",
+   "deviation": 2
   },
   {
    "number": "056Ж",
@@ -511,8 +501,8 @@
    "time_local": "04:10",
    "platform": null,
    "sold_out": false,
-   "planned": "04:10",
-   "deviation": null
+   "planned": "04:12",
+   "deviation": -2
   },
   {
    "number": "123Ф",
@@ -521,8 +511,8 @@
    "time_local": "00:33",
    "platform": null,
    "sold_out": false,
-   "planned": "00:33",
-   "deviation": null
+   "planned": "00:40",
+   "deviation": -7
   },
   {
    "number": "778Ф",
@@ -557,16 +547,6 @@
  ],
  "urgench": [
   {
-   "number": "058Ь",
-   "route": "ШОВОТ - ТОШКЕНТ ЖА",
-   "date": "07.12.2026",
-   "time_local": "19:23",
-   "platform": null,
-   "sold_out": false,
-   "planned": "19:23",
-   "deviation": null
-  },
-  {
    "number": "058З",
    "route": "ТОШКЕНТ ЖА - ШОВОТ",
    "date": "08.12.2026",
@@ -577,24 +557,24 @@
    "deviation": 9
   },
   {
-   "number": "125Ф",
-   "route": "АНДИЖОН 1 - ХИВА",
-   "date": "08.12.2026",
-   "time_local": "12:56",
-   "platform": null,
-   "sold_out": false,
-   "planned": "12:56",
-   "deviation": null
-  },
-  {
    "number": "076Ф",
    "route": "ТОШКЕНТ ЖА - ХИВА",
    "date": "08.12.2026",
    "time_local": "12:56",
    "platform": null,
    "sold_out": false,
-   "planned": "12:56",
-   "deviation": null
+   "planned": "12:55",
+   "deviation": 1
+  },
+  {
+   "number": "125Ф",
+   "route": "АНДИЖОН 1 - ХИВА",
+   "date": "08.12.2026",
+   "time_local": "12:56",
+   "platform": null,
+   "sold_out": false,
+   "planned": "12:55",
+   "deviation": 1
   },
   {
    "number": "654Х",
@@ -613,8 +593,8 @@
    "time_local": "16:23",
    "platform": null,
    "sold_out": false,
-   "planned": "16:23",
-   "deviation": null
+   "planned": "16:35",
+   "deviation": -12
   },
   {
    "number": "076Ж",
@@ -623,8 +603,18 @@
    "time_local": "16:23",
    "platform": null,
    "sold_out": false,
-   "planned": "16:23",
-   "deviation": null
+   "planned": "16:35",
+   "deviation": -12
+  },
+  {
+   "number": "058Ь",
+   "route": "ШОВОТ - ТОШКЕНТ ЖА",
+   "date": "08.12.2026",
+   "time_local": "19:23",
+   "platform": null,
+   "sold_out": false,
+   "planned": "19:37",
+   "deviation": -14
   },
   {
    "number": "056Ч",
@@ -633,8 +623,8 @@
    "time_local": "11:35",
    "platform": null,
    "sold_out": false,
-   "planned": "11:35",
-   "deviation": null
+   "planned": "12:12",
+   "deviation": -37
   },
   {
    "number": "124Ф",
@@ -653,8 +643,8 @@
    "time_local": "19:23",
    "platform": null,
    "sold_out": false,
-   "planned": "19:23",
-   "deviation": null
+   "planned": "19:37",
+   "deviation": -14
   },
   {
    "number": "126Ч",
@@ -663,8 +653,8 @@
    "time_local": "14:50",
    "platform": null,
    "sold_out": false,
-   "planned": "14:50",
-   "deviation": null
+   "planned": "15:00",
+   "deviation": -10
   },
   {
    "number": "123Ф",
@@ -673,8 +663,8 @@
    "time_local": "15:33",
    "platform": null,
    "sold_out": false,
-   "planned": "15:33",
-   "deviation": null
+   "planned": "15:40",
+   "deviation": -7
   },
   {
    "number": "125Ч",
@@ -715,8 +705,8 @@
    "time_local": "21:55",
    "platform": null,
    "sold_out": false,
-   "planned": "21:55",
-   "deviation": null
+   "planned": "22:32",
+   "deviation": -37
   },
   {
    "number": "071Ф",
@@ -725,8 +715,8 @@
    "time_local": "22:51",
    "platform": null,
    "sold_out": false,
-   "planned": "22:51",
-   "deviation": null
+   "planned": "22:55",
+   "deviation": -4
   },
   {
    "number": "054Ф",
@@ -745,8 +735,8 @@
    "time_local": "01:09",
    "platform": null,
    "sold_out": false,
-   "planned": "01:09",
-   "deviation": null
+   "planned": "01:18",
+   "deviation": -9
   },
   {
    "number": "058З",
@@ -765,8 +755,8 @@
    "time_local": "05:32",
    "platform": null,
    "sold_out": false,
-   "planned": "05:32",
-   "deviation": null
+   "planned": "05:30",
+   "deviation": 2
   },
   {
    "number": "076Ф",
@@ -775,8 +765,8 @@
    "time_local": "06:48",
    "platform": null,
    "sold_out": false,
-   "planned": "06:48",
-   "deviation": null
+   "planned": "06:32",
+   "deviation": 16
   },
   {
    "number": "125Ф",
@@ -785,8 +775,8 @@
    "time_local": "06:48",
    "platform": null,
    "sold_out": false,
-   "planned": "06:48",
-   "deviation": null
+   "planned": "06:32",
+   "deviation": 16
   },
   {
    "number": "126Ф",
@@ -795,8 +785,8 @@
    "time_local": "21:55",
    "platform": null,
    "sold_out": false,
-   "planned": "21:55",
-   "deviation": null
+   "planned": "22:32",
+   "deviation": -37
   },
   {
    "number": "076Ж",
@@ -805,8 +795,8 @@
    "time_local": "21:55",
    "platform": null,
    "sold_out": false,
-   "planned": "21:55",
-   "deviation": null
+   "planned": "22:32",
+   "deviation": -37
   },
   {
    "number": "319Щ",
@@ -825,8 +815,8 @@
    "time_local": "05:32",
    "platform": null,
    "sold_out": false,
-   "planned": "05:32",
-   "deviation": null
+   "planned": "05:30",
+   "deviation": 2
   },
   {
    "number": "072Ф",
@@ -835,8 +825,8 @@
    "time_local": "07:18",
    "platform": null,
    "sold_out": false,
-   "planned": "07:18",
-   "deviation": null
+   "planned": "07:00",
+   "deviation": 18
   },
   {
    "number": "124Ф",
@@ -875,8 +865,8 @@
    "time_local": "01:09",
    "platform": null,
    "sold_out": false,
-   "planned": "01:09",
-   "deviation": null
+   "planned": "01:18",
+   "deviation": -9
   },
   {
    "number": "125Ч",
@@ -885,8 +875,8 @@
    "time_local": "06:48",
    "platform": null,
    "sold_out": false,
-   "planned": "06:48",
-   "deviation": null
+   "planned": "06:32",
+   "deviation": 16
   },
   {
    "number": "329Ж",
@@ -905,8 +895,8 @@
    "time_local": "21:11",
    "platform": null,
    "sold_out": false,
-   "planned": "21:11",
-   "deviation": null
+   "planned": "21:39",
+   "deviation": -28
   },
   {
    "number": "359Щ",
@@ -959,8 +949,8 @@
    "time_local": "15:36",
    "platform": "1",
    "sold_out": false,
-   "planned": "15:50",
-   "deviation": -14
+   "planned": "15:37",
+   "deviation": -1
   },
   {
    "number": "129Ф",
