@@ -1,5 +1,5 @@
 {
-"ts": "2026-12-08T23:17+05:00",
+"ts": "2026-12-08T23:19+05:00",
 "window": ["2026-12-08", "2026-12-09", "2026-12-10"],
 "trips": {
 "0:129768": {"d":"2026-12-09","dep":"2026-12-09 09:00","route":"Ташкент - Кадан","carrier":"OOO\"UzAutoTransService\" (ICHKI) 1%","platform":"9","status":10,"bus":"YUTONG 51","route_id":301,"seats":51,"sold":23,"api":0},
@@ -20,7 +20,7 @@
 "0:129853": {"d":"2026-12-10","dep":"2026-12-10 20:00","route":"Ташкент - Термез","carrier":"OOO\"UzAutoTransService\" (ICHKI) 1%","platform":"8","status":10,"bus":"YUTONG 51","route_id":198,"seats":51,"sold":13,"api":0},
 "0:129858": {"d":"2026-12-10","dep":"2026-12-10 19:00","route":"Ташкент - Термез","carrier":"OOO\"UzAutoTransService\" (ICHKI) 1%","platform":"8","status":10,"bus":"YUTONG 51","route_id":198,"seats":51,"sold":7,"api":0},
 "0:129873": {"d":"2026-12-09","dep":"2026-12-09 21:30","route":"Ташкент - Шахрисабз","carrier":"\"Hakimjon Omad Rivoji\" MCHJ","platform":"10","status":10,"bus":"LUX EXPRESS ZHONG TONG 59","route_id":151,"seats":59,"sold":43,"api":0},
-"0:129874": {"d":"2026-12-10","dep":"2026-12-10 21:30","route":"Ташкент - Шахрисабз","carrier":"OOO\"UzAutoTransService\" (ICHKI) 1%","platform":"10","status":10,"bus":"YUTONG 51","route_id":151,"seats":51,"sold":37,"api":0},
+"0:129874": {"d":"2026-12-10","dep":"2026-12-10 21:30","route":"Ташкент - Шахрисабз","carrier":"OOO\"UzAutoTransService\" (ICHKI) 1%","platform":"10","status":10,"bus":"YUTONG 51","route_id":151,"seats":51,"sold":36,"api":0},
 "0:129883": {"d":"2026-12-09","dep":"2026-12-09 21:00","route":"Ташкент - Гузар","carrier":"OOO\"UzAutoTransService\" (ICHKI) 1%","platform":"9","status":10,"bus":"YUTONG 51","route_id":225,"seats":51,"sold":19,"api":0},
 "0:129884": {"d":"2026-12-10","dep":"2026-12-10 21:00","route":"Ташкент - Гузар","carrier":"OOO\"UzAutoTransService\" (ICHKI) 1%","platform":"9","status":10,"bus":"YUTONG 51","route_id":225,"seats":51,"sold":23,"api":0},
 "0:129898": {"d":"2026-12-09","dep":"2026-12-09 17:00","route":"Ташкент - Узун","carrier":"\"ZafarTransLogistik\"MChJ МО","platform":"11","status":10,"bus":"ZHONG TONG 51","route_id":150,"seats":51,"sold":39,"api":0},
