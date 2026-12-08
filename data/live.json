@@ -275,26 +275,6 @@
  ],
  "samarkand": [
   {
-   "number": "716Ф",
-   "route": "САМАРКАНД - КАРШИ",
-   "date": "08.12.2026",
-   "time_local": "12:30",
-   "platform": null,
-   "sold_out": false,
-   "planned": "11:49",
-   "deviation": 41
-  },
-  {
-   "number": "751М",
-   "route": "САМАРКАНД - ТОШКЕНТ-ШИ",
-   "date": "08.12.2026",
-   "time_local": "13:01",
-   "platform": null,
-   "sold_out": false,
-   "planned": "12:38",
-   "deviation": 23
-  },
-  {
    "number": "769Ф",
    "route": "САМАРКАНД - ТОШКЕНТ-ШИ",
    "date": "08.12.2026",
@@ -597,26 +577,6 @@
  ],
  "urgench": [
   {
-   "number": "125Ф",
-   "route": "АНДИЖОН 1 - ХИВА",
-   "date": "08.12.2026",
-   "time_local": "12:56",
-   "platform": null,
-   "sold_out": false,
-   "planned": "12:55",
-   "deviation": 1
-  },
-  {
-   "number": "076Ф",
-   "route": "ТОШКЕНТ ЖА - ХИВА",
-   "date": "08.12.2026",
-   "time_local": "12:56",
-   "platform": null,
-   "sold_out": false,
-   "planned": "12:55",
-   "deviation": 1
-  },
-  {
    "number": "752Ж",
    "route": "ТОШКЕНТ-ШИ - ХИВА",
    "date": "08.12.2026",
@@ -637,8 +597,8 @@
    "deviation": null
   },
   {
-   "number": "076Ж",
-   "route": "ХИВА - ТОШКЕНТ ЖА",
+   "number": "126Ф",
+   "route": "ХИВА - АНДИЖОН 1",
    "date": "08.12.2026",
    "time_local": "16:23",
    "platform": null,
@@ -647,8 +607,8 @@
    "deviation": -12
   },
   {
-   "number": "126Ф",
-   "route": "ХИВА - АНДИЖОН 1",
+   "number": "076Ж",
+   "route": "ХИВА - ТОШКЕНТ ЖА",
    "date": "08.12.2026",
    "time_local": "16:23",
    "platform": null,
@@ -675,6 +635,16 @@
    "sold_out": false,
    "planned": "12:12",
    "deviation": -37
+  },
+  {
+   "number": "125Ф",
+   "route": "АНДИЖОН 1 - ХИВА",
+   "date": "09.12.2026",
+   "time_local": "12:56",
+   "platform": null,
+   "sold_out": false,
+   "planned": "12:55",
+   "deviation": 1
   },
   {
    "number": "124Ф",
@@ -745,6 +715,16 @@
    "sold_out": false,
    "planned": "11:50",
    "deviation": 9
+  },
+  {
+   "number": "076Ф",
+   "route": "ТОШКЕНТ ЖА - ХИВА",
+   "date": "12.12.2026",
+   "time_local": "12:56",
+   "platform": null,
+   "sold_out": false,
+   "planned": "12:55",
+   "deviation": 1
   }
  ],
  "bukhara": [
