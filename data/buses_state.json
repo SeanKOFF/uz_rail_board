@@ -1,5 +1,5 @@
 {
-"ts": "2026-12-10T01:53+05:00",
+"ts": "2026-12-10T02:17+05:00",
 "window": ["2026-12-10", "2026-12-11", "2026-12-12"],
 "trips": {
 "0:129778": {"d":"2026-12-10","dep":"2026-12-10 09:15","route":"Ташкент - Самарканд - Джума","carrier":"\"TITAN 2020\"","platform":"11","status":10,"bus":"ZHONG TONG 59","route_id":165,"seats":59,"sold":28,"api":0},
@@ -58,7 +58,7 @@
 "0:130766": {"d":"2026-12-11","dep":"2026-12-11 15:30","route":"Ташкент - Пайарык Зармитан","carrier":"\"BEST DILNURA LOGISTICS\" MCHJ","platform":"11","status":10,"bus":"YUTONG 51","route_id":224,"seats":51,"sold":7,"api":0},
 "0:130767": {"d":"2026-12-12","dep":"2026-12-12 15:30","route":"Ташкент - Пайарык Зармитан","carrier":"\"BEST DILNURA LOGISTICS\" MCHJ","platform":"11","status":10,"bus":"YUTONG 51","route_id":224,"seats":51,"sold":4,"api":0},
 "0:130776": {"d":"2026-12-11","dep":"2026-12-11 09:15","route":"Ташкент - Самарканд - Джума","carrier":"OOO\"UzAutoTransService\" (ICHKI) 1%","platform":"12","status":10,"bus":"YUTONG 51","route_id":165,"seats":51,"sold":6,"api":0},
-"0:130780": {"d":"2026-12-12","dep":"2026-12-12 09:15","route":"Ташкент - Самарканд - Джума","carrier":"\"TITAN 2020\"","platform":"12","status":10,"bus":"YUTONG 51 T2020","route_id":165,"seats":51,"sold":5,"api":0},
+"0:130780": {"d":"2026-12-12","dep":"2026-12-12 09:15","route":"Ташкент - Самарканд - Джума","carrier":"\"TITAN 2020\"","platform":"12","status":10,"bus":"YUTONG 51 T2020","route_id":165,"seats":51,"sold":6,"api":0},
 "1:10053": {"d":"2026-12-10","dep":"2026-12-10 16:00","route":"Ташкент-Бухара","carrier":null,"platform":null,"status":null,"bus":"All Comfort Comfort Class","route_id":null,"seats":51,"sold":14,"api":1},
 "1:10054": {"d":"2026-12-11","dep":"2026-12-11 16:00","route":"Ташкент-Бухара","carrier":null,"platform":null,"status":null,"bus":"All Comfort Comfort Class","route_id":null,"seats":51,"sold":9,"api":1},
 "1:10055": {"d":"2026-12-12","dep":"2026-12-12 16:00","route":"Ташкент-Бухара","carrier":null,"platform":null,"status":null,"bus":"All Comfort Comfort Class","route_id":null,"seats":51,"sold":0,"api":1},
@@ -83,7 +83,7 @@
 "1:11075": {"d":"2026-12-10","dep":"2026-12-10 23:30","route":"Ташкент-Бухара","carrier":null,"platform":null,"status":null,"bus":"All Comfort Business Class","route_id":null,"seats":28,"sold":3,"api":1},
 "1:11076": {"d":"2026-12-11","dep":"2026-12-11 23:30","route":"Ташкент-Бухара","carrier":null,"platform":null,"status":null,"bus":"All Comfort Business Class","route_id":null,"seats":28,"sold":12,"api":1},
 "1:11077": {"d":"2026-12-12","dep":"2026-12-12 23:30","route":"Ташкент-Бухара","carrier":null,"platform":null,"status":null,"bus":"All Comfort Business Class","route_id":null,"seats":28,"sold":1,"api":1},
-"1:11135": {"d":"2026-12-10","dep":"2026-12-10 23:00","route":"Ташкент-Бухара","carrier":null,"platform":null,"status":null,"bus":"All Comfort Comfort Class","route_id":null,"seats":51,"sold":23,"api":1},
+"1:11135": {"d":"2026-12-10","dep":"2026-12-10 23:00","route":"Ташкент-Бухара","carrier":null,"platform":null,"status":null,"bus":"All Comfort Comfort Class","route_id":null,"seats":51,"sold":25,"api":1},
 "1:11136": {"d":"2026-12-11","dep":"2026-12-11 23:00","route":"Ташкент-Бухара","carrier":null,"platform":null,"status":null,"bus":"All Comfort Comfort Class","route_id":null,"seats":51,"sold":10,"api":1},
 "1:11137": {"d":"2026-12-12","dep":"2026-12-12 23:00","route":"Ташкент-Бухара","carrier":null,"platform":null,"status":null,"bus":"All Comfort Comfort Class","route_id":null,"seats":51,"sold":14,"api":1},
 "1:11195": {"d":"2026-12-10","dep":"2026-12-10 23:15","route":"Ташкент-Бухара","carrier":null,"platform":null,"status":null,"bus":"All Comfort Comfort Class","route_id":null,"seats":51,"sold":22,"api":1},
