@@ -265,16 +265,6 @@
  ],
  "samarkand": [
   {
-   "number": "769Ф",
-   "route": "САМАРКАНД - ТОШКЕНТ-ШИ",
-   "date": "09.12.2026",
-   "time_local": "16:56",
-   "platform": null,
-   "sold_out": false,
-   "planned": "17:40",
-   "deviation": -44
-  },
-  {
    "number": "359Ж",
    "route": "САМАРКАНД - ХУДЖАНД",
    "date": "09.12.2026",
@@ -547,16 +537,6 @@
  ],
  "urgench": [
   {
-   "number": "126Ф",
-   "route": "ХИВА - АНДИЖОН 1",
-   "date": "09.12.2026",
-   "time_local": "16:23",
-   "platform": null,
-   "sold_out": false,
-   "planned": "16:35",
-   "deviation": -12
-  },
-  {
    "number": "056Ж",
    "route": "ХИВА - ТОШКЕНТ ЖА",
    "date": "09.12.2026",
@@ -637,8 +617,8 @@
    "deviation": -14
   },
   {
-   "number": "125Ф",
-   "route": "АНДИЖОН 1 - ХИВА",
+   "number": "076Ф",
+   "route": "ТОШКЕНТ ЖА - ХИВА",
    "date": "12.12.2026",
    "time_local": "12:56",
    "platform": null,
@@ -647,8 +627,8 @@
    "deviation": 1
   },
   {
-   "number": "076Ф",
-   "route": "ТОШКЕНТ ЖА - ХИВА",
+   "number": "125Ф",
+   "route": "АНДИЖОН 1 - ХИВА",
    "date": "12.12.2026",
    "time_local": "12:56",
    "platform": null,
@@ -665,6 +645,16 @@
    "sold_out": false,
    "planned": null,
    "deviation": null
+  },
+  {
+   "number": "126Ф",
+   "route": "ХИВА - АНДИЖОН 1",
+   "date": "12.12.2026",
+   "time_local": "16:23",
+   "platform": null,
+   "sold_out": false,
+   "planned": "16:35",
+   "deviation": -12
   },
   {
    "number": "076Ж",
@@ -893,16 +883,6 @@
  ],
  "andijan": [
   {
-   "number": "129Ф",
-   "route": "ANDIJON - TOSHKENT",
-   "date": "09.12.2026",
-   "time_local": "16:30",
-   "platform": "1",
-   "sold_out": false,
-   "planned": "16:34",
-   "deviation": -4
-  },
-  {
    "number": "127Ф",
    "route": "ANDIJON - TOSHKENT",
    "date": "09.12.2026",
@@ -921,6 +901,16 @@
    "sold_out": false,
    "planned": "15:37",
    "deviation": -1
+  },
+  {
+   "number": "129Ф",
+   "route": "ANDIJON - TOSHKENT",
+   "date": "10.12.2026",
+   "time_local": "16:30",
+   "platform": "1",
+   "sold_out": false,
+   "planned": "16:34",
+   "deviation": -4
   }
  ]
 }
