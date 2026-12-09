@@ -265,26 +265,6 @@
  ],
  "samarkand": [
   {
-   "number": "716Ф",
-   "route": "САМАРКАНД - КАРШИ",
-   "date": "09.12.2026",
-   "time_local": "12:30",
-   "platform": null,
-   "sold_out": false,
-   "planned": "11:49",
-   "deviation": 41
-  },
-  {
-   "number": "751М",
-   "route": "САМАРКАНД - ТОШКЕНТ-ШИ",
-   "date": "09.12.2026",
-   "time_local": "13:01",
-   "platform": null,
-   "sold_out": false,
-   "planned": "12:38",
-   "deviation": 23
-  },
-  {
    "number": "769Ф",
    "route": "САМАРКАНД - ТОШКЕНТ-ШИ",
    "date": "09.12.2026",
@@ -567,16 +547,6 @@
  ],
  "urgench": [
   {
-   "number": "125Ф",
-   "route": "АНДИЖОН 1 - ХИВА",
-   "date": "09.12.2026",
-   "time_local": "12:56",
-   "platform": null,
-   "sold_out": false,
-   "planned": "12:55",
-   "deviation": 1
-  },
-  {
    "number": "752Ж",
    "route": "ТОШКЕНТ-ШИ - ХИВА",
    "date": "09.12.2026",
@@ -685,6 +655,16 @@
    "sold_out": false,
    "planned": "19:37",
    "deviation": -14
+  },
+  {
+   "number": "125Ф",
+   "route": "АНДИЖОН 1 - ХИВА",
+   "date": "12.12.2026",
+   "time_local": "12:56",
+   "platform": null,
+   "sold_out": false,
+   "planned": "12:55",
+   "deviation": 1
   },
   {
    "number": "076Ф",
