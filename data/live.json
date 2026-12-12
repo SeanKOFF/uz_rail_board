@@ -215,26 +215,6 @@
  ],
  "samarkand": [
   {
-   "number": "130Ф",
-   "route": "САМАРКАНД - АНДИЖОН 1",
-   "date": "13.12.2026",
-   "time_local": "02:40",
-   "platform": null,
-   "sold_out": false,
-   "planned": "02:40",
-   "deviation": null
-  },
-  {
-   "number": "072Ф",
-   "route": "САМАРКАНД - ОЛОТ",
-   "date": "13.12.2026",
-   "time_local": "03:00",
-   "platform": null,
-   "sold_out": false,
-   "planned": "02:58",
-   "deviation": 2
-  },
-  {
    "number": "056Ж",
    "route": "САМАРКАНД - ТОШКЕНТ ЖА",
    "date": "13.12.2026",
