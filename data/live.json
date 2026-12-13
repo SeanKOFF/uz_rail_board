@@ -277,16 +277,6 @@
  ],
  "urgench": [
   {
-   "number": "056Ч",
-   "route": "ТОШКЕНТ ЖА - ХИВА",
-   "date": "13.12.2026",
-   "time_local": "11:35",
-   "platform": null,
-   "sold_out": false,
-   "planned": "12:12",
-   "deviation": -37
-  },
-  {
    "number": "076Ф",
    "route": "ТОШКЕНТ ЖА - ХИВА",
    "date": "13.12.2026",
