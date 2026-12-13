@@ -1,5 +1,5 @@
 {
-"ts": "2026-12-14T02:17+05:00",
+"ts": "2026-12-14T02:29+05:00",
 "window": ["2026-12-14", "2026-12-15", "2026-12-16"],
 "trips": {
 "0:129968": {"d":"2026-12-15","dep":"2026-12-15 14:45","route":"Ташкент - Самарканд - Джума","carrier":"OOO\"UzAutoTransService\" (ICHKI) 1%","platform":"11","status":10,"bus":"YUTONG 51","route_id":165,"seats":51,"sold":3,"api":0},
@@ -31,7 +31,7 @@
 "0:130588": {"d":"2026-12-16","dep":"2026-12-16 19:00","route":"Ташкент - Термез","carrier":"OOO\"UzAutoTransService\" (ICHKI) 1%","platform":"9","status":10,"bus":"YUTONG 51","route_id":198,"seats":51,"sold":9,"api":0},
 "0:130592": {"d":"2026-12-14","dep":"2026-12-14 20:00","route":"Ташкент - Термез","carrier":"OOO\"UzAutoTransService\" (ICHKI) 1%","platform":"9","status":10,"bus":"YUTONG 51","route_id":198,"seats":51,"sold":22,"api":0},
 "0:130593": {"d":"2026-12-15","dep":"2026-12-15 20:00","route":"Ташкент - Термез","carrier":"OOO\"UzAutoTransService\" (ICHKI) 1%","platform":"9","status":10,"bus":"YUTONG 51","route_id":198,"seats":51,"sold":31,"api":0},
-"0:130594": {"d":"2026-12-16","dep":"2026-12-16 20:00","route":"Ташкент - Термез","carrier":"OOO\"UzAutoTransService\" (ICHKI) 1%","platform":"9","status":10,"bus":"YUTONG 51","route_id":198,"seats":51,"sold":19,"api":0},
+"0:130594": {"d":"2026-12-16","dep":"2026-12-16 20:00","route":"Ташкент - Термез","carrier":"OOO\"UzAutoTransService\" (ICHKI) 1%","platform":"9","status":10,"bus":"YUTONG 51","route_id":198,"seats":51,"sold":20,"api":0},
 "0:130631": {"d":"2026-12-15","dep":"2026-12-15 09:00","route":"Ташкент - Кадан","carrier":"OOO\"UzAutoTransService\" (ICHKI) 1%","platform":"9","status":10,"bus":"YUTONG 51","route_id":301,"seats":51,"sold":4,"api":0},
 "0:130635": {"d":"2026-12-15","dep":"2026-12-15 16:00","route":"Ташкент - Кадан","carrier":"OOO\"UzAutoTransService\" (ICHKI) 1%","platform":"9","status":10,"bus":"YUTONG 51","route_id":301,"seats":51,"sold":6,"api":0},
 "0:130639": {"d":"2026-12-15","dep":"2026-12-15 21:30","route":"Ташкент - Кадан","carrier":"OOO\"UzAutoTransService\" (ICHKI) 1%","platform":"11","status":10,"bus":"YUTONG 51","route_id":301,"seats":51,"sold":2,"api":0},
