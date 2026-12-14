@@ -127,7 +127,7 @@
    "time_local": "06:10",
    "platform": "1",
    "sold_out": false,
-   "planned": "06:10",
+   "planned": null,
    "deviation": null
   },
   {
@@ -198,7 +198,7 @@
    "date": "15.12.2026",
    "time_local": "22:42",
    "platform": null,
-   "sold_out": false,
+   "sold_out": true,
    "planned": "22:42",
    "deviation": null
   },
@@ -209,8 +209,8 @@
    "time_local": "23:15",
    "platform": null,
    "sold_out": false,
-   "planned": "23:43",
-   "deviation": -28
+   "planned": "23:15",
+   "deviation": null
   },
   {
    "number": "126Ф",
@@ -235,24 +235,14 @@
  ],
  "samarkand": [
   {
-   "number": "058З",
-   "route": "САМАРКАНД - ШОВОТ",
-   "date": "15.12.2026",
-   "time_local": "01:58",
-   "platform": null,
-   "sold_out": false,
-   "planned": "01:58",
-   "deviation": null
-  },
-  {
    "number": "129Ф",
    "route": "САМАРКАНД - ТЕРМИЗ",
    "date": "15.12.2026",
    "time_local": "03:20",
    "platform": null,
    "sold_out": false,
-   "planned": "03:48",
-   "deviation": -28
+   "planned": "03:20",
+   "deviation": null
   },
   {
    "number": "764Ф",
@@ -545,8 +535,8 @@
    "time_local": "22:32",
    "platform": null,
    "sold_out": false,
-   "planned": "21:55",
-   "deviation": 37
+   "planned": "22:32",
+   "deviation": null
   },
   {
    "number": "126Ч",
@@ -619,8 +609,8 @@
    "time_local": "16:30",
    "platform": "1",
    "sold_out": false,
-   "planned": "16:34",
-   "deviation": -4
+   "planned": "16:23",
+   "deviation": 7
   },
   {
    "number": "127Ф",
@@ -629,8 +619,8 @@
    "time_local": "17:20",
    "platform": "1",
    "sold_out": false,
-   "planned": "17:45",
-   "deviation": -25
+   "planned": "16:24",
+   "deviation": 56
   }
  ]
 }
