@@ -2,87 +2,6 @@
  {
   "at": "2026-12-11 04:07",
   "station": "samarkand",
-  "number": "751М",
-  "date": "11.12.2026",
-  "planned": "12:38",
-  "actual": "13:01",
-  "deviation": 23
- },
- {
-  "at": "2026-12-11 04:07",
-  "station": "samarkand",
-  "number": "769Ф",
-  "date": "11.12.2026",
-  "planned": "17:40",
-  "actual": "16:56",
-  "deviation": -44
- },
- {
-  "at": "2026-12-11 04:07",
-  "station": "samarkand",
-  "number": "054Ф",
-  "date": "11.12.2026",
-  "planned": "20:30",
-  "actual": "20:36",
-  "deviation": 6
- },
- {
-  "at": "2026-12-11 04:07",
-  "station": "samarkand",
-  "number": "056Ч",
-  "date": "12.12.2026",
-  "planned": "01:58",
-  "actual": "02:02",
-  "deviation": 4
- },
- {
-  "at": "2026-12-11 04:07",
-  "station": "samarkand",
-  "number": "071Ф",
-  "date": "12.12.2026",
-  "planned": "02:29",
-  "actual": "02:45",
-  "deviation": 16
- },
- {
-  "at": "2026-12-11 04:07",
-  "station": "samarkand",
-  "number": "076Ф",
-  "date": "12.12.2026",
-  "planned": "02:58",
-  "actual": "03:00",
-  "deviation": 2
- },
- {
-  "at": "2026-12-11 04:07",
-  "station": "samarkand",
-  "number": "125Ф",
-  "date": "12.12.2026",
-  "planned": "02:58",
-  "actual": "03:00",
-  "deviation": 2
- },
- {
-  "at": "2026-12-11 04:07",
-  "station": "samarkand",
-  "number": "058Ь",
-  "date": "12.12.2026",
-  "planned": "04:12",
-  "actual": "04:10",
-  "deviation": -2
- },
- {
-  "at": "2026-12-11 04:07",
-  "station": "samarkand",
-  "number": "076Ж",
-  "date": "13.12.2026",
-  "planned": "02:00",
-  "actual": "01:30",
-  "deviation": -30
- },
- {
-  "at": "2026-12-11 04:07",
-  "station": "samarkand",
   "number": "126Ф",
   "date": "13.12.2026",
   "planned": "02:00",
@@ -17998,5 +17917,86 @@
   "planned": "15:37",
   "actual": "15:36",
   "deviation": -1
+ },
+ {
+  "at": "2026-12-14 12:07",
+  "station": "tashkent-central",
+  "number": "734Ф",
+  "date": "14.12.2026",
+  "planned": "17:55",
+  "actual": "17:50",
+  "deviation": -5
+ },
+ {
+  "at": "2026-12-14 12:07",
+  "station": "tashkent-south",
+  "number": "125Ч",
+  "date": "14.12.2026",
+  "planned": "22:42",
+  "actual": "22:35",
+  "deviation": -7
+ },
+ {
+  "at": "2026-12-14 12:07",
+  "station": "tashkent-south",
+  "number": "129Ф",
+  "date": "14.12.2026",
+  "planned": "23:43",
+  "actual": "23:15",
+  "deviation": -28
+ },
+ {
+  "at": "2026-12-14 12:07",
+  "station": "samarkand",
+  "number": "129Ф",
+  "date": "15.12.2026",
+  "planned": "03:48",
+  "actual": "03:20",
+  "deviation": -28
+ },
+ {
+  "at": "2026-12-14 12:07",
+  "station": "bukhara",
+  "number": "128Ф",
+  "date": "14.12.2026",
+  "planned": "21:55",
+  "actual": "22:32",
+  "deviation": 37
+ },
+ {
+  "at": "2026-12-14 12:07",
+  "station": "bukhara",
+  "number": "056Ч",
+  "date": "15.12.2026",
+  "planned": "05:30",
+  "actual": "05:32",
+  "deviation": 2
+ },
+ {
+  "at": "2026-12-14 12:07",
+  "station": "andijan",
+  "number": "127Ф",
+  "date": "14.12.2026",
+  "planned": "17:45",
+  "actual": "17:20",
+  "deviation": -25
+ },
+ {
+  "at": "2026-12-14 12:07",
+  "station": "andijan",
+  "number": "125Ч",
+  "date": "15.12.2026",
+  "planned": "15:37",
+  "actual": "15:36",
+  "deviation": -1
+ },
+ {
+  "at": "2026-12-14 12:07",
+  "station": "andijan",
+  "number": "129Ф",
+  "date": "15.12.2026",
+  "planned": "16:34",
+  "actual": "16:30",
+  "deviation": -4
  }
 ]
