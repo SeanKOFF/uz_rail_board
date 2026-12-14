@@ -1,16 +1,6 @@
 {
  "tashkent-central": [
   {
-   "number": "772Ф",
-   "route": "TАШКЕНТ - САМАРКАНД-БУХАРА",
-   "date": "14.12.2026",
-   "time_local": "19:48",
-   "platform": "1",
-   "sold_out": false,
-   "planned": "19:48",
-   "deviation": null
-  },
-  {
    "number": "712Ф",
    "route": "ТАШКЕНТ -САМАРКАНД-КАРШИ -БУХАРА",
    "date": "14.12.2026",
@@ -118,6 +108,16 @@
    "platform": "1",
    "sold_out": false,
    "planned": "14:48",
+   "deviation": null
+  },
+  {
+   "number": "772Ф",
+   "route": "TАШКЕНТ - САМАРКАНД-БУХАРА",
+   "date": "15.12.2026",
+   "time_local": "19:48",
+   "platform": null,
+   "sold_out": false,
+   "planned": "19:48",
    "deviation": null
   },
   {
@@ -367,16 +367,6 @@
  ],
  "urgench": [
   {
-   "number": "058Ь",
-   "route": "ШОВОТ - ТОШКЕНТ ЖА",
-   "date": "14.12.2026",
-   "time_local": "19:37",
-   "platform": null,
-   "sold_out": false,
-   "planned": "19:37",
-   "deviation": null
-  },
-  {
    "number": "058З",
    "route": "ТОШКЕНТ ЖА - ШОВОТ",
    "date": "15.12.2026",
@@ -394,6 +384,16 @@
    "platform": null,
    "sold_out": false,
    "planned": "16:35",
+   "deviation": null
+  },
+  {
+   "number": "058Ь",
+   "route": "ШОВОТ - ТОШКЕНТ ЖА",
+   "date": "15.12.2026",
+   "time_local": "19:37",
+   "platform": null,
+   "sold_out": false,
+   "planned": "19:37",
    "deviation": null
   },
   {
