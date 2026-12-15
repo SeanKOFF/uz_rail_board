@@ -487,16 +487,6 @@
  ],
  "urgench": [
   {
-   "number": "125Ф",
-   "route": "АНДИЖОН 1 - ХИВА",
-   "date": "15.12.2026",
-   "time_local": "12:55",
-   "platform": null,
-   "sold_out": false,
-   "planned": "12:55",
-   "deviation": null
-  },
-  {
    "number": "126Ф",
    "route": "ХИВА - АНДИЖОН 1",
    "date": "15.12.2026",
@@ -514,6 +504,16 @@
    "platform": null,
    "sold_out": false,
    "planned": "19:37",
+   "deviation": null
+  },
+  {
+   "number": "125Ф",
+   "route": "АНДИЖОН 1 - ХИВА",
+   "date": "16.12.2026",
+   "time_local": "12:55",
+   "platform": null,
+   "sold_out": false,
+   "planned": "12:55",
    "deviation": null
   },
   {
@@ -736,6 +736,18 @@
    "platform": null,
    "sold_out": true,
    "planned": null,
+   "deviation": null
+  }
+ ],
+ "qarshi": [
+  {
+   "number": "763Ф",
+   "route": "КАРШИ - ТОШКЕНТ-ШИ",
+   "date": "15.12.2026",
+   "time_local": "17:29",
+   "platform": null,
+   "sold_out": true,
+   "planned": "17:29",
    "deviation": null
   }
  ],
