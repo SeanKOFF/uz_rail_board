@@ -280,7 +280,7 @@
    "date": "17.12.2026",
    "time_local": "01:58",
    "platform": null,
-   "sold_out": false,
+   "sold_out": true,
    "planned": "01:58",
    "deviation": null
   },
@@ -629,16 +629,6 @@
  ],
  "bukhara": [
   {
-   "number": "071Ф",
-   "route": "БУХАРА -ТОШКЕНТ ЖА",
-   "date": "16.12.2026",
-   "time_local": "22:55",
-   "platform": null,
-   "sold_out": false,
-   "planned": "22:55",
-   "deviation": null
-  },
-  {
    "number": "056Ж",
    "route": "БУХАРА -ТОШКЕНТ ЖА",
    "date": "17.12.2026",
@@ -726,6 +716,16 @@
    "platform": null,
    "sold_out": false,
    "planned": "15:38",
+   "deviation": null
+  },
+  {
+   "number": "071Ф",
+   "route": "БУХАРА -ТОШКЕНТ ЖА",
+   "date": "18.12.2026",
+   "time_local": "22:55",
+   "platform": null,
+   "sold_out": false,
+   "planned": "22:55",
    "deviation": null
   },
   {
