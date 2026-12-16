@@ -275,16 +275,6 @@
  ],
  "samarkand": [
   {
-   "number": "359Ж",
-   "route": "САМАРКАНД - ХУДЖАНД",
-   "date": "16.12.2026",
-   "time_local": "18:03",
-   "platform": null,
-   "sold_out": false,
-   "planned": null,
-   "deviation": null
-  },
-  {
    "number": "763Ф",
    "route": "САМАРКАНД - ТОШКЕНТ-ШИ",
    "date": "16.12.2026",
@@ -813,7 +803,7 @@
   {
    "number": "763Ф",
    "route": "КАРШИ - ТОШКЕНТ-ШИ",
-   "date": "16.12.2026",
+   "date": "17.12.2026",
    "time_local": "17:29",
    "platform": null,
    "sold_out": true,
@@ -822,16 +812,6 @@
   }
  ],
  "andijan": [
-  {
-   "number": "127Ф",
-   "route": "ANDIJON - TOSHKENT",
-   "date": "16.12.2026",
-   "time_local": "17:20",
-   "platform": "1",
-   "sold_out": false,
-   "planned": "16:24",
-   "deviation": 56
-  },
   {
    "number": "125Ч",
    "route": "ANDIJON - TOSHKENT",
@@ -851,6 +831,16 @@
    "sold_out": false,
    "planned": "16:23",
    "deviation": 7
+  },
+  {
+   "number": "127Ф",
+   "route": "ANDIJON - TOSHKENT",
+   "date": "17.12.2026",
+   "time_local": "17:20",
+   "platform": "1",
+   "sold_out": false,
+   "planned": "16:24",
+   "deviation": 56
   }
  ]
 }
