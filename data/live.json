@@ -629,16 +629,6 @@
  ],
  "bukhara": [
   {
-   "number": "056Ч",
-   "route": "БУХАРА -ХИВА",
-   "date": "16.12.2026",
-   "time_local": "05:30",
-   "platform": null,
-   "sold_out": false,
-   "planned": "05:30",
-   "deviation": null
-  },
-  {
    "number": "125Ф",
    "route": "БУХАРА -ХИВА",
    "date": "16.12.2026",
@@ -716,6 +706,16 @@
    "platform": null,
    "sold_out": false,
    "planned": "01:18",
+   "deviation": null
+  },
+  {
+   "number": "056Ч",
+   "route": "БУХАРА -ХИВА",
+   "date": "17.12.2026",
+   "time_local": "05:30",
+   "platform": null,
+   "sold_out": false,
+   "planned": "05:30",
    "deviation": null
   },
   {
