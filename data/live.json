@@ -163,26 +163,6 @@
  ],
  "tashkent-south": [
   {
-   "number": "127Ф",
-   "route": "ТАШКЕНТ ЮЖ -КУНГИРОТ",
-   "date": "16.12.2026",
-   "time_local": "23:15",
-   "platform": null,
-   "sold_out": false,
-   "planned": "23:15",
-   "deviation": null
-  },
-  {
-   "number": "129Ф",
-   "route": "ТАШКЕНТ ЮЖ -ТЕРМИЗ",
-   "date": "16.12.2026",
-   "time_local": "23:15",
-   "platform": null,
-   "sold_out": false,
-   "planned": "23:15",
-   "deviation": null
-  },
-  {
    "number": "126Ф",
    "route": "ТАШКЕНТ ЮЖ -АНДИЖОН 1",
    "date": "17.12.2026",
@@ -271,6 +251,26 @@
    "sold_out": true,
    "planned": "22:42",
    "deviation": null
+  },
+  {
+   "number": "129Ф",
+   "route": "ТАШКЕНТ ЮЖ -ТЕРМИЗ",
+   "date": "18.12.2026",
+   "time_local": "23:15",
+   "platform": null,
+   "sold_out": false,
+   "planned": "23:15",
+   "deviation": null
+  },
+  {
+   "number": "127Ф",
+   "route": "ТАШКЕНТ ЮЖ -КУНГИРОТ",
+   "date": "19.12.2026",
+   "time_local": "23:15",
+   "platform": null,
+   "sold_out": false,
+   "planned": "23:15",
+   "deviation": null
   }
  ],
  "samarkand": [
@@ -280,7 +280,7 @@
    "date": "17.12.2026",
    "time_local": "01:58",
    "platform": null,
-   "sold_out": true,
+   "sold_out": false,
    "planned": "01:58",
    "deviation": null
   },
