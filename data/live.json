@@ -1,16 +1,6 @@
 {
  "tashkent-central": [
   {
-   "number": "732З",
-   "route": "ТОШКЕНТ СЕВЕРНЫЙ - АНДИЖАН",
-   "date": "16.12.2026",
-   "time_local": "18:40",
-   "platform": "3",
-   "sold_out": false,
-   "planned": "18:40",
-   "deviation": null
-  },
-  {
    "number": "772Ф",
    "route": "TАШКЕНТ - САМАРКАНД-БУХАРА",
    "date": "16.12.2026",
@@ -55,7 +45,7 @@
    "route": "ТАШКЕНТ - КОКАНД-АНДИЖАН",
    "date": "17.12.2026",
    "time_local": "07:10",
-   "platform": null,
+   "platform": "2",
    "sold_out": false,
    "planned": "07:10",
    "deviation": null
@@ -118,6 +108,16 @@
    "platform": null,
    "sold_out": false,
    "planned": "14:41",
+   "deviation": null
+  },
+  {
+   "number": "732З",
+   "route": "ТОШКЕНТ СЕВЕРНЫЙ - АНДИЖАН",
+   "date": "17.12.2026",
+   "time_local": "18:40",
+   "platform": null,
+   "sold_out": false,
+   "planned": "18:40",
    "deviation": null
   },
   {
@@ -275,16 +275,6 @@
  ],
  "samarkand": [
   {
-   "number": "763Ф",
-   "route": "САМАРКАНД - ТОШКЕНТ-ШИ",
-   "date": "16.12.2026",
-   "time_local": "18:49",
-   "platform": null,
-   "sold_out": false,
-   "planned": "18:49",
-   "deviation": null
-  },
-  {
    "number": "056Ч",
    "route": "САМАРКАНД - ХИВА",
    "date": "17.12.2026",
@@ -375,6 +365,16 @@
    "deviation": null
   },
   {
+   "number": "763Ф",
+   "route": "САМАРКАНД - ТОШКЕНТ-ШИ",
+   "date": "17.12.2026",
+   "time_local": "18:49",
+   "platform": null,
+   "sold_out": false,
+   "planned": "18:49",
+   "deviation": null
+  },
+  {
    "number": "058З",
    "route": "САМАРКАНД - ШОВОТ",
    "date": "18.12.2026",
@@ -385,7 +385,7 @@
    "deviation": null
   },
   {
-   "number": "128Ф",
+   "number": "126Ч",
    "route": "САМАРКАНД - АНДИЖОН 1",
    "date": "18.12.2026",
    "time_local": "02:00",
@@ -395,7 +395,7 @@
    "deviation": null
   },
   {
-   "number": "126Ч",
+   "number": "128Ф",
    "route": "САМАРКАНД - АНДИЖОН 1",
    "date": "18.12.2026",
    "time_local": "02:00",
@@ -502,6 +502,16 @@
    "platform": null,
    "sold_out": false,
    "planned": "19:53",
+   "deviation": null
+  },
+  {
+   "number": "359Ж",
+   "route": "САМАРКАНД - ХУДЖАНД",
+   "date": "23.12.2026",
+   "time_local": "18:03",
+   "platform": null,
+   "sold_out": true,
+   "planned": null,
    "deviation": null
   }
  ],
@@ -744,7 +754,7 @@
    "date": "19.12.2026",
    "time_local": "06:32",
    "platform": null,
-   "sold_out": false,
+   "sold_out": true,
    "planned": "06:32",
    "deviation": null
   },
