@@ -87,13 +87,69 @@ def station_codes():
 # ---------------------------------------------------------------- сеть
 
 class Blocked(Exception):
+    needs_session = False   # 403 без Retry-After и riskCode: источник просит новую сессию, это не бан
     detail = ""        # Retry-After и начало тела ответа 403/429 — для лога; текст ошибки не меняем (его разбирает замер)
 
 
 NOTES = []   # необычные ответы — печатаются в лог прогона, чтобы разобрать на данных
 
 
+# ------------------------------------------------ сессия источника
+# С 16.12.2026 запрос без cookie __Host-tass-flow получает 403 «Please reload the page and start
+# over» (Retry-After нет). Cookie выдаёт GET /api/v1/line-runner, живёт 1920 с, окно скользящее,
+# значение меняется с каждым ответом - поэтому один jar на процесс.
+from http.cookiejar import CookieJar
+
+SESSION_BASE = "https://eticket.uzrailpass.uz"
+SESSION_COOKIE = "__Host-tass-flow"
+_JAR = CookieJar()
+_OPENER = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(_JAR))
+
+
+def _session_alive():
+    return any(c.name == SESSION_COOKIE and not c.is_expired() for c in _JAR)
+
+
+def _bootstrap():
+    """Получить сессию заново: /ru/home, затем /api/v1/line-runner (он и выдаёт cookie)."""
+    _JAR.clear()
+    for path, extra in (("/ru/home", {}),
+                        ("/api/v1/line-runner", {"Accept": "application/json",
+                                                 "X-Custom-Language": "ru",
+                                                 "device-type": "BROWSER"})):
+        headers = {"User-Agent": UA, "Accept-Language": "ru"}
+        headers.update(extra)
+        try:
+            with _OPENER.open(urllib.request.Request(SESSION_BASE + path, headers=headers),
+                              timeout=TIMEOUT) as r:
+                r.read()
+        except Exception as e:
+            print(f"  сессия источника: {path} не ответил ({repr(e)[:100]})", flush=True)
+    print("  сессия источника: " + ("получена" if _session_alive() else "НЕ получена"), flush=True)
+
+
 def fetch(dep, arv, date):
+    """-> (HTTP-код, список поездов | None, ошибка | None).
+
+    Обёртка с сессией источника: нет живой cookie - получаем; 403 без Retry-After и без
+    riskCode (просьба обновить страницу) - один раз получаем сессию заново и повторяем.
+    Баном остаётся 403 после свежей сессии и любой 403/429 с Retry-After или riskCode."""
+    if not _session_alive():
+        _bootstrap()
+    try:
+        return _fetch_raw(dep, arv, date)
+    except Blocked as b:
+        if not b.needs_session:
+            raise
+        _bootstrap()
+        try:
+            return _fetch_raw(dep, arv, date)
+        except Blocked as b2:
+            b2.detail = "после новой сессии; " + b2.detail
+            raise
+
+
+def _fetch_raw(dep, arv, date):
     """-> (HTTP-код, список поездов | None, ошибка | None)"""
     body = json.dumps({
         "directions": {"forward": {"date": date, "depStationCode": dep, "arvStationCode": arv}},
@@ -106,13 +162,16 @@ def fetch(dep, arv, date):
         "Accept-Language": "ru",      # без него 400 «Required header 'Accept-Language'»
     })
     try:
-        with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+        with _OPENER.open(req, timeout=TIMEOUT) as r:
             raw, code = r.read(), r.status
     except urllib.error.HTTPError as e:
         if e.code in (403, 429):
             b = Blocked(f"HTTP {e.code}")
             try:
-                b.detail = f"Retry-After={e.headers.get('Retry-After')}, тело: " + e.read()[:150].decode("utf-8", "replace")
+                txt = e.read().decode("utf-8", "replace")
+                ra = e.headers.get("Retry-After")
+                b.detail = f"Retry-After={ra}, тело: " + txt[:150]
+                b.needs_session = e.code == 403 and ra is None and "riskCode" not in txt
             except Exception:
                 pass
             raise b
