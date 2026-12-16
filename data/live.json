@@ -1,16 +1,6 @@
 {
  "tashkent-central": [
   {
-   "number": "001Ф",
-   "route": "ТАШКЕНТ -АЛМАТЫ",
-   "date": "16.12.2026",
-   "time_local": "14:41",
-   "platform": null,
-   "sold_out": false,
-   "planned": "14:41",
-   "deviation": null
-  },
-  {
    "number": "732З",
    "route": "ТОШКЕНТ СЕВЕРНЫЙ - АНДИЖАН",
    "date": "16.12.2026",
@@ -118,6 +108,16 @@
    "platform": null,
    "sold_out": false,
    "planned": "08:45",
+   "deviation": null
+  },
+  {
+   "number": "001Ф",
+   "route": "ТАШКЕНТ -АЛМАТЫ",
+   "date": "17.12.2026",
+   "time_local": "14:41",
+   "platform": null,
+   "sold_out": false,
+   "planned": "14:41",
    "deviation": null
   },
   {
@@ -300,7 +300,7 @@
    "date": "17.12.2026",
    "time_local": "01:58",
    "platform": null,
-   "sold_out": false,
+   "sold_out": true,
    "planned": "01:58",
    "deviation": null
   },
@@ -628,16 +628,6 @@
   }
  ],
  "bukhara": [
-  {
-   "number": "359Ж",
-   "route": "БУХАРА -ХУДЖАНД",
-   "date": "16.12.2026",
-   "time_local": "15:03",
-   "platform": null,
-   "sold_out": false,
-   "planned": null,
-   "deviation": null
-  },
   {
    "number": "126Ф",
    "route": "БУХАРА -АНДИЖОН 1",
