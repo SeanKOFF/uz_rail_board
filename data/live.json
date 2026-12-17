@@ -1,16 +1,6 @@
 {
  "tashkent-central": [
   {
-   "number": "732З",
-   "route": "ТОШКЕНТ СЕВЕРНЫЙ - АНДИЖАН",
-   "date": "17.12.2026",
-   "time_local": "18:40",
-   "platform": "3",
-   "sold_out": false,
-   "planned": "18:40",
-   "deviation": null
-  },
-  {
    "number": "772Ф",
    "route": "TАШКЕНТ - САМАРКАНД-БУХАРА",
    "date": "17.12.2026",
@@ -138,6 +128,16 @@
    "platform": null,
    "sold_out": false,
    "planned": "14:41",
+   "deviation": null
+  },
+  {
+   "number": "732З",
+   "route": "ТОШКЕНТ СЕВЕРНЫЙ - АНДИЖАН",
+   "date": "18.12.2026",
+   "time_local": "18:40",
+   "platform": null,
+   "sold_out": false,
+   "planned": "18:40",
    "deviation": null
   },
   {
@@ -285,16 +285,6 @@
  ],
  "samarkand": [
   {
-   "number": "763Ф",
-   "route": "САМАРКАНД - ТОШКЕНТ-ШИ",
-   "date": "17.12.2026",
-   "time_local": "18:49",
-   "platform": null,
-   "sold_out": false,
-   "planned": "18:49",
-   "deviation": null
-  },
-  {
    "number": "150Ф",
    "route": "САМАРКАНД - АСТРАХАНЬ1",
    "date": "17.12.2026",
@@ -315,7 +305,7 @@
    "deviation": null
   },
   {
-   "number": "126Ч",
+   "number": "128Ф",
    "route": "САМАРКАНД - АНДИЖОН 1",
    "date": "18.12.2026",
    "time_local": "02:00",
@@ -325,7 +315,7 @@
    "deviation": null
   },
   {
-   "number": "128Ф",
+   "number": "126Ч",
    "route": "САМАРКАНД - АНДИЖОН 1",
    "date": "18.12.2026",
    "time_local": "02:00",
@@ -395,12 +385,22 @@
    "deviation": null
   },
   {
+   "number": "763Ф",
+   "route": "САМАРКАНД - ТОШКЕНТ-ШИ",
+   "date": "18.12.2026",
+   "time_local": "18:49",
+   "platform": null,
+   "sold_out": false,
+   "planned": "18:49",
+   "deviation": null
+  },
+  {
    "number": "056Ч",
    "route": "САМАРКАНД - ХИВА",
    "date": "19.12.2026",
    "time_local": "01:58",
    "platform": null,
-   "sold_out": false,
+   "sold_out": true,
    "planned": "01:58",
    "deviation": null
   },
@@ -445,8 +445,8 @@
    "deviation": null
   },
   {
-   "number": "076Ж",
-   "route": "САМАРКАНД - ТОШКЕНТ ЖА",
+   "number": "126Ф",
+   "route": "САМАРКАНД - АНДИЖОН 1",
    "date": "20.12.2026",
    "time_local": "02:00",
    "platform": null,
@@ -455,8 +455,8 @@
    "deviation": null
   },
   {
-   "number": "126Ф",
-   "route": "САМАРКАНД - АНДИЖОН 1",
+   "number": "076Ж",
+   "route": "САМАРКАНД - ТОШКЕНТ ЖА",
    "date": "20.12.2026",
    "time_local": "02:00",
    "platform": null,
@@ -794,7 +794,7 @@
    "date": "19.12.2026",
    "time_local": "05:30",
    "platform": null,
-   "sold_out": false,
+   "sold_out": true,
    "planned": "05:30",
    "deviation": null
   },
