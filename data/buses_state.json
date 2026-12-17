@@ -1,10 +1,10 @@
 {
-"ts": "2026-12-17T05:01+05:00",
+"ts": "2026-12-17T05:17+05:00",
 "window": ["2026-12-17", "2026-12-18", "2026-12-19"],
 "trips": {
-"0:129969": {"d":"2026-12-17","dep":"2026-12-17 14:45","route":"Ташкент - Самарканд - Джума","carrier":"OOO\"UzAutoTransService\" (ICHKI) 1%","platform":"11","status":10,"bus":"YUTONG 51","route_id":165,"seats":51,"sold":20,"api":0},
+"0:129969": {"d":"2026-12-17","dep":"2026-12-17 14:45","route":"Ташкент - Самарканд - Джума","carrier":"OOO\"UzAutoTransService\" (ICHKI) 1%","platform":"11","status":10,"bus":"YUTONG 51","route_id":165,"seats":51,"sold":22,"api":0},
 "0:129970": {"d":"2026-12-19","dep":"2026-12-19 14:45","route":"Ташкент - Самарканд - Джума","carrier":"OOO\"UzAutoTransService\" (ICHKI) 1%","platform":"11","status":10,"bus":"YUTONG 51","route_id":165,"seats":51,"sold":21,"api":0},
-"0:129985": {"d":"2026-12-18","dep":"2026-12-18 14:45","route":"Ташкент - Самарканд - Джума","carrier":"\"TITAN 2020\"","platform":"11","status":10,"bus":"YUTONG 51 T2020","route_id":165,"seats":51,"sold":51,"api":0},
+"0:129985": {"d":"2026-12-18","dep":"2026-12-18 14:45","route":"Ташкент - Самарканд - Джума","carrier":"\"TITAN 2020\"","platform":"11","status":10,"bus":"YUTONG 51 T2020","route_id":165,"seats":51,"sold":50,"api":0},
 "0:130431": {"d":"2026-12-18","dep":"2026-12-18 20:30","route":"Ташкент - Карши","carrier":"OOO\"UzAutoTransService\" (ICHKI) 1%","platform":"10","status":10,"bus":"YUTONG 51","route_id":144,"seats":51,"sold":51,"api":0},
 "0:130459": {"d":"2026-12-17","dep":"2026-12-17 21:30","route":"Ташкент - Шахрисабз","carrier":"\"Hakimjon Omad Rivoji\" MCHJ","platform":"11","status":10,"bus":"LUX EXPRESS ZHONG TONG 59","route_id":227,"seats":59,"sold":59,"api":0},
 "0:130460": {"d":"2026-12-19","dep":"2026-12-19 21:30","route":"Ташкент - Шахрисабз","carrier":"\"Hakimjon Omad Rivoji\" MCHJ","platform":"11","status":10,"bus":"LUX EXPRESS ZHONG TONG 59","route_id":227,"seats":59,"sold":59,"api":0},
@@ -36,7 +36,7 @@
 "0:130773": {"d":"2026-12-18","dep":"2026-12-18 15:30","route":"Ташкент - Пайарык Зармитан","carrier":"\"BEST DILNURA LOGISTICS\" MCHJ","platform":"11","status":10,"bus":"YUTONG 51","route_id":224,"seats":51,"sold":51,"api":0},
 "0:130774": {"d":"2026-12-19","dep":"2026-12-19 15:30","route":"Ташкент - Пайарык Зармитан","carrier":"\"BEST DILNURA LOGISTICS\" MCHJ","platform":"11","status":10,"bus":"YUTONG 51","route_id":224,"seats":51,"sold":51,"api":0},
 "0:130779": {"d":"2026-12-17","dep":"2026-12-17 09:15","route":"Ташкент - Самарканд - Джума","carrier":"OOO\"UzAutoTransService\" (ICHKI) 1%","platform":"12","status":10,"bus":"YUTONG 51","route_id":165,"seats":51,"sold":37,"api":0},
-"0:130783": {"d":"2026-12-18","dep":"2026-12-18 09:15","route":"Ташкент - Самарканд - Джума","carrier":"\"TITAN 2020\"","platform":"12","status":10,"bus":"YUTONG 51 T2020","route_id":165,"seats":51,"sold":45,"api":0},
+"0:130783": {"d":"2026-12-18","dep":"2026-12-18 09:15","route":"Ташкент - Самарканд - Джума","carrier":"\"TITAN 2020\"","platform":"12","status":10,"bus":"YUTONG 51 T2020","route_id":165,"seats":51,"sold":42,"api":0},
 "0:130857": {"d":"2026-12-17","dep":"2026-12-17 17:30","route":"Ташкент - Нукус","carrier":"\"NUKUS AVTOVOKZAL\" MCHJ","platform":"20","status":10,"bus":"ZHONG TONG 59","route_id":248,"seats":59,"sold":60,"api":0},
 "0:130858": {"d":"2026-12-18","dep":"2026-12-18 17:30","route":"Ташкент - Нукус","carrier":"\"NUKUS AVTOVOKZAL\" MCHJ","platform":"20","status":10,"bus":"ZHONG TONG 59","route_id":248,"seats":59,"sold":55,"api":0},
 "0:130863": {"d":"2026-12-19","dep":"2026-12-19 17:30","route":"Ташкент - Нукус","carrier":"\"NUKUS AVTOVOKZAL\" MCHJ","platform":"20","status":10,"bus":"ZHONG TONG 59","route_id":248,"seats":59,"sold":61,"api":0},
@@ -151,8 +151,8 @@
 "2:52995": {"d":"2026-12-17","dep":"2026-12-17 08:50","route":"Ташкент - Хатирчи","carrier":"\"ALHAMID-777\" MCHJ","platform":"13","status":10,"bus":"AL-HAMID ZHONGTONG 59","route_id":193,"seats":59,"sold":26,"api":2},
 "2:52996": {"d":"2026-12-19","dep":"2026-12-19 08:50","route":"Ташкент - Хатирчи","carrier":"\"ALHAMID-777\" MCHJ","platform":"13","status":10,"bus":"AL-HAMID ZHONGTONG 59","route_id":193,"seats":59,"sold":59,"api":2},
 "2:53003": {"d":"2026-12-17","dep":"2026-12-17 09:50","route":"Ташкент - Хатирчи","carrier":"\"ALHAMID-777\" MCHJ","platform":"13","status":10,"bus":"AL-HAMID ZHONGTONG 59","route_id":193,"seats":59,"sold":18,"api":2},
-"2:53004": {"d":"2026-12-19","dep":"2026-12-19 09:50","route":"Ташкент - Хатирчи","carrier":"\"ALHAMID-777\" MCHJ","platform":"13","status":10,"bus":"AL-HAMID ZHONGTONG 59","route_id":193,"seats":59,"sold":53,"api":2},
-"2:53011": {"d":"2026-12-17","dep":"2026-12-17 16:30","route":"Ташкент - Хатирчи","carrier":"\"ALHAMID-777\" MCHJ","platform":"14","status":10,"bus":"AL-HAMID ZHONGTONG 59","route_id":193,"seats":59,"sold":16,"api":2},
+"2:53004": {"d":"2026-12-19","dep":"2026-12-19 09:50","route":"Ташкент - Хатирчи","carrier":"\"ALHAMID-777\" MCHJ","platform":"13","status":10,"bus":"AL-HAMID ZHONGTONG 59","route_id":193,"seats":59,"sold":54,"api":2},
+"2:53011": {"d":"2026-12-17","dep":"2026-12-17 16:30","route":"Ташкент - Хатирчи","carrier":"\"ALHAMID-777\" MCHJ","platform":"14","status":10,"bus":"AL-HAMID ZHONGTONG 59","route_id":193,"seats":59,"sold":18,"api":2},
 "5:64600": {"d":"2026-12-17","dep":"2026-12-17 06:50","route":"Ташкент - Зарафшан","carrier":"\"ERKIN EMINA EXPRESS TOUR\" MCHJ","platform":"2","status":10,"bus":"ERKIN EMINA EXPRESS TOUR ZHONG TONG 59","route_id":229,"seats":59,"sold":43,"api":5},
 "5:64601": {"d":"2026-12-18","dep":"2026-12-18 06:50","route":"Ташкент - Зарафшан","carrier":"\"ERKIN EMINA EXPRESS TOUR\" MCHJ","platform":"2","status":10,"bus":"ERKIN EMINA EXPRESS TOUR ZHONG TONG 55","route_id":229,"seats":55,"sold":34,"api":5},
 "5:64602": {"d":"2026-12-19","dep":"2026-12-19 06:50","route":"Ташкент - Зарафшан","carrier":"\"ERKIN EMINA EXPRESS TOUR\" MCHJ","platform":"2","status":10,"bus":"ERKIN EMINA EXPRESS TOUR ZHONG TONG 55","route_id":229,"seats":55,"sold":55,"api":5},
@@ -184,7 +184,7 @@
 "7:54794": {"d":"2026-12-18","dep":"2026-12-18 09:00","route":"Ташкент - Кадан","carrier":"\"Hunarmand\" MChJ","platform":"13","status":10,"bus":"YUTONG 51","route_id":199,"seats":51,"sold":19,"api":7},
 "7:54801": {"d":"2026-12-18","dep":"2026-12-18 09:50","route":"Ташкент - Хатирчи","carrier":"\"Hunarmand\" MChJ","platform":"13","status":10,"bus":"YUTONG 51","route_id":193,"seats":51,"sold":22,"api":7},
 "7:54808": {"d":"2026-12-18","dep":"2026-12-18 11:00","route":"Ташкент - Мирбазар","carrier":"\"Hunarmand\" MChJ","platform":"13","status":10,"bus":"YUTONG 51","route_id":195,"seats":51,"sold":17,"api":7},
-"7:54815": {"d":"2026-12-18","dep":"2026-12-18 16:00","route":"Ташкент - Кадан","carrier":"\"Hunarmand\" MChJ","platform":"14","status":10,"bus":"YUTONG 51","route_id":199,"seats":51,"sold":31,"api":7},
+"7:54815": {"d":"2026-12-18","dep":"2026-12-18 16:00","route":"Ташкент - Кадан","carrier":"\"Hunarmand\" MChJ","platform":"14","status":10,"bus":"YUTONG 51","route_id":199,"seats":51,"sold":30,"api":7},
 "7:54822": {"d":"2026-12-18","dep":"2026-12-18 16:30","route":"Ташкент - Хатирчи","carrier":"\"Hunarmand\" MChJ","platform":"14","status":10,"bus":"YUTONG 51","route_id":193,"seats":51,"sold":43,"api":7}
 }
 }
