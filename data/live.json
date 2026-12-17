@@ -527,16 +527,6 @@
  ],
  "urgench": [
   {
-   "number": "056Ч",
-   "route": "ТОШКЕНТ ЖА - ХИВА",
-   "date": "17.12.2026",
-   "time_local": "12:12",
-   "platform": null,
-   "sold_out": false,
-   "planned": "12:12",
-   "deviation": null
-  },
-  {
    "number": "126Ч",
    "route": "УРГАНЧ - АНДИЖОН 1",
    "date": "17.12.2026",
@@ -624,6 +614,16 @@
    "platform": null,
    "sold_out": false,
    "planned": "19:37",
+   "deviation": null
+  },
+  {
+   "number": "056Ч",
+   "route": "ТОШКЕНТ ЖА - ХИВА",
+   "date": "19.12.2026",
+   "time_local": "12:12",
+   "platform": null,
+   "sold_out": false,
+   "planned": "12:12",
    "deviation": null
   },
   {
@@ -876,18 +876,6 @@
    "platform": null,
    "sold_out": true,
    "planned": null,
-   "deviation": null
-  }
- ],
- "qarshi": [
-  {
-   "number": "763Ф",
-   "route": "КАРШИ - ТОШКЕНТ-ШИ",
-   "date": "17.12.2026",
-   "time_local": "17:29",
-   "platform": null,
-   "sold_out": true,
-   "planned": "17:29",
    "deviation": null
   }
  ],
