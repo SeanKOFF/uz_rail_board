@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T21:26:12.869953+00:00",
+  "updated": "2026-12-17T21:28:49.737714+00:00",
   "flights": [
     {
       "airport": "TAS",
@@ -212,7 +212,7 @@
       "carrier": "POBEDA",
       "terminal": "T2",
       "airline_iata": "DP",
-      "baggage": null,
+      "baggage": "Karusel 01",
       "codeshare": "",
       "status_code": "arrived",
       "status_time": null,
@@ -15062,7 +15062,7 @@
       "carrier": "F3",
       "terminal": null,
       "airline_iata": "F3",
-      "baggage": null,
+      "baggage": "1",
       "codeshare": "",
       "status_code": "on_time",
       "status_time": null,
