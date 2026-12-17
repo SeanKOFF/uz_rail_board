@@ -314,6 +314,7 @@ def run(dry_run):
         return
 
     results, errors, suspicious, gone = {}, [], [], []
+    down = 0   # подряд: сессию не получить и запрос без ответа
     for i, task in enumerate(todo):
         dep, arv, d = task.split("|")
         try:
@@ -340,6 +341,17 @@ def run(dry_run):
             break
         if trains is None:
             errors.append((task, code, err))
+        # 17.12 источник ~час не отвечал адресам GitHub: каждый запрос ждал сессию 2×20 с и сам 20 с,
+        # прогон упирался в timeout-minutes и держал общую группу data-write. Два раза подряд без
+        # сессии и без ответа - источник недоступен, дальше не стучимся.
+        down = down + 1 if code == 0 and not _session_alive() else 0
+        if down >= 2:
+            print(f"  ✗ источник не отвечает: сессию не получить {down} раза подряд "
+                  f"(запрос №{i + 1}) — останавливаюсь")
+            todo = todo[:i + 1]
+            break
+        if trains is None:
+            pass
         elif not trains and had_trains(state["seats"], task):
             # сегодня после последнего поезда пусто штатно; иначе похоже на сбой
             (gone if all_departed(state["seats"], task, now) else suspicious).append(task)
