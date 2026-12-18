@@ -749,26 +749,6 @@
  ],
  "bukhara": [
   {
-   "number": "058З",
-   "route": "БУХАРА -ШОВОТ",
-   "date": "18.12.2026",
-   "time_local": "05:30",
-   "platform": null,
-   "sold_out": false,
-   "planned": "05:30",
-   "deviation": null
-  },
-  {
-   "number": "056Ч",
-   "route": "БУХАРА -ХИВА",
-   "date": "18.12.2026",
-   "time_local": "05:30",
-   "platform": null,
-   "sold_out": false,
-   "planned": "05:30",
-   "deviation": null
-  },
-  {
    "number": "125Ч",
    "route": "БУХАРА -УРГАНЧ",
    "date": "18.12.2026",
