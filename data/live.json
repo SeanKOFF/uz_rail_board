@@ -295,26 +295,6 @@
  ],
  "samarkand": [
   {
-   "number": "071Ф",
-   "route": "САМАРКАНД - ТОШКЕНТ ЖА",
-   "date": "19.12.2026",
-   "time_local": "02:29",
-   "platform": null,
-   "sold_out": false,
-   "planned": "02:29",
-   "deviation": null
-  },
-  {
-   "number": "125Ф",
-   "route": "САМАРКАНД - ХИВА",
-   "date": "19.12.2026",
-   "time_local": "02:58",
-   "platform": null,
-   "sold_out": true,
-   "planned": "02:58",
-   "deviation": null
-  },
-  {
    "number": "129Ф",
    "route": "САМАРКАНД - ТЕРМИЗ",
    "date": "19.12.2026",
