@@ -1,16 +1,6 @@
 {
  "tashkent-central": [
   {
-   "number": "730Ф",
-   "route": "ТАШКЕНТ - КОКАНД-АНДИЖАН",
-   "date": "18.12.2026",
-   "time_local": "07:10",
-   "platform": "2",
-   "sold_out": false,
-   "planned": "07:10",
-   "deviation": null
-  },
-  {
    "number": "766Ф",
    "route": "ТАШКЕНТ -САМАРКАНД -БУХАРА",
    "date": "18.12.2026",
@@ -128,6 +118,16 @@
    "platform": null,
    "sold_out": false,
    "planned": "06:55",
+   "deviation": null
+  },
+  {
+   "number": "730Ф",
+   "route": "ТАШКЕНТ - КОКАНД-АНДИЖАН",
+   "date": "19.12.2026",
+   "time_local": "07:10",
+   "platform": null,
+   "sold_out": false,
+   "planned": "07:10",
    "deviation": null
   },
   {
