@@ -567,16 +567,6 @@
  ],
  "urgench": [
   {
-   "number": "058З",
-   "route": "ТОШКЕНТ ЖА - ШОВОТ",
-   "date": "18.12.2026",
-   "time_local": "11:50",
-   "platform": null,
-   "sold_out": false,
-   "planned": "11:50",
-   "deviation": null
-  },
-  {
    "number": "753М",
    "route": "ХИВА - ТОШКЕНТ-ШИ",
    "date": "18.12.2026",
