@@ -215,22 +215,33 @@ def collect(src, dates):
             {str(r): uniq.get(str(r), 0) for r in REGIONS})
 
 
+API_NAMES = {0: "UZAVTOVOKZAL", 1: "ALLCOMFORT", 2: "XATIRCHI", 3: "UZAUTOTRANS",
+             4: "COMFORTAUTO", 5: "EXPRESSTOUR", 6: "NUKUS", 7: "HUNARMAND"}  # /api-locations, 30.09
+
+
 def check_against_prev(cur, prev, today, force):
     """Рейсов будущих суток не может вдруг стать заметно меньше."""
     problems = []
     if not prev or force:
         return problems
     was, now = Counter(), Counter()
+    was_api, now_api = Counter(), Counter()   # (дата, api_id) — чтобы видеть, чья доля пропала
     for t in prev["trips"].values():
         was[t["d"]] += 1
+        was_api[(t["d"], t.get("api"))] += 1
     for t in cur["trips"].values():
         now[t["d"]] += 1
+        now_api[(t["d"], t.get("api"))] += 1
     for d, n in was.items():
         # При малых числах процент ничего не значит: 1 из 2 — это не сбой.
         if n >= MIN_FOR_GUARD and d > today and d in cur["window"] \
                 and now[d] < MIN_SHARE * n:
+            # 17–18.12 убыль приходила днём и не была видна по системам продаж — печатаем разбивку
+            apis = sorted({a for (dd, a) in list(was_api) + list(now_api) if dd == d}, key=str)
+            by = ", ".join(f"{API_NAMES.get(a, a)} {was_api[(d, a)]}→{now_api[(d, a)]}"
+                           for a in apis if was_api[(d, a)] != now_api[(d, a)])
             problems.append(f"{d}: рейсов {now[d]} вместо {n} в прошлом прогоне "
-                            f"(--force, если это не сбой)")
+                            f"(--force, если это не сбой)" + (f"; по системам: {by}" if by else ""))
     return problems
 
 
