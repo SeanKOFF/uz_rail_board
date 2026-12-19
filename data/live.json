@@ -1,6 +1,16 @@
 {
  "tashkent-central": [
   {
+   "number": "170Ф",
+   "route": "ТАШКЕНТ - САМАРКАНД -БУХАРА-ХИВА",
+   "date": "19.12.2026",
+   "time_local": "12:50",
+   "platform": "1",
+   "sold_out": false,
+   "planned": null,
+   "deviation": null
+  },
+  {
    "number": "001Ф",
    "route": "ТАШКЕНТ -АЛМАТЫ",
    "date": "19.12.2026",
@@ -8,6 +18,16 @@
    "platform": "1",
    "sold_out": false,
    "planned": "14:41",
+   "deviation": null
+  },
+  {
+   "number": "158Ф",
+   "route": "ТАШКЕНТ - САМАРКАНД -БУХАРА-УРГЕНЧ",
+   "date": "19.12.2026",
+   "time_local": "17:54",
+   "platform": "1",
+   "sold_out": false,
+   "planned": null,
    "deviation": null
   },
   {
@@ -45,7 +65,7 @@
    "route": "ТАШКЕНТ - САМАРКАНД -БУХАРА",
    "date": "20.12.2026",
    "time_local": "06:10",
-   "platform": null,
+   "platform": "3",
    "sold_out": false,
    "planned": null,
    "deviation": null
@@ -55,7 +75,7 @@
    "route": "ТАШКЕНТ-САМАРКАНД-КАРШИ",
    "date": "20.12.2026",
    "time_local": "06:33",
-   "platform": null,
+   "platform": "1",
    "sold_out": false,
    "planned": "06:33",
    "deviation": null
@@ -65,7 +85,7 @@
    "route": "ТАШКЕНТ - КОКАНД-АНДИЖАН",
    "date": "20.12.2026",
    "time_local": "07:10",
-   "platform": null,
+   "platform": "2",
    "sold_out": false,
    "planned": "07:10",
    "deviation": null
@@ -75,7 +95,7 @@
    "route": "ТАШКЕНТ -САМАРКАНД -БУХАРА",
    "date": "20.12.2026",
    "time_local": "07:30",
-   "platform": null,
+   "platform": "1",
    "sold_out": false,
    "planned": "07:30",
    "deviation": null
@@ -85,7 +105,7 @@
    "route": "ТАШКЕНТ --САМАРКАНД-БУХАРА",
    "date": "20.12.2026",
    "time_local": "07:55",
-   "platform": null,
+   "platform": "1",
    "sold_out": false,
    "planned": "07:55",
    "deviation": null
@@ -95,7 +115,7 @@
    "route": "ТАШКЕНТ -САМАРКАНД -БУХАРА",
    "date": "20.12.2026",
    "time_local": "08:20",
-   "platform": null,
+   "platform": "1",
    "sold_out": false,
    "planned": "08:20",
    "deviation": null
@@ -105,7 +125,7 @@
    "route": "ТАШКЕНТ -САМАРКАНД -КАРШИ",
    "date": "20.12.2026",
    "time_local": "08:25",
-   "platform": null,
+   "platform": "1",
    "sold_out": false,
    "planned": "08:25",
    "deviation": null
@@ -115,7 +135,7 @@
    "route": "ТАШКЕНТ -САМАРКАНД -БУХАРА",
    "date": "20.12.2026",
    "time_local": "08:45",
-   "platform": null,
+   "platform": "6",
    "sold_out": false,
    "planned": "08:45",
    "deviation": null
@@ -125,7 +145,7 @@
    "route": "ТОШКЕНТ -НАМАНГАН-АНДИЖАН",
    "date": "20.12.2026",
    "time_local": "17:50",
-   "platform": null,
+   "platform": "3",
    "sold_out": false,
    "planned": "17:55",
    "deviation": -5
@@ -135,7 +155,7 @@
    "route": "ТАШКЕНТ-САМАРКАНД-БУХАРА-УРГЕНЧ-ХИВА",
    "date": "21.12.2026",
    "time_local": "06:55",
-   "platform": null,
+   "platform": "1",
    "sold_out": false,
    "planned": "06:55",
    "deviation": null
@@ -145,7 +165,7 @@
    "route": "ТАШКЕНТ - ДУШАНБЕ",
    "date": "22.12.2026",
    "time_local": "14:48",
-   "platform": null,
+   "platform": "2",
    "sold_out": false,
    "planned": "14:48",
    "deviation": null
@@ -165,7 +185,7 @@
    "route": "ТАШКЕНТ - НУКУС - АСТРАХАНЬ 1",
    "date": "24.12.2026",
    "time_local": "18:00",
-   "platform": null,
+   "platform": "3",
    "sold_out": false,
    "planned": "18:00",
    "deviation": null
@@ -350,7 +370,7 @@
    "date": "20.12.2026",
    "time_local": "01:58",
    "platform": null,
-   "sold_out": true,
+   "sold_out": false,
    "planned": "01:58",
    "deviation": null
   },
@@ -794,7 +814,7 @@
    "date": "20.12.2026",
    "time_local": "05:30",
    "platform": null,
-   "sold_out": true,
+   "sold_out": false,
    "planned": "05:30",
    "deviation": null
   },
@@ -976,18 +996,6 @@
    "platform": null,
    "sold_out": true,
    "planned": null,
-   "deviation": null
-  }
- ],
- "qarshi": [
-  {
-   "number": "763Ф",
-   "route": "КАРШИ - ТОШКЕНТ-ШИ",
-   "date": "21.12.2026",
-   "time_local": "17:29",
-   "platform": null,
-   "sold_out": true,
-   "planned": "17:29",
    "deviation": null
   }
  ],
