@@ -794,7 +794,7 @@
    "date": "20.12.2026",
    "time_local": "05:30",
    "platform": null,
-   "sold_out": false,
+   "sold_out": true,
    "planned": "05:30",
    "deviation": null
   },
