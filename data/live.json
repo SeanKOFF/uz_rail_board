@@ -1,16 +1,6 @@
 {
  "tashkent-central": [
   {
-   "number": "732З",
-   "route": "ТОШКЕНТ СЕВЕРНЫЙ - АНДИЖАН",
-   "date": "19.12.2026",
-   "time_local": "18:40",
-   "platform": "2",
-   "sold_out": false,
-   "planned": "18:40",
-   "deviation": null
-  },
-  {
    "number": "772Ф",
    "route": "TАШКЕНТ - САМАРКАНД-БУХАРА",
    "date": "19.12.2026",
@@ -148,6 +138,16 @@
    "platform": "2",
    "sold_out": false,
    "planned": "14:48",
+   "deviation": null
+  },
+  {
+   "number": "732З",
+   "route": "ТОШКЕНТ СЕВЕРНЫЙ - АНДИЖАН",
+   "date": "22.12.2026",
+   "time_local": "18:40",
+   "platform": null,
+   "sold_out": false,
+   "planned": "18:40",
    "deviation": null
   },
   {
@@ -314,16 +314,6 @@
   }
  ],
  "samarkand": [
-  {
-   "number": "763Ф",
-   "route": "САМАРКАНД - ТОШКЕНТ-ШИ",
-   "date": "19.12.2026",
-   "time_local": "18:49",
-   "platform": null,
-   "sold_out": false,
-   "planned": "18:49",
-   "deviation": null
-  },
   {
    "number": "158Ф",
    "route": "САМАРКАНД - УРГАНЧ",
