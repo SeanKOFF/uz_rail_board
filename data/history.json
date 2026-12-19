@@ -1,60 +1,6 @@
 [
  {
   "at": "2026-12-11 22:07",
-  "station": "samarkand",
-  "number": "126Ф",
-  "date": "13.12.2026",
-  "planned": "02:00",
-  "actual": "01:30",
-  "deviation": -30
- },
- {
-  "at": "2026-12-11 22:07",
-  "station": "samarkand",
-  "number": "072Ф",
-  "date": "13.12.2026",
-  "planned": "02:58",
-  "actual": "03:00",
-  "deviation": 2
- },
- {
-  "at": "2026-12-11 22:07",
-  "station": "samarkand",
-  "number": "056Ж",
-  "date": "13.12.2026",
-  "planned": "04:12",
-  "actual": "04:10",
-  "deviation": -2
- },
- {
-  "at": "2026-12-11 22:07",
-  "station": "samarkand",
-  "number": "123Ф",
-  "date": "14.12.2026",
-  "planned": "00:40",
-  "actual": "00:33",
-  "deviation": -7
- },
- {
-  "at": "2026-12-11 22:07",
-  "station": "urgench",
-  "number": "056Ч",
-  "date": "12.12.2026",
-  "planned": "12:12",
-  "actual": "11:35",
-  "deviation": -37
- },
- {
-  "at": "2026-12-11 22:07",
-  "station": "urgench",
-  "number": "076Ф",
-  "date": "12.12.2026",
-  "planned": "12:55",
-  "actual": "12:56",
-  "deviation": 1
- },
- {
-  "at": "2026-12-11 22:07",
   "station": "urgench",
   "number": "125Ф",
   "date": "12.12.2026",
@@ -17998,5 +17944,59 @@
   "planned": "16:23",
   "actual": "16:30",
   "deviation": 7
+ },
+ {
+  "at": "2026-12-19 13:07",
+  "station": "tashkent-central",
+  "number": "734Ф",
+  "date": "20.12.2026",
+  "planned": "17:55",
+  "actual": "17:50",
+  "deviation": -5
+ },
+ {
+  "at": "2026-12-19 13:07",
+  "station": "samarkand",
+  "number": "127Ф",
+  "date": "20.12.2026",
+  "planned": "03:42",
+  "actual": "03:43",
+  "deviation": 1
+ },
+ {
+  "at": "2026-12-19 13:07",
+  "station": "bukhara",
+  "number": "123Ф",
+  "date": "20.12.2026",
+  "planned": "21:39",
+  "actual": "21:35",
+  "deviation": -4
+ },
+ {
+  "at": "2026-12-19 13:07",
+  "station": "andijan",
+  "number": "125Ч",
+  "date": "20.12.2026",
+  "planned": "15:37",
+  "actual": "15:36",
+  "deviation": -1
+ },
+ {
+  "at": "2026-12-19 13:07",
+  "station": "andijan",
+  "number": "129Ф",
+  "date": "20.12.2026",
+  "planned": "16:23",
+  "actual": "16:30",
+  "deviation": 7
+ },
+ {
+  "at": "2026-12-19 13:07",
+  "station": "andijan",
+  "number": "127Ф",
+  "date": "20.12.2026",
+  "planned": "16:24",
+  "actual": "17:20",
+  "deviation": 56
  }
 ]
