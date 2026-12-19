@@ -1,5 +1,5 @@
 {
-"ts": "2026-12-19T02:57+05:00",
+"ts": "2026-12-19T05:17+05:00",
 "window": ["2026-12-19", "2026-12-20", "2026-12-21"],
 "trips": {
 "0:129970": {"d":"2026-12-19","dep":"2026-12-19 14:45","route":"Ташкент - Самарканд - Джума","carrier":"OOO\"UzAutoTransService\" (ICHKI) 1%","platform":"11","status":10,"bus":"YUTONG 51","route_id":165,"seats":51,"sold":51,"api":0},
@@ -126,7 +126,7 @@
 "1:15102": {"d":"2026-12-20","dep":"2026-12-20 19:30","route":"Ташкент - Гурлан","carrier":null,"platform":null,"status":null,"bus":"AL XORAZM ZHONG TONG 51","route_id":null,"seats":51,"sold":51,"api":1},
 "1:15204": {"d":"2026-12-19","dep":"2026-12-19 10:30","route":"Ташкент-Самарканд (Ургут)","carrier":null,"platform":null,"status":null,"bus":"SamBus Comfort Class","route_id":null,"seats":51,"sold":51,"api":1},
 "1:15205": {"d":"2026-12-19","dep":"2026-12-19 16:00","route":"Ташкент-Самарканд (Ургут)","carrier":null,"platform":null,"status":null,"bus":"SamBus Comfort Class","route_id":null,"seats":51,"sold":51,"api":1},
-"1:15206": {"d":"2026-12-19","dep":"2026-12-19 20:00","route":"Ташкент-Самарканд (Ургут)","carrier":null,"platform":null,"status":null,"bus":"SamBus Comfort Class","route_id":null,"seats":51,"sold":31,"api":1},
+"1:15206": {"d":"2026-12-19","dep":"2026-12-19 20:00","route":"Ташкент-Самарканд (Ургут)","carrier":null,"platform":null,"status":null,"bus":"SamBus Comfort Class","route_id":null,"seats":51,"sold":34,"api":1},
 "1:15209": {"d":"2026-12-19","dep":"2026-12-19 08:00","route":"Ташкент-Бухара","carrier":null,"platform":null,"status":null,"bus":"All Comfort Comfort Class","route_id":null,"seats":51,"sold":52,"api":1},
 "1:15210": {"d":"2026-12-19","dep":"2026-12-19 10:00","route":"Ташкент-Бухара","carrier":null,"platform":null,"status":null,"bus":"All Comfort Comfort Class","route_id":null,"seats":51,"sold":51,"api":1},
 "1:15211": {"d":"2026-12-19","dep":"2026-12-19 12:00","route":"Ташкент-Бухара","carrier":null,"platform":null,"status":null,"bus":"All Comfort Comfort Class","route_id":null,"seats":51,"sold":52,"api":1},
@@ -136,8 +136,8 @@
 "1:15854": {"d":"2026-12-20","dep":"2026-12-20 22:50","route":"Ташкент - Турткуль","carrier":null,"platform":null,"status":null,"bus":"AL XORAZM ZHONG TONG 51","route_id":null,"seats":51,"sold":15,"api":1},
 "1:15856": {"d":"2026-12-19","dep":"2026-12-19 14:00","route":"Ташкент-Самарканд (Ургут)","carrier":null,"platform":null,"status":null,"bus":"SamBus Comfort Class","route_id":null,"seats":51,"sold":51,"api":1},
 "1:15857": {"d":"2026-12-19","dep":"2026-12-19 21:00","route":"Ташкент-Самарканд (Ургут)","carrier":null,"platform":null,"status":null,"bus":"SamBus Comfort Class","route_id":null,"seats":51,"sold":6,"api":1},
-"1:15859": {"d":"2026-12-20","dep":"2026-12-20 08:30","route":"Ташкент-Самарканд (Ургут)","carrier":null,"platform":null,"status":null,"bus":"SamBus Comfort Class","route_id":null,"seats":51,"sold":25,"api":1},
-"1:15860": {"d":"2026-12-20","dep":"2026-12-20 10:00","route":"Ташкент-Самарканд (Ургут)","carrier":null,"platform":null,"status":null,"bus":"SamBus Comfort Class","route_id":null,"seats":51,"sold":10,"api":1},
+"1:15859": {"d":"2026-12-20","dep":"2026-12-20 08:30","route":"Ташкент-Самарканд (Ургут)","carrier":null,"platform":null,"status":null,"bus":"SamBus Comfort Class","route_id":null,"seats":51,"sold":28,"api":1},
+"1:15860": {"d":"2026-12-20","dep":"2026-12-20 10:00","route":"Ташкент-Самарканд (Ургут)","carrier":null,"platform":null,"status":null,"bus":"SamBus Comfort Class","route_id":null,"seats":51,"sold":13,"api":1},
 "1:15861": {"d":"2026-12-20","dep":"2026-12-20 21:00","route":"Ташкент-Самарканд (Ургут)","carrier":null,"platform":null,"status":null,"bus":"SamBus Comfort Class","route_id":null,"seats":51,"sold":0,"api":1},
 "1:9014": {"d":"2026-12-19","dep":"2026-12-19 07:30","route":"Ташкент-Бухара","carrier":null,"platform":null,"status":null,"bus":"All Comfort Comfort Class","route_id":null,"seats":51,"sold":57,"api":1},
 "1:9015": {"d":"2026-12-20","dep":"2026-12-20 07:30","route":"Ташкент-Бухара","carrier":null,"platform":null,"status":null,"bus":"All Comfort Comfort Class","route_id":null,"seats":51,"sold":51,"api":1},
