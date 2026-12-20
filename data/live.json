@@ -1,36 +1,6 @@
 {
  "tashkent-central": [
   {
-   "number": "770Ф",
-   "route": "ТАШКЕНТ -САМАРКАНД -БУХАРА",
-   "date": "20.12.2026",
-   "time_local": "08:20",
-   "platform": "1",
-   "sold_out": false,
-   "planned": "08:20",
-   "deviation": null
-  },
-  {
-   "number": "716Ф",
-   "route": "ТАШКЕНТ -САМАРКАНД -КАРШИ",
-   "date": "20.12.2026",
-   "time_local": "08:25",
-   "platform": "1",
-   "sold_out": false,
-   "planned": "08:25",
-   "deviation": null
-  },
-  {
-   "number": "710Ф",
-   "route": "ТАШКЕНТ -САМАРКАНД -БУХАРА",
-   "date": "20.12.2026",
-   "time_local": "08:45",
-   "platform": "6",
-   "sold_out": false,
-   "planned": "08:45",
-   "deviation": null
-  },
-  {
    "number": "001Ф",
    "route": "ТАШКЕНТ -АЛМАТЫ",
    "date": "20.12.2026",
@@ -111,6 +81,36 @@
    "deviation": null
   },
   {
+   "number": "770Ф",
+   "route": "ТАШКЕНТ -САМАРКАНД -БУХАРА",
+   "date": "21.12.2026",
+   "time_local": "08:20",
+   "platform": null,
+   "sold_out": false,
+   "planned": "08:20",
+   "deviation": null
+  },
+  {
+   "number": "716Ф",
+   "route": "ТАШКЕНТ -САМАРКАНД -КАРШИ",
+   "date": "21.12.2026",
+   "time_local": "08:25",
+   "platform": null,
+   "sold_out": false,
+   "planned": "08:25",
+   "deviation": null
+  },
+  {
+   "number": "710Ф",
+   "route": "ТАШКЕНТ -САМАРКАНД -БУХАРА",
+   "date": "21.12.2026",
+   "time_local": "08:45",
+   "platform": null,
+   "sold_out": false,
+   "planned": "08:45",
+   "deviation": null
+  },
+  {
    "number": "730Ф",
    "route": "ТАШКЕНТ - КОКАНД-АНДИЖАН",
    "date": "22.12.2026",
@@ -172,16 +172,6 @@
   }
  ],
  "tashkent-south": [
-  {
-   "number": "130Ф",
-   "route": "ТАШКЕНТ ЮЖ -АНДИЖОН 1",
-   "date": "20.12.2026",
-   "time_local": "08:10",
-   "platform": null,
-   "sold_out": false,
-   "planned": "08:10",
-   "deviation": null
-  },
   {
    "number": "054",
    "route": "ТАШКЕНТ-КУНГИРАД",
@@ -274,16 +264,6 @@
   }
  ],
  "samarkand": [
-  {
-   "number": "774Ф",
-   "route": "САМАРКАНД - КИТОБ",
-   "date": "20.12.2026",
-   "time_local": "08:56",
-   "platform": null,
-   "sold_out": false,
-   "planned": "08:56",
-   "deviation": null
-  },
   {
    "number": "773Ф",
    "route": "САМАРКАНД - ТОШКЕНТ-ШИ",
@@ -538,16 +518,6 @@
   }
  ],
  "bukhara": [
-  {
-   "number": "124Ф",
-   "route": "БУХАРА -ВОЛЖСКИЙ",
-   "date": "20.12.2026",
-   "time_local": "08:33",
-   "platform": null,
-   "sold_out": false,
-   "planned": "08:33",
-   "deviation": null
-  },
   {
    "number": "123Ф",
    "route": "БУХАРА -ТОШКЕНТ-ШИ",
