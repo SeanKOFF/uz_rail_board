@@ -165,7 +165,7 @@
    "route": "ТАШКЕНТ - САМАРКАНД -БУХАРА",
    "date": "26.12.2026",
    "time_local": "06:10",
-   "platform": null,
+   "platform": "1",
    "sold_out": false,
    "planned": null,
    "deviation": null
@@ -254,16 +254,6 @@
   }
  ],
  "samarkand": [
-  {
-   "number": "123Ф",
-   "route": "САМАРКАНД - ТОШКЕНТ-ШИ",
-   "date": "21.12.2026",
-   "time_local": "00:40",
-   "platform": null,
-   "sold_out": false,
-   "planned": "00:40",
-   "deviation": null
-  },
   {
    "number": "058З",
    "route": "САМАРКАНД - ШОВОТ",
