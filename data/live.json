@@ -285,26 +285,6 @@
  ],
  "samarkand": [
   {
-   "number": "056Ж",
-   "route": "САМАРКАНД - ТОШКЕНТ ЖА",
-   "date": "20.12.2026",
-   "time_local": "04:12",
-   "platform": null,
-   "sold_out": false,
-   "planned": "04:12",
-   "deviation": null
-  },
-  {
-   "number": "124Ф",
-   "route": "САМАРКАНД - ВОЛЖСКИЙ",
-   "date": "20.12.2026",
-   "time_local": "04:50",
-   "platform": null,
-   "sold_out": false,
-   "planned": "04:50",
-   "deviation": null
-  },
-  {
    "number": "774Ф",
    "route": "САМАРКАНД - КИТОБ",
    "date": "20.12.2026",
