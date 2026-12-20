@@ -255,16 +255,6 @@
  ],
  "samarkand": [
   {
-   "number": "129Ф",
-   "route": "САМАРКАНД - ТЕРМИЗ",
-   "date": "21.12.2026",
-   "time_local": "03:20",
-   "platform": null,
-   "sold_out": false,
-   "planned": "03:20",
-   "deviation": null
-  },
-  {
    "number": "764Ф",
    "route": "САМАРКАНД - КАРШИ",
    "date": "21.12.2026",
