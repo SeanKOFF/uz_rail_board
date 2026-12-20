@@ -255,26 +255,6 @@
  ],
  "samarkand": [
   {
-   "number": "125Ч",
-   "route": "САМАРКАНД - УРГАНЧ",
-   "date": "21.12.2026",
-   "time_local": "02:58",
-   "platform": null,
-   "sold_out": false,
-   "planned": "02:58",
-   "deviation": null
-  },
-  {
-   "number": "072Ф",
-   "route": "САМАРКАНД - ОЛОТ",
-   "date": "21.12.2026",
-   "time_local": "02:58",
-   "platform": null,
-   "sold_out": false,
-   "planned": "02:58",
-   "deviation": null
-  },
-  {
    "number": "129Ф",
    "route": "САМАРКАНД - ТЕРМИЗ",
    "date": "21.12.2026",
