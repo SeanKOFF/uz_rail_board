@@ -255,16 +255,6 @@
  ],
  "samarkand": [
   {
-   "number": "058З",
-   "route": "САМАРКАНД - ШОВОТ",
-   "date": "21.12.2026",
-   "time_local": "01:58",
-   "platform": null,
-   "sold_out": false,
-   "planned": "01:58",
-   "deviation": null
-  },
-  {
    "number": "125Ч",
    "route": "САМАРКАНД - УРГАНЧ",
    "date": "21.12.2026",
