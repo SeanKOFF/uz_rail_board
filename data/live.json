@@ -1,26 +1,6 @@
 {
  "tashkent-central": [
   {
-   "number": "778Ф",
-   "route": "ТАШКЕНТ - САМАРКАНД -БУХАРА",
-   "date": "20.12.2026",
-   "time_local": "06:10",
-   "platform": "1",
-   "sold_out": false,
-   "planned": null,
-   "deviation": null
-  },
-  {
-   "number": "764Ф",
-   "route": "ТАШКЕНТ-САМАРКАНД-КАРШИ",
-   "date": "20.12.2026",
-   "time_local": "06:33",
-   "platform": "1",
-   "sold_out": false,
-   "planned": "06:33",
-   "deviation": null
-  },
-  {
    "number": "730Ф",
    "route": "ТАШКЕНТ - КОКАНД-АНДИЖАН",
    "date": "20.12.2026",
@@ -121,6 +101,16 @@
    "deviation": null
   },
   {
+   "number": "764Ф",
+   "route": "ТАШКЕНТ-САМАРКАНД-КАРШИ",
+   "date": "21.12.2026",
+   "time_local": "06:33",
+   "platform": null,
+   "sold_out": false,
+   "planned": "06:33",
+   "deviation": null
+  },
+  {
    "number": "752ЖА",
    "route": "ТАШКЕНТ-САМАРКАНД-БУХАРА-УРГЕНЧ-ХИВА",
    "date": "21.12.2026",
@@ -169,19 +159,19 @@
    "sold_out": false,
    "planned": "18:00",
    "deviation": null
+  },
+  {
+   "number": "778Ф",
+   "route": "ТАШКЕНТ - САМАРКАНД -БУХАРА",
+   "date": "26.12.2026",
+   "time_local": "06:10",
+   "platform": null,
+   "sold_out": false,
+   "planned": null,
+   "deviation": null
   }
  ],
  "tashkent-south": [
-  {
-   "number": "126Ф",
-   "route": "ТАШКЕНТ ЮЖ -АНДИЖОН 1",
-   "date": "20.12.2026",
-   "time_local": "06:42",
-   "platform": null,
-   "sold_out": false,
-   "planned": "06:42",
-   "deviation": null
-  },
   {
    "number": "130Ф",
    "route": "ТАШКЕНТ ЮЖ -АНДИЖОН 1",
@@ -548,26 +538,6 @@
   }
  ],
  "bukhara": [
-  {
-   "number": "076Ф",
-   "route": "БУХАРА -ХИВА",
-   "date": "20.12.2026",
-   "time_local": "06:32",
-   "platform": null,
-   "sold_out": true,
-   "planned": "06:32",
-   "deviation": null
-  },
-  {
-   "number": "125Ф",
-   "route": "БУХАРА -ХИВА",
-   "date": "20.12.2026",
-   "time_local": "06:32",
-   "platform": null,
-   "sold_out": true,
-   "planned": "06:32",
-   "deviation": null
-  },
   {
    "number": "127Ф",
    "route": "БУХАРА -КУНГИРОТ",
