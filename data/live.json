@@ -265,16 +265,6 @@
  ],
  "samarkand": [
   {
-   "number": "773Ф",
-   "route": "САМАРКАНД - ТОШКЕНТ-ШИ",
-   "date": "20.12.2026",
-   "time_local": "18:49",
-   "platform": null,
-   "sold_out": false,
-   "planned": "18:49",
-   "deviation": null
-  },
-  {
    "number": "123Ф",
    "route": "САМАРКАНД - ТОШКЕНТ-ШИ",
    "date": "21.12.2026",
