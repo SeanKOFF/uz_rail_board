@@ -1,16 +1,6 @@
 {
  "tashkent-central": [
   {
-   "number": "170Ф",
-   "route": "Тошкент-Самарканд- Бухоро",
-   "date": "21.12.2026",
-   "time_local": "12:50",
-   "platform": "1",
-   "sold_out": false,
-   "planned": null,
-   "deviation": null
-  },
-  {
    "number": "001Ф",
    "route": "ТАШКЕНТ -АЛМАТЫ",
    "date": "21.12.2026",
