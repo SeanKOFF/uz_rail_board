@@ -1,16 +1,6 @@
 {
  "tashkent-central": [
   {
-   "number": "772Ф",
-   "route": "TАШКЕНТ - САМАРКАНД-БУХАРА",
-   "date": "21.12.2026",
-   "time_local": "19:48",
-   "platform": "1",
-   "sold_out": false,
-   "planned": "19:48",
-   "deviation": null
-  },
-  {
    "number": "712Ф",
    "route": "ТАШКЕНТ -САМАРКАНД-КАРШИ -БУХАРА",
    "date": "21.12.2026",
@@ -128,6 +118,16 @@
    "platform": "2",
    "sold_out": false,
    "planned": "18:40",
+   "deviation": null
+  },
+  {
+   "number": "772Ф",
+   "route": "TАШКЕНТ - САМАРКАНД-БУХАРА",
+   "date": "22.12.2026",
+   "time_local": "19:48",
+   "platform": null,
+   "sold_out": false,
+   "planned": "19:48",
    "deviation": null
   },
   {
@@ -336,16 +336,6 @@
   }
  ],
  "urgench": [
-  {
-   "number": "058Ь",
-   "route": "ШОВОТ - ТОШКЕНТ ЖА",
-   "date": "21.12.2026",
-   "time_local": "19:37",
-   "platform": null,
-   "sold_out": false,
-   "planned": "19:37",
-   "deviation": null
-  },
   {
    "number": "653М",
    "route": "УРГАНЧ - БЕЙНЕУ",
