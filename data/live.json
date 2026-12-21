@@ -163,26 +163,6 @@
  ],
  "tashkent-south": [
   {
-   "number": "125Ч",
-   "route": "ТАШКЕНТ ЮЖ -УРГАНЧ",
-   "date": "21.12.2026",
-   "time_local": "22:42",
-   "platform": "1",
-   "sold_out": false,
-   "planned": "22:42",
-   "deviation": null
-  },
-  {
-   "number": "125Ф",
-   "route": "ТАШКЕНТ ЮЖ -ХИВА",
-   "date": "21.12.2026",
-   "time_local": "22:42",
-   "platform": null,
-   "sold_out": true,
-   "planned": "22:42",
-   "deviation": null
-  },
-  {
    "number": "128Ф",
    "route": "ТАШКЕНТ ЮЖ -АНДИЖОН 1",
    "date": "22.12.2026",
@@ -230,6 +210,16 @@
    "platform": "1",
    "sold_out": false,
    "planned": "21:13",
+   "deviation": null
+  },
+  {
+   "number": "125Ч",
+   "route": "ТАШКЕНТ ЮЖ -УРГАНЧ",
+   "date": "22.12.2026",
+   "time_local": "22:42",
+   "platform": "1",
+   "sold_out": false,
+   "planned": "22:42",
    "deviation": null
   },
   {
@@ -358,36 +348,6 @@
   }
  ],
  "bukhara": [
-  {
-   "number": "128Ф",
-   "route": "БУХАРА -АНДИЖОН 1",
-   "date": "21.12.2026",
-   "time_local": "22:32",
-   "platform": null,
-   "sold_out": false,
-   "planned": "22:32",
-   "deviation": null
-  },
-  {
-   "number": "126Ч",
-   "route": "БУХАРА -АНДИЖОН 1",
-   "date": "21.12.2026",
-   "time_local": "22:32",
-   "platform": null,
-   "sold_out": false,
-   "planned": "22:32",
-   "deviation": null
-  },
-  {
-   "number": "071Ф",
-   "route": "БУХАРА -ТОШКЕНТ ЖА",
-   "date": "21.12.2026",
-   "time_local": "22:55",
-   "platform": null,
-   "sold_out": false,
-   "planned": "22:55",
-   "deviation": null
-  },
   {
    "number": "058Ь",
    "route": "БУХАРА -ТОШКЕНТ ЖА",
