@@ -32,7 +32,7 @@
   },
   {
    "number": "732Ф",
-   "route": "ТОШКЕНТ -АНДИЖАН",
+   "route": "Тошкент-Андижон",
    "date": "21.12.2026",
    "time_local": "18:40",
    "platform": "2",
@@ -65,7 +65,7 @@
    "route": "ТАШКЕНТ-САМАРКАНД-КАРШИ",
    "date": "22.12.2026",
    "time_local": "06:33",
-   "platform": null,
+   "platform": "1",
    "sold_out": false,
    "planned": "06:33",
    "deviation": null
@@ -75,7 +75,7 @@
    "route": "ТАШКЕНТ-САМАРКАНД-БУХАРА-УРГЕНЧ-ХИВА",
    "date": "22.12.2026",
    "time_local": "06:55",
-   "platform": null,
+   "platform": "1",
    "sold_out": false,
    "planned": "06:55",
    "deviation": null
@@ -85,7 +85,7 @@
    "route": "ТАШКЕНТ - КОКАНД-АНДИЖАН",
    "date": "22.12.2026",
    "time_local": "07:10",
-   "platform": null,
+   "platform": "2",
    "sold_out": false,
    "planned": "07:10",
    "deviation": null
@@ -95,7 +95,7 @@
    "route": "ТАШКЕНТ -САМАРКАНД -БУХАРА",
    "date": "22.12.2026",
    "time_local": "07:30",
-   "platform": null,
+   "platform": "1",
    "sold_out": false,
    "planned": "07:30",
    "deviation": null
@@ -105,7 +105,7 @@
    "route": "ТАШКЕНТ --САМАРКАНД-БУХАРА",
    "date": "22.12.2026",
    "time_local": "07:55",
-   "platform": null,
+   "platform": "1",
    "sold_out": false,
    "planned": "07:55",
    "deviation": null
@@ -115,7 +115,7 @@
    "route": "ТАШКЕНТ -САМАРКАНД -БУХАРА",
    "date": "22.12.2026",
    "time_local": "08:20",
-   "platform": null,
+   "platform": "1",
    "sold_out": false,
    "planned": "08:20",
    "deviation": null
@@ -135,7 +135,7 @@
    "route": "ТАШКЕНТ -САМАРКАНД -БУХАРА",
    "date": "22.12.2026",
    "time_local": "08:45",
-   "platform": null,
+   "platform": "6",
    "sold_out": false,
    "planned": "08:45",
    "deviation": null
@@ -376,16 +376,6 @@
   }
  ],
  "urgench": [
-  {
-   "number": "058З",
-   "route": "ТОШКЕНТ ЖА - ШОВОТ",
-   "date": "21.12.2026",
-   "time_local": "11:50",
-   "platform": null,
-   "sold_out": false,
-   "planned": "11:50",
-   "deviation": null
-  },
   {
    "number": "126Ч",
    "route": "УРГАНЧ - АНДИЖОН 1",
