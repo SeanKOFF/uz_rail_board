@@ -1,6 +1,16 @@
 {
  "tashkent-central": [
   {
+   "number": "170Ф",
+   "route": "Тошкент-Самарканд- Бухоро",
+   "date": "21.12.2026",
+   "time_local": "12:50",
+   "platform": "1",
+   "sold_out": false,
+   "planned": null,
+   "deviation": null
+  },
+  {
    "number": "001Ф",
    "route": "ТАШКЕНТ -АЛМАТЫ",
    "date": "21.12.2026",
@@ -11,14 +21,24 @@
    "deviation": null
   },
   {
-   "number": "734Ф",
-   "route": "ТОШКЕНТ -НАМАНГАН-АНДИЖАН",
+   "number": "152Ф",
+   "route": "Тошкент-Андижон",
    "date": "21.12.2026",
-   "time_local": "17:50",
-   "platform": "1",
+   "time_local": "15:10",
+   "platform": "2",
    "sold_out": false,
-   "planned": "17:55",
-   "deviation": -5
+   "planned": null,
+   "deviation": null
+  },
+  {
+   "number": "732Ф",
+   "route": "ТОШКЕНТ -АНДИЖАН",
+   "date": "21.12.2026",
+   "time_local": "18:40",
+   "platform": "2",
+   "sold_out": false,
+   "planned": "18:40",
+   "deviation": null
   },
   {
    "number": "772Ф",
