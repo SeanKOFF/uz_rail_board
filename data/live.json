@@ -429,16 +429,6 @@
  ],
  "bukhara": [
   {
-   "number": "072Ф",
-   "route": "БУХАРА -ОЛОТ",
-   "date": "21.12.2026",
-   "time_local": "07:00",
-   "platform": null,
-   "sold_out": false,
-   "planned": "07:00",
-   "deviation": null
-  },
-  {
    "number": "128Ф",
    "route": "БУХАРА -АНДИЖОН 1",
    "date": "21.12.2026",
