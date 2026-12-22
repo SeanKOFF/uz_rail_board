@@ -1,16 +1,6 @@
 {
  "tashkent-central": [
   {
-   "number": "305 Ф",
-   "route": "ТАШКЕНТ - МОСКВА",
-   "date": "23.12.2026",
-   "time_local": "00:32",
-   "platform": null,
-   "sold_out": false,
-   "planned": "00:32",
-   "deviation": null
-  },
-  {
    "number": "764Ф",
    "route": "ТАШКЕНТ-САМАРКАНД-КАРШИ",
    "date": "23.12.2026",
@@ -148,6 +138,16 @@
    "platform": "3",
    "sold_out": false,
    "planned": "18:00",
+   "deviation": null
+  },
+  {
+   "number": "305 Ф",
+   "route": "ТАШКЕНТ - МОСКВА",
+   "date": "25.12.2026",
+   "time_local": "00:32",
+   "platform": null,
+   "sold_out": false,
+   "planned": "00:32",
    "deviation": null
   },
   {
