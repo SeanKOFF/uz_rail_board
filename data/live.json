@@ -259,16 +259,6 @@
  ],
  "bukhara": [
   {
-   "number": "319Щ",
-   "route": "БУХАРА -ВОЛЖСКИЙ",
-   "date": "23.12.2026",
-   "time_local": "03:00",
-   "platform": null,
-   "sold_out": false,
-   "planned": null,
-   "deviation": null
-  },
-  {
    "number": "056Ч",
    "route": "БУХАРА -ХИВА",
    "date": "23.12.2026",
