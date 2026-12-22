@@ -31,6 +31,16 @@
    "deviation": null
   },
   {
+   "number": "150Ф",
+   "route": "Ташкент-Андижан",
+   "date": "22.12.2026",
+   "time_local": "15:10",
+   "platform": "3",
+   "sold_out": false,
+   "planned": null,
+   "deviation": null
+  },
+  {
    "number": "732З",
    "route": "ТОШКЕНТ СЕВЕРНЫЙ - АНДИЖАН",
    "date": "22.12.2026",
@@ -214,16 +224,6 @@
   }
  ],
  "samarkand": [
-  {
-   "number": "301З",
-   "route": "САМАРКАНД - ТОШКЕНТ-ШИ",
-   "date": "22.12.2026",
-   "time_local": "09:28",
-   "platform": null,
-   "sold_out": false,
-   "planned": "09:28",
-   "deviation": null
-  },
   {
    "number": "302З",
    "route": "САМАРКАНД - ДУШАНБЕ 1",
