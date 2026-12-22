@@ -1,16 +1,6 @@
 {
  "tashkent-central": [
   {
-   "number": "772Ф",
-   "route": "TАШКЕНТ - САМАРКАНД-БУХАРА",
-   "date": "22.12.2026",
-   "time_local": "19:48",
-   "platform": "1",
-   "sold_out": false,
-   "planned": "19:48",
-   "deviation": null
-  },
-  {
    "number": "712Ф",
    "route": "ТАШКЕНТ -САМАРКАНД-КАРШИ -БУХАРА",
    "date": "22.12.2026",
@@ -141,6 +131,16 @@
    "deviation": null
   },
   {
+   "number": "772Ф",
+   "route": "TАШКЕНТ - САМАРКАНД-БУХАРА",
+   "date": "23.12.2026",
+   "time_local": "19:48",
+   "platform": null,
+   "sold_out": false,
+   "planned": "19:48",
+   "deviation": null
+  },
+  {
    "number": "150Ф",
    "route": "ТАШКЕНТ - НУКУС - АСТРАХАНЬ 1",
    "date": "24.12.2026",
@@ -214,16 +214,6 @@
   }
  ],
  "samarkand": [
-  {
-   "number": "302З",
-   "route": "САМАРКАНД - ДУШАНБЕ 1",
-   "date": "22.12.2026",
-   "time_local": "19:53",
-   "platform": null,
-   "sold_out": false,
-   "planned": "19:53",
-   "deviation": null
-  },
   {
    "number": "359Ж",
    "route": "САМАРКАНД - ХУДЖАНД",
