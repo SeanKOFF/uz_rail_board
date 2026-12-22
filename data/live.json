@@ -163,16 +163,6 @@
  ],
  "tashkent-south": [
   {
-   "number": "127Ф",
-   "route": "ТАШКЕНТ ЮЖ -КУНГИРОТ",
-   "date": "22.12.2026",
-   "time_local": "23:15",
-   "platform": null,
-   "sold_out": false,
-   "planned": "23:15",
-   "deviation": null
-  },
-  {
    "number": "054",
    "route": "ТАШКЕНТ-КУНГИРАД",
    "date": "23.12.2026",
