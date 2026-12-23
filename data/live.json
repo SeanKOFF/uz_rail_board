@@ -350,7 +350,7 @@
    "date": "24.12.2026",
    "time_local": "08:56",
    "platform": null,
-   "sold_out": false,
+   "sold_out": true,
    "planned": "08:56",
    "deviation": null
   },
@@ -417,26 +417,6 @@
  ],
  "urgench": [
   {
-   "number": "126Ф",
-   "route": "ХИВА - АНДИЖОН 1",
-   "date": "23.12.2026",
-   "time_local": "16:35",
-   "platform": null,
-   "sold_out": false,
-   "planned": "16:35",
-   "deviation": null
-  },
-  {
-   "number": "155Ф",
-   "route": "УРГАНЧ - ТОШКЕНТ ЖА",
-   "date": "23.12.2026",
-   "time_local": "16:35",
-   "platform": null,
-   "sold_out": false,
-   "planned": "14:59",
-   "deviation": 96
-  },
-  {
    "number": "056Ж",
    "route": "ХИВА - ТОШКЕНТ ЖА",
    "date": "23.12.2026",
@@ -484,6 +464,16 @@
    "platform": null,
    "sold_out": false,
    "planned": "12:55",
+   "deviation": null
+  },
+  {
+   "number": "126Ф",
+   "route": "ХИВА - АНДИЖОН 1",
+   "date": "26.12.2026",
+   "time_local": "16:35",
+   "platform": null,
+   "sold_out": false,
+   "planned": "16:35",
    "deviation": null
   },
   {
@@ -663,16 +653,6 @@
  ],
  "andijan": [
   {
-   "number": "129Ф",
-   "route": "ANDIJON - TOSHKENT",
-   "date": "23.12.2026",
-   "time_local": "16:30",
-   "platform": "1",
-   "sold_out": false,
-   "planned": "16:23",
-   "deviation": 7
-  },
-  {
    "number": "127Ф",
    "route": "ANDIJON - TOSHKENT",
    "date": "23.12.2026",
@@ -691,6 +671,16 @@
    "sold_out": false,
    "planned": "15:37",
    "deviation": -1
+  },
+  {
+   "number": "129Ф",
+   "route": "ANDIJON - TOSHKENT",
+   "date": "24.12.2026",
+   "time_local": "16:30",
+   "platform": "1",
+   "sold_out": false,
+   "planned": "16:23",
+   "deviation": 7
   }
  ]
 }
