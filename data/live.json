@@ -1,16 +1,6 @@
 {
  "tashkent-central": [
   {
-   "number": "712Ф",
-   "route": "ТАШКЕНТ -САМАРКАНД-КАРШИ -БУХАРА",
-   "date": "23.12.2026",
-   "time_local": "20:32",
-   "platform": null,
-   "sold_out": false,
-   "planned": "20:32",
-   "deviation": null
-  },
-  {
    "number": "764Ф",
    "route": "ТАШКЕНТ-САМАРКАНД-КАРШИ",
    "date": "24.12.2026",
@@ -138,6 +128,16 @@
    "platform": null,
    "sold_out": false,
    "planned": "19:48",
+   "deviation": null
+  },
+  {
+   "number": "712Ф",
+   "route": "ТАШКЕНТ -САМАРКАНД-КАРШИ -БУХАРА",
+   "date": "24.12.2026",
+   "time_local": "20:32",
+   "platform": null,
+   "sold_out": false,
+   "planned": "20:32",
    "deviation": null
   },
   {
@@ -402,7 +402,7 @@
    "date": "24.12.2026",
    "time_local": "12:12",
    "platform": null,
-   "sold_out": true,
+   "sold_out": false,
    "planned": "12:12",
    "deviation": null
   },
@@ -504,7 +504,7 @@
    "date": "24.12.2026",
    "time_local": "05:30",
    "platform": null,
-   "sold_out": true,
+   "sold_out": false,
    "planned": "05:30",
    "deviation": null
   },
