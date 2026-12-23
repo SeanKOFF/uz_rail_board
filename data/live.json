@@ -1,16 +1,6 @@
 {
  "tashkent-central": [
   {
-   "number": "732З",
-   "route": "ТОШКЕНТ СЕВЕРНЫЙ - АНДИЖАН",
-   "date": "23.12.2026",
-   "time_local": "18:40",
-   "platform": null,
-   "sold_out": false,
-   "planned": "18:40",
-   "deviation": null
-  },
-  {
    "number": "772Ф",
    "route": "TАШКЕНТ - САМАРКАНД-БУХАРА",
    "date": "23.12.2026",
@@ -141,6 +131,16 @@
    "deviation": null
   },
   {
+   "number": "732З",
+   "route": "ТОШКЕНТ СЕВЕРНЫЙ - АНДИЖАН",
+   "date": "24.12.2026",
+   "time_local": "18:40",
+   "platform": null,
+   "sold_out": false,
+   "planned": "18:40",
+   "deviation": null
+  },
+  {
    "number": "305 Ф",
    "route": "ТАШКЕНТ - МОСКВА",
    "date": "25.12.2026",
@@ -245,16 +245,6 @@
  ],
  "samarkand": [
   {
-   "number": "763Ф",
-   "route": "САМАРКАНД - ТОШКЕНТ-ШИ",
-   "date": "23.12.2026",
-   "time_local": "18:49",
-   "platform": null,
-   "sold_out": false,
-   "planned": "18:49",
-   "deviation": null
-  },
-  {
    "number": "761М",
    "route": "САМАРКАНД - ТОШКЕНТ-ШИ",
    "date": "23.12.2026",
@@ -335,6 +325,16 @@
    "deviation": null
   },
   {
+   "number": "763Ф",
+   "route": "САМАРКАНД - ТОШКЕНТ-ШИ",
+   "date": "24.12.2026",
+   "time_local": "18:49",
+   "platform": null,
+   "sold_out": false,
+   "planned": "18:49",
+   "deviation": null
+  },
+  {
    "number": "150Ф",
    "route": "САМАРКАНД - АСТРАХАНЬ1",
    "date": "24.12.2026",
@@ -393,6 +393,16 @@
    "sold_out": false,
    "planned": "04:50",
    "deviation": null
+  },
+  {
+   "number": "359Ж",
+   "route": "САМАРКАНД - ХУДЖАНД",
+   "date": "30.12.2026",
+   "time_local": "18:03",
+   "platform": null,
+   "sold_out": true,
+   "planned": null,
+   "deviation": null
   }
  ],
  "urgench": [
@@ -412,7 +422,7 @@
    "date": "24.12.2026",
    "time_local": "12:12",
    "platform": null,
-   "sold_out": false,
+   "sold_out": true,
    "planned": "12:12",
    "deviation": null
   },
@@ -504,7 +514,7 @@
    "date": "24.12.2026",
    "time_local": "05:30",
    "platform": null,
-   "sold_out": false,
+   "sold_out": true,
    "planned": "05:30",
    "deviation": null
   },
