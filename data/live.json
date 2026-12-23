@@ -245,26 +245,6 @@
  ],
  "samarkand": [
   {
-   "number": "056Ч",
-   "route": "САМАРКАНД - ХИВА",
-   "date": "24.12.2026",
-   "time_local": "01:58",
-   "platform": null,
-   "sold_out": false,
-   "planned": "01:58",
-   "deviation": null
-  },
-  {
-   "number": "126Ф",
-   "route": "САМАРКАНД - АНДИЖОН 1",
-   "date": "24.12.2026",
-   "time_local": "02:00",
-   "platform": null,
-   "sold_out": false,
-   "planned": "02:00",
-   "deviation": null
-  },
-  {
    "number": "129Ф",
    "route": "САМАРКАНД - ТЕРМИЗ",
    "date": "24.12.2026",
