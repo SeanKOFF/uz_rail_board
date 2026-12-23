@@ -245,36 +245,6 @@
  ],
  "samarkand": [
   {
-   "number": "129Ф",
-   "route": "САМАРКАНД - ТЕРМИЗ",
-   "date": "24.12.2026",
-   "time_local": "03:20",
-   "platform": null,
-   "sold_out": false,
-   "planned": "03:20",
-   "deviation": null
-  },
-  {
-   "number": "130Ф",
-   "route": "САМАРКАНД - АНДИЖОН 1",
-   "date": "24.12.2026",
-   "time_local": "03:29",
-   "platform": null,
-   "sold_out": false,
-   "planned": "03:29",
-   "deviation": null
-  },
-  {
-   "number": "127Ф",
-   "route": "САМАРКАНД - КУНГИРОТ",
-   "date": "24.12.2026",
-   "time_local": "03:43",
-   "platform": null,
-   "sold_out": false,
-   "planned": "03:42",
-   "deviation": 1
-  },
-  {
    "number": "764Ф",
    "route": "САМАРКАНД - КАРШИ",
    "date": "24.12.2026",
