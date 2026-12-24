@@ -1,36 +1,6 @@
 {
  "tashkent-central": [
   {
-   "number": "770Ф",
-   "route": "ТАШКЕНТ -САМАРКАНД -БУХАРА",
-   "date": "24.12.2026",
-   "time_local": "08:20",
-   "platform": "1",
-   "sold_out": false,
-   "planned": "08:20",
-   "deviation": null
-  },
-  {
-   "number": "716Ф",
-   "route": "ТАШКЕНТ -САМАРКАНД -КАРШИ",
-   "date": "24.12.2026",
-   "time_local": "08:25",
-   "platform": "6",
-   "sold_out": false,
-   "planned": "08:25",
-   "deviation": null
-  },
-  {
-   "number": "710Ф",
-   "route": "ТАШКЕНТ -САМАРКАНД -БУХАРА",
-   "date": "24.12.2026",
-   "time_local": "08:45",
-   "platform": "3",
-   "sold_out": false,
-   "planned": "08:45",
-   "deviation": null
-  },
-  {
    "number": "170Ф",
    "route": "ТАШКЕНТ - САМАРКАНД -БУХАРА",
    "date": "24.12.2026",
@@ -151,6 +121,36 @@
    "deviation": null
   },
   {
+   "number": "770Ф",
+   "route": "ТАШКЕНТ -САМАРКАНД -БУХАРА",
+   "date": "25.12.2026",
+   "time_local": "08:20",
+   "platform": null,
+   "sold_out": false,
+   "planned": "08:20",
+   "deviation": null
+  },
+  {
+   "number": "716Ф",
+   "route": "ТАШКЕНТ -САМАРКАНД -КАРШИ",
+   "date": "25.12.2026",
+   "time_local": "08:25",
+   "platform": null,
+   "sold_out": false,
+   "planned": "08:25",
+   "deviation": null
+  },
+  {
+   "number": "710Ф",
+   "route": "ТАШКЕНТ -САМАРКАНД -БУХАРА",
+   "date": "25.12.2026",
+   "time_local": "08:45",
+   "platform": null,
+   "sold_out": false,
+   "planned": "08:45",
+   "deviation": null
+  },
+  {
    "number": "302З",
    "route": "ТАШКЕНТ - ДУШАНБЕ",
    "date": "29.12.2026",
@@ -245,26 +245,6 @@
  ],
  "samarkand": [
   {
-   "number": "762Ж",
-   "route": "САМАРКАНД - БУХОРО 1",
-   "date": "24.12.2026",
-   "time_local": "08:33",
-   "platform": null,
-   "sold_out": false,
-   "planned": "08:33",
-   "deviation": null
-  },
-  {
-   "number": "764Ф",
-   "route": "САМАРКАНД - КАРШИ",
-   "date": "24.12.2026",
-   "time_local": "08:56",
-   "platform": null,
-   "sold_out": false,
-   "planned": "08:56",
-   "deviation": null
-  },
-  {
    "number": "170Ф",
    "route": "САМАРКАНД - БУХОРО 1",
    "date": "24.12.2026",
@@ -305,8 +285,8 @@
    "deviation": null
   },
   {
-   "number": "072Ф",
-   "route": "САМАРКАНД - ОЛОТ",
+   "number": "125Ч",
+   "route": "САМАРКАНД - УРГАНЧ",
    "date": "25.12.2026",
    "time_local": "02:58",
    "platform": null,
@@ -315,8 +295,8 @@
    "deviation": null
   },
   {
-   "number": "125Ч",
-   "route": "САМАРКАНД - УРГАНЧ",
+   "number": "072Ф",
+   "route": "САМАРКАНД - ОЛОТ",
    "date": "25.12.2026",
    "time_local": "02:58",
    "platform": null,
@@ -342,6 +322,26 @@
    "platform": null,
    "sold_out": false,
    "planned": "04:12",
+   "deviation": null
+  },
+  {
+   "number": "762Ж",
+   "route": "САМАРКАНД - БУХОРО 1",
+   "date": "25.12.2026",
+   "time_local": "08:33",
+   "platform": null,
+   "sold_out": false,
+   "planned": "08:33",
+   "deviation": null
+  },
+  {
+   "number": "764Ф",
+   "route": "САМАРКАНД - КАРШИ",
+   "date": "25.12.2026",
+   "time_local": "08:56",
+   "platform": null,
+   "sold_out": false,
+   "planned": "08:56",
    "deviation": null
   },
   {
