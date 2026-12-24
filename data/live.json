@@ -1,16 +1,6 @@
 {
  "tashkent-central": [
   {
-   "number": "732З",
-   "route": "ТОШКЕНТ СЕВЕРНЫЙ - АНДИЖАН",
-   "date": "24.12.2026",
-   "time_local": "18:40",
-   "platform": null,
-   "sold_out": false,
-   "planned": "18:40",
-   "deviation": null
-  },
-  {
    "number": "772Ф",
    "route": "TАШКЕНТ - САМАРКАНД-БУХАРА",
    "date": "24.12.2026",
@@ -25,7 +15,7 @@
    "route": "ТАШКЕНТ -САМАРКАНД-КАРШИ -БУХАРА",
    "date": "24.12.2026",
    "time_local": "20:32",
-   "platform": null,
+   "platform": "3",
    "sold_out": false,
    "planned": "20:32",
    "deviation": null
@@ -141,6 +131,16 @@
    "deviation": null
   },
   {
+   "number": "732З",
+   "route": "ТОШКЕНТ СЕВЕРНЫЙ - АНДИЖАН",
+   "date": "25.12.2026",
+   "time_local": "18:40",
+   "platform": null,
+   "sold_out": false,
+   "planned": "18:40",
+   "deviation": null
+  },
+  {
    "number": "302З",
    "route": "ТАШКЕНТ - ДУШАНБЕ",
    "date": "29.12.2026",
@@ -245,16 +245,6 @@
  ],
  "samarkand": [
   {
-   "number": "763Ф",
-   "route": "САМАРКАНД - ТОШКЕНТ-ШИ",
-   "date": "24.12.2026",
-   "time_local": "18:49",
-   "platform": null,
-   "sold_out": false,
-   "planned": "18:49",
-   "deviation": null
-  },
-  {
    "number": "761М",
    "route": "САМАРКАНД - ТОШКЕНТ-ШИ",
    "date": "24.12.2026",
@@ -270,13 +260,13 @@
    "date": "24.12.2026",
    "time_local": "22:35",
    "platform": null,
-   "sold_out": true,
+   "sold_out": false,
    "planned": "22:35",
    "deviation": null
   },
   {
-   "number": "125Ч",
-   "route": "САМАРКАНД - УРГАНЧ",
+   "number": "072Ф",
+   "route": "САМАРКАНД - ОЛОТ",
    "date": "25.12.2026",
    "time_local": "02:58",
    "platform": null,
@@ -285,8 +275,8 @@
    "deviation": null
   },
   {
-   "number": "072Ф",
-   "route": "САМАРКАНД - ОЛОТ",
+   "number": "125Ч",
+   "route": "САМАРКАНД - УРГАНЧ",
    "date": "25.12.2026",
    "time_local": "02:58",
    "platform": null,
@@ -332,6 +322,16 @@
    "platform": null,
    "sold_out": false,
    "planned": "08:56",
+   "deviation": null
+  },
+  {
+   "number": "763Ф",
+   "route": "САМАРКАНД - ТОШКЕНТ-ШИ",
+   "date": "25.12.2026",
+   "time_local": "18:49",
+   "platform": null,
+   "sold_out": false,
+   "planned": "18:49",
    "deviation": null
   },
   {
