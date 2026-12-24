@@ -559,16 +559,6 @@
  ],
  "bukhara": [
   {
-   "number": "056Ж",
-   "route": "БУХАРА -ТОШКЕНТ ЖА",
-   "date": "25.12.2026",
-   "time_local": "01:18",
-   "platform": null,
-   "sold_out": false,
-   "planned": "01:18",
-   "deviation": null
-  },
-  {
    "number": "150Ф",
    "route": "БУХАРА -АСТРАХАНЬ1",
    "date": "25.12.2026",
