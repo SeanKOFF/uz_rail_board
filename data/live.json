@@ -1,16 +1,6 @@
 {
  "tashkent-central": [
   {
-   "number": "150Ф",
-   "route": "ТАШКЕНТ - НУКУС - АСТРАХАНЬ 1",
-   "date": "24.12.2026",
-   "time_local": "18:00",
-   "platform": "3",
-   "sold_out": false,
-   "planned": "18:00",
-   "deviation": null
-  },
-  {
    "number": "732З",
    "route": "ТОШКЕНТ СЕВЕРНЫЙ - АНДИЖАН",
    "date": "24.12.2026",
@@ -159,6 +149,16 @@
    "sold_out": false,
    "planned": "14:48",
    "deviation": null
+  },
+  {
+   "number": "150Ф",
+   "route": "ТАШКЕНТ - НУКУС - АСТРАХАНЬ 1",
+   "date": "31.12.2026",
+   "time_local": "18:00",
+   "platform": null,
+   "sold_out": false,
+   "planned": "18:00",
+   "deviation": null
   }
  ],
  "tashkent-south": [
@@ -245,16 +245,6 @@
  ],
  "samarkand": [
   {
-   "number": "170Ф",
-   "route": "САМАРКАНД - БУХОРО 1",
-   "date": "24.12.2026",
-   "time_local": "17:18",
-   "platform": null,
-   "sold_out": false,
-   "planned": "17:18",
-   "deviation": null
-  },
-  {
    "number": "763Ф",
    "route": "САМАРКАНД - ТОШКЕНТ-ШИ",
    "date": "24.12.2026",
@@ -280,7 +270,7 @@
    "date": "24.12.2026",
    "time_local": "22:35",
    "platform": null,
-   "sold_out": false,
+   "sold_out": true,
    "planned": "22:35",
    "deviation": null
   },
@@ -763,7 +753,7 @@
   {
    "number": "763Ф",
    "route": "КАРШИ - ТОШКЕНТ-ШИ",
-   "date": "24.12.2026",
+   "date": "25.12.2026",
    "time_local": "17:29",
    "platform": null,
    "sold_out": true,
@@ -772,16 +762,6 @@
   }
  ],
  "andijan": [
-  {
-   "number": "127Ф",
-   "route": "ANDIJON - TOSHKENT",
-   "date": "24.12.2026",
-   "time_local": "17:20",
-   "platform": "1",
-   "sold_out": false,
-   "planned": "16:24",
-   "deviation": 56
-  },
   {
    "number": "125Ч",
    "route": "ANDIJON - TOSHKENT",
@@ -801,6 +781,16 @@
    "sold_out": false,
    "planned": "16:23",
    "deviation": 7
+  },
+  {
+   "number": "127Ф",
+   "route": "ANDIJON - TOSHKENT",
+   "date": "25.12.2026",
+   "time_local": "17:20",
+   "platform": "1",
+   "sold_out": false,
+   "planned": "16:24",
+   "deviation": 56
   }
  ]
 }
