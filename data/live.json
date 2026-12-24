@@ -255,26 +255,6 @@
  ],
  "samarkand": [
   {
-   "number": "072Ф",
-   "route": "САМАРКАНД - ОЛОТ",
-   "date": "25.12.2026",
-   "time_local": "02:58",
-   "platform": null,
-   "sold_out": false,
-   "planned": "02:58",
-   "deviation": null
-  },
-  {
-   "number": "125Ч",
-   "route": "САМАРКАНД - УРГАНЧ",
-   "date": "25.12.2026",
-   "time_local": "02:58",
-   "platform": null,
-   "sold_out": false,
-   "planned": "02:58",
-   "deviation": null
-  },
-  {
    "number": "130Ф",
    "route": "САМАРКАНД - АНДИЖОН 1",
    "date": "25.12.2026",
@@ -558,16 +538,6 @@
   }
  ],
  "bukhara": [
-  {
-   "number": "150Ф",
-   "route": "БУХАРА -АСТРАХАНЬ1",
-   "date": "25.12.2026",
-   "time_local": "03:00",
-   "platform": null,
-   "sold_out": true,
-   "planned": "03:00",
-   "deviation": null
-  },
   {
    "number": "056Ч",
    "route": "БУХАРА -ХИВА",
