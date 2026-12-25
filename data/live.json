@@ -1,21 +1,11 @@
 {
  "tashkent-central": [
   {
-   "number": "001Ф",
-   "route": "ТАШКЕНТ -АЛМАТЫ",
-   "date": "25.12.2026",
-   "time_local": "14:41",
-   "platform": "2",
-   "sold_out": false,
-   "planned": "14:41",
-   "deviation": null
-  },
-  {
    "number": "152Ф",
    "route": "Тошкент-Андижан",
    "date": "25.12.2026",
    "time_local": "15:10",
-   "platform": null,
+   "platform": "5",
    "sold_out": false,
    "planned": null,
    "deviation": null
@@ -128,6 +118,16 @@
    "platform": null,
    "sold_out": false,
    "planned": "08:45",
+   "deviation": null
+  },
+  {
+   "number": "001Ф",
+   "route": "ТАШКЕНТ -АЛМАТЫ",
+   "date": "26.12.2026",
+   "time_local": "14:41",
+   "platform": null,
+   "sold_out": false,
+   "planned": "14:41",
    "deviation": null
   },
   {
@@ -547,16 +547,6 @@
  ],
  "urgench": [
   {
-   "number": "126Ч",
-   "route": "УРГАНЧ - АНДИЖОН 1",
-   "date": "25.12.2026",
-   "time_local": "15:00",
-   "platform": null,
-   "sold_out": false,
-   "planned": "15:00",
-   "deviation": null
-  },
-  {
    "number": "125Ч",
    "route": "АНДИЖОН 1 - УРГАНЧ",
    "date": "25.12.2026",
@@ -916,18 +906,6 @@
    "platform": null,
    "sold_out": false,
    "planned": "03:00",
-   "deviation": null
-  }
- ],
- "qarshi": [
-  {
-   "number": "763Ф",
-   "route": "КАРШИ - ТОШКЕНТ-ШИ",
-   "date": "25.12.2026",
-   "time_local": "17:29",
-   "platform": null,
-   "sold_out": true,
-   "planned": "17:29",
    "deviation": null
   }
  ],
