@@ -515,6 +515,16 @@
    "deviation": null
   },
   {
+   "number": "170Ф",
+   "route": "САМАРКАНД - БУХОРО 1",
+   "date": "29.12.2026",
+   "time_local": "17:18",
+   "platform": null,
+   "sold_out": false,
+   "planned": "17:18",
+   "deviation": null
+  },
+  {
    "number": "359Ж",
    "route": "САМАРКАНД - ХУДЖАНД",
    "date": "30.12.2026",
