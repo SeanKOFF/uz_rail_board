@@ -1,16 +1,6 @@
 {
  "tashkent-central": [
   {
-   "number": "124Ф",
-   "route": "Ташкент-волгаград",
-   "date": "27.12.2026",
-   "time_local": "00:20",
-   "platform": "5",
-   "sold_out": false,
-   "planned": "00:20",
-   "deviation": null
-  },
-  {
    "number": "764Ф",
    "route": "ТАШКЕНТ-САМАРКАНД-КАРШИ",
    "date": "27.12.2026",
