@@ -238,7 +238,7 @@
    "date": "28.12.2026",
    "time_local": "22:42",
    "platform": null,
-   "sold_out": false,
+   "sold_out": true,
    "planned": "22:42",
    "deviation": null
   },
