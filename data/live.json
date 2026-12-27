@@ -560,7 +560,7 @@
    "date": "02.01.2027",
    "time_local": "02:58",
    "platform": null,
-   "sold_out": true,
+   "sold_out": false,
    "planned": "02:58",
    "deviation": null
   },
