@@ -739,16 +739,6 @@
  ],
  "bukhara": [
   {
-   "number": "423Щ",
-   "route": "БУХАРА -МОСКВА ПАВ",
-   "date": "27.12.2026",
-   "time_local": "18:34",
-   "platform": null,
-   "sold_out": false,
-   "planned": null,
-   "deviation": null
-  },
-  {
    "number": "123Ф",
    "route": "БУХАРА -ТОШКЕНТ-ШИ",
    "date": "27.12.2026",
@@ -829,7 +819,7 @@
    "deviation": null
   },
   {
-   "number": "128Ф",
+   "number": "126Ч",
    "route": "БУХАРА -АНДИЖОН 1",
    "date": "28.12.2026",
    "time_local": "22:32",
@@ -839,7 +829,7 @@
    "deviation": null
   },
   {
-   "number": "126Ч",
+   "number": "128Ф",
    "route": "БУХАРА -АНДИЖОН 1",
    "date": "28.12.2026",
    "time_local": "22:32",
@@ -904,7 +894,7 @@
    "date": "30.12.2026",
    "time_local": "05:30",
    "platform": null,
-   "sold_out": false,
+   "sold_out": true,
    "planned": "05:30",
    "deviation": null
   },
