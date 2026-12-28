@@ -979,17 +979,19 @@
    "deviation": null
   }
  ],
- "andijan": [
+ "qarshi": [
   {
-   "number": "129Ф",
-   "route": "ANDIJON - TOSHKENT",
+   "number": "763Ф",
+   "route": "КАРШИ - ТОШКЕНТ-ШИ",
    "date": "28.12.2026",
-   "time_local": "16:30",
-   "platform": "1",
-   "sold_out": false,
-   "planned": "16:23",
-   "deviation": 7
-  },
+   "time_local": "17:29",
+   "platform": null,
+   "sold_out": true,
+   "planned": "17:29",
+   "deviation": null
+  }
+ ],
+ "andijan": [
   {
    "number": "127Ф",
    "route": "ANDIJON - TOSHKENT",
@@ -1009,6 +1011,16 @@
    "sold_out": false,
    "planned": "15:37",
    "deviation": -1
+  },
+  {
+   "number": "129Ф",
+   "route": "ANDIJON - TOSHKENT",
+   "date": "29.12.2026",
+   "time_local": "16:30",
+   "platform": "1",
+   "sold_out": false,
+   "planned": "16:23",
+   "deviation": 7
   }
  ]
 }
