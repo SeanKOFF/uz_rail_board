@@ -400,7 +400,7 @@
    "date": "29.12.2026",
    "time_local": "08:56",
    "platform": null,
-   "sold_out": true,
+   "sold_out": false,
    "planned": "08:56",
    "deviation": null
   },
