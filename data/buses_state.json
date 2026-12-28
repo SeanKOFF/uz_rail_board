@@ -1,5 +1,5 @@
 {
-"ts": "2026-12-29T02:17+05:00",
+"ts": "2026-12-29T03:24+05:00",
 "window": ["2026-12-29", "2026-12-30", "2026-12-31"],
 "trips": {
 "0:129975": {"d":"2026-12-29","dep":"2026-12-29 14:45","route":"Ташкент - Самарканд - Джума","carrier":"OOO\"UzAutoTransService\" (ICHKI) 1%","platform":"11","status":10,"bus":"YUTONG 51","route_id":165,"seats":51,"sold":51,"api":0},
@@ -19,7 +19,7 @@
 "0:131269": {"d":"2026-12-29","dep":"2026-12-29 10:30","route":"Ташкент - Канимех","carrier":"\"TOURIST AND SERVICE\" MCHJ","platform":"12","status":10,"bus":"BONLUCK 53","route_id":180,"seats":53,"sold":53,"api":0},
 "1:10072": {"d":"2026-12-29","dep":"2026-12-29 16:00","route":"Ташкент-Бухара","carrier":null,"platform":null,"status":null,"bus":"All Comfort Comfort Class","route_id":null,"seats":51,"sold":51,"api":1},
 "1:10073": {"d":"2026-12-30","dep":"2026-12-30 16:00","route":"Ташкент-Бухара","carrier":null,"platform":null,"status":null,"bus":"All Comfort Comfort Class","route_id":null,"seats":51,"sold":51,"api":1},
-"1:10192": {"d":"2026-12-29","dep":"2026-12-29 18:00","route":"Ташкент-Бухара","carrier":null,"platform":null,"status":null,"bus":"All Comfort Comfort Class","route_id":null,"seats":51,"sold":51,"api":1},
+"1:10192": {"d":"2026-12-29","dep":"2026-12-29 18:00","route":"Ташкент-Бухара","carrier":null,"platform":null,"status":null,"bus":"All Comfort Comfort Class","route_id":null,"seats":51,"sold":50,"api":1},
 "1:10193": {"d":"2026-12-30","dep":"2026-12-30 18:00","route":"Ташкент-Бухара","carrier":null,"platform":null,"status":null,"bus":"All Comfort Comfort Class","route_id":null,"seats":51,"sold":51,"api":1},
 "1:10432": {"d":"2026-12-29","dep":"2026-12-29 21:00","route":"Ташкент-Каракуль-Олот","carrier":null,"platform":null,"status":null,"bus":"AllComfort Comfort Olot","route_id":null,"seats":51,"sold":51,"api":1},
 "1:10433": {"d":"2026-12-30","dep":"2026-12-30 21:00","route":"Ташкент-Каракуль-Олот","carrier":null,"platform":null,"status":null,"bus":"AllComfort Comfort Olot","route_id":null,"seats":51,"sold":51,"api":1},
@@ -91,7 +91,7 @@
 "1:16006": {"d":"2026-12-31","dep":"2026-12-31 09:00","route":"Ташкент-Бухара","carrier":null,"platform":null,"status":null,"bus":"All Comfort Comfort Class","route_id":null,"seats":51,"sold":52,"api":1},
 "1:16007": {"d":"2026-12-31","dep":"2026-12-31 11:00","route":"Ташкент-Бухара","carrier":null,"platform":null,"status":null,"bus":"All Comfort Business Class","route_id":null,"seats":28,"sold":7,"api":1},
 "1:16010": {"d":"2026-12-31","dep":"2026-12-31 08:30","route":"Ташкент-Навои","carrier":null,"platform":null,"status":null,"bus":"NavoBus Comfort Class","route_id":null,"seats":51,"sold":51,"api":1},
-"1:16011": {"d":"2026-12-31","dep":"2026-12-31 10:30","route":"Ташкент-Навои","carrier":null,"platform":null,"status":null,"bus":"NavoBus Comfort Class","route_id":null,"seats":51,"sold":34,"api":1},
+"1:16011": {"d":"2026-12-31","dep":"2026-12-31 10:30","route":"Ташкент-Навои","carrier":null,"platform":null,"status":null,"bus":"NavoBus Comfort Class","route_id":null,"seats":51,"sold":35,"api":1},
 "1:16022": {"d":"2026-12-29","dep":"2026-12-29 22:30","route":"Ташкент - Турткуль","carrier":null,"platform":null,"status":null,"bus":"AL XORAZM ZHONG TONG 51","route_id":null,"seats":51,"sold":51,"api":1},
 "1:16030": {"d":"2026-12-29","dep":"2026-12-29 11:00","route":"Ташкент-Бухара","carrier":null,"platform":null,"status":null,"bus":"All Comfort Comfort Class","route_id":null,"seats":51,"sold":51,"api":1},
 "1:16031": {"d":"2026-12-30","dep":"2026-12-30 11:00","route":"Ташкент-Бухара","carrier":null,"platform":null,"status":null,"bus":"All Comfort Comfort Class","route_id":null,"seats":51,"sold":52,"api":1},
