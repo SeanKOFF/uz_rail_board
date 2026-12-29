@@ -25,7 +25,7 @@
    "route": "Тошкент-Андижон",
    "date": "29.12.2026",
    "time_local": "15:10",
-   "platform": null,
+   "platform": "5",
    "sold_out": false,
    "planned": null,
    "deviation": null
@@ -380,7 +380,7 @@
    "date": "30.12.2026",
    "time_local": "02:58",
    "platform": null,
-   "sold_out": true,
+   "sold_out": false,
    "planned": "02:58",
    "deviation": null
   },
