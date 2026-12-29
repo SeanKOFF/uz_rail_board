@@ -1,16 +1,6 @@
 {
  "tashkent-central": [
   {
-   "number": "152Ф",
-   "route": "Тошкент-Андижон",
-   "date": "29.12.2026",
-   "time_local": "15:10",
-   "platform": "5",
-   "sold_out": false,
-   "planned": null,
-   "deviation": null
-  },
-  {
    "number": "732З",
    "route": "ТОШКЕНТ СЕВЕРНЫЙ - АНДИЖАН",
    "date": "29.12.2026",
@@ -320,7 +310,7 @@
    "date": "29.12.2026",
    "time_local": "19:53",
    "platform": null,
-   "sold_out": true,
+   "sold_out": false,
    "planned": "19:53",
    "deviation": null
   },
@@ -1023,16 +1013,6 @@
  ],
  "andijan": [
   {
-   "number": "125Ч",
-   "route": "ANDIJON - TOSHKENT",
-   "date": "29.12.2026",
-   "time_local": "15:36",
-   "platform": "1",
-   "sold_out": false,
-   "planned": "15:37",
-   "deviation": -1
-  },
-  {
    "number": "129Ф",
    "route": "ANDIJON - TOSHKENT",
    "date": "29.12.2026",
@@ -1051,6 +1031,16 @@
    "sold_out": false,
    "planned": "16:24",
    "deviation": 56
+  },
+  {
+   "number": "125Ч",
+   "route": "ANDIJON - TOSHKENT",
+   "date": "30.12.2026",
+   "time_local": "15:36",
+   "platform": "1",
+   "sold_out": false,
+   "planned": "15:37",
+   "deviation": -1
   }
  ]
 }
