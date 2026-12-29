@@ -1,5 +1,5 @@
 {
-"ts": "2026-12-29T03:24+05:00",
+"ts": "2026-12-29T05:17+05:00",
 "window": ["2026-12-29", "2026-12-30", "2026-12-31"],
 "trips": {
 "0:129975": {"d":"2026-12-29","dep":"2026-12-29 14:45","route":"Ташкент - Самарканд - Джума","carrier":"OOO\"UzAutoTransService\" (ICHKI) 1%","platform":"11","status":10,"bus":"YUTONG 51","route_id":165,"seats":51,"sold":51,"api":0},
@@ -147,7 +147,7 @@
 "5:65033": {"d":"2026-12-31","dep":"2026-12-31 11:20","route":"Ташкент - Зарафшан","carrier":"\"ERKIN EMINA EXPRESS TOUR\" MCHJ","platform":"2","status":10,"bus":"ERKIN EMINA EXPRESS TOUR ZHONG TONG 55","route_id":229,"seats":55,"sold":14,"api":5},
 "5:65042": {"d":"2026-12-29","dep":"2026-12-29 16:00","route":"Ташкент - Зарафшан","carrier":"\"ERKIN EMINA EXPRESS TOUR\" MCHJ","platform":"2","status":10,"bus":"ERKIN EMINA EXPRESS TOUR ZHONG TONG 55","route_id":229,"seats":55,"sold":53,"api":5},
 "5:65043": {"d":"2026-12-30","dep":"2026-12-30 16:00","route":"Ташкент - Зарафшан","carrier":"\"ERKIN EMINA EXPRESS TOUR\" MCHJ","platform":"2","status":10,"bus":"ERKIN EMINA EXPRESS TOUR ZHONG TONG 55","route_id":229,"seats":55,"sold":53,"api":5},
-"5:65052": {"d":"2026-12-29","dep":"2026-12-29 17:00","route":"Ташкент - Учкудук","carrier":"\"ERKIN EMINA EXPRESS TOUR\" MCHJ","platform":"2","status":10,"bus":"ERKIN EMINA EXPRESS TOUR ZHONG TONG 59","route_id":230,"seats":59,"sold":51,"api":5},
+"5:65052": {"d":"2026-12-29","dep":"2026-12-29 17:00","route":"Ташкент - Учкудук","carrier":"\"ERKIN EMINA EXPRESS TOUR\" MCHJ","platform":"2","status":10,"bus":"ERKIN EMINA EXPRESS TOUR ZHONG TONG 59","route_id":230,"seats":59,"sold":53,"api":5},
 "5:65053": {"d":"2026-12-30","dep":"2026-12-30 17:00","route":"Ташкент - Учкудук","carrier":"\"ERKIN EMINA EXPRESS TOUR\" MCHJ","platform":"2","status":10,"bus":"ERKIN EMINA EXPRESS TOUR ZHONG TONG 36 СПАЛЬНЫЙ САЛОН","route_id":230,"seats":36,"sold":36,"api":5},
 "5:65062": {"d":"2026-12-29","dep":"2026-12-29 18:00","route":"Ташкент - Зарафшан","carrier":"\"ERKIN EMINA EXPRESS TOUR\" MCHJ","platform":"2","status":10,"bus":"ERKIN EMINA EXPRESS TOUR ZHONG TONG 36 СПАЛЬНЫЙ САЛОН","route_id":229,"seats":36,"sold":36,"api":5},
 "5:65063": {"d":"2026-12-30","dep":"2026-12-30 18:00","route":"Ташкент - Зарафшан","carrier":"\"ERKIN EMINA EXPRESS TOUR\" MCHJ","platform":"2","status":10,"bus":"ERKIN EMINA EXPRESS TOUR ZHONG TONG 36 СПАЛЬНЫЙ САЛОН","route_id":229,"seats":36,"sold":35,"api":5},
@@ -155,7 +155,7 @@
 "5:65073": {"d":"2026-12-30","dep":"2026-12-30 19:00","route":"Ташкент - Зарафшан","carrier":"\"ERKIN EMINA EXPRESS TOUR\" MCHJ","platform":"2","status":10,"bus":"ERKIN EMINA EXPRESS TOUR ZHONG TONG 55","route_id":229,"seats":55,"sold":53,"api":5},
 "5:65082": {"d":"2026-12-29","dep":"2026-12-29 20:30","route":"Ташкент - Зарафшан","carrier":"\"ERKIN EMINA EXPRESS TOUR\" MCHJ","platform":"2","status":10,"bus":"ERKIN EMINA EXPRESS TOUR ZHONG TONG 36 СПАЛЬНЫЙ САЛОН","route_id":229,"seats":36,"sold":36,"api":5},
 "5:65083": {"d":"2026-12-30","dep":"2026-12-30 20:30","route":"Ташкент - Зарафшан","carrier":"\"ERKIN EMINA EXPRESS TOUR\" MCHJ","platform":"2","status":10,"bus":"ERKIN EMINA EXPRESS TOUR ZHONG TONG 36 СПАЛЬНЫЙ САЛОН","route_id":229,"seats":36,"sold":36,"api":5},
-"5:65136": {"d":"2026-12-29","dep":"2026-12-29 08:30","route":"Ташкент - Зарафшан","carrier":"\"ERKIN EMINA EXPRESS TOUR\" MCHJ","platform":null,"status":10,"bus":"ERKIN EMINA EXPRESS TOUR ZHONG TONG 59","route_id":229,"seats":59,"sold":58,"api":5},
+"5:65136": {"d":"2026-12-29","dep":"2026-12-29 08:30","route":"Ташкент - Зарафшан","carrier":"\"ERKIN EMINA EXPRESS TOUR\" MCHJ","platform":null,"status":10,"bus":"ERKIN EMINA EXPRESS TOUR ZHONG TONG 59","route_id":229,"seats":59,"sold":59,"api":5},
 "5:65137": {"d":"2026-12-29","dep":"2026-12-29 16:30","route":"Ташкент - Зарафшан","carrier":"\"ERKIN EMINA EXPRESS TOUR\" MCHJ","platform":"3","status":10,"bus":"ERKIN EMINA EXPRESS TOUR ZHONG TONG 55","route_id":229,"seats":55,"sold":55,"api":5},
 "7:54786": {"d":"2026-12-30","dep":"2026-12-30 08:00","route":"Ташкент - Хатирчи","carrier":"\"Hunarmand\" MChJ","platform":"13","status":10,"bus":"YUTONG 51","route_id":193,"seats":51,"sold":51,"api":7},
 "7:54793": {"d":"2026-12-30","dep":"2026-12-30 08:50","route":"Ташкент - Хатирчи","carrier":"\"Hunarmand\" MChJ","platform":"14","status":10,"bus":"YUTONG 51","route_id":193,"seats":51,"sold":51,"api":7},
