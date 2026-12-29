@@ -365,22 +365,22 @@
    "deviation": null
   },
   {
-   "number": "125Ф",
-   "route": "САМАРКАНД - ХИВА",
-   "date": "30.12.2026",
-   "time_local": "02:58",
-   "platform": null,
-   "sold_out": true,
-   "planned": "02:58",
-   "deviation": null
-  },
-  {
    "number": "072Ф",
    "route": "САМАРКАНД - ОЛОТ",
    "date": "30.12.2026",
    "time_local": "02:58",
    "platform": null,
    "sold_out": false,
+   "planned": "02:58",
+   "deviation": null
+  },
+  {
+   "number": "125Ф",
+   "route": "САМАРКАНД - ХИВА",
+   "date": "30.12.2026",
+   "time_local": "02:58",
+   "platform": null,
+   "sold_out": true,
    "planned": "02:58",
    "deviation": null
   },
@@ -525,7 +525,7 @@
    "deviation": null
   },
   {
-   "number": "126Ч",
+   "number": "128Ф",
    "route": "САМАРКАНД - АНДИЖОН 1",
    "date": "01.01.2027",
    "time_local": "02:00",
@@ -535,7 +535,7 @@
    "deviation": null
   },
   {
-   "number": "128Ф",
+   "number": "126Ч",
    "route": "САМАРКАНД - АНДИЖОН 1",
    "date": "01.01.2027",
    "time_local": "02:00",
@@ -603,19 +603,19 @@
    "sold_out": false,
    "planned": "00:40",
    "deviation": null
+  },
+  {
+   "number": "301З",
+   "route": "САМАРКАНД - ТОШКЕНТ-ШИ",
+   "date": "05.01.2027",
+   "time_local": "09:28",
+   "platform": null,
+   "sold_out": false,
+   "planned": "09:28",
+   "deviation": null
   }
  ],
  "urgench": [
-  {
-   "number": "058З",
-   "route": "ТОШКЕНТ ЖА - ШОВОТ",
-   "date": "29.12.2026",
-   "time_local": "11:50",
-   "platform": null,
-   "sold_out": false,
-   "planned": "11:50",
-   "deviation": null
-  },
   {
    "number": "125Ф",
    "route": "АНДИЖОН 1 - ХИВА",
@@ -724,6 +724,16 @@
    "platform": null,
    "sold_out": false,
    "planned": null,
+   "deviation": null
+  },
+  {
+   "number": "058З",
+   "route": "ТОШКЕНТ ЖА - ШОВОТ",
+   "date": "01.01.2027",
+   "time_local": "11:50",
+   "platform": null,
+   "sold_out": false,
+   "planned": "11:50",
    "deviation": null
   },
   {
