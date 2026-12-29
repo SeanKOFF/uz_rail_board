@@ -1,16 +1,6 @@
 {
  "tashkent-central": [
   {
-   "number": "170Ф",
-   "route": "ТАШКЕНТ - САМАРКАНД -БУХАРА",
-   "date": "29.12.2026",
-   "time_local": "12:50",
-   "platform": "1",
-   "sold_out": false,
-   "planned": null,
-   "deviation": null
-  },
-  {
    "number": "001Ф",
    "route": "ТАШКЕНТ -АЛМАТЫ",
    "date": "29.12.2026",
@@ -158,6 +148,16 @@
    "platform": null,
    "sold_out": false,
    "planned": "08:45",
+   "deviation": null
+  },
+  {
+   "number": "170Ф",
+   "route": "ТАШКЕНТ - САМАРКАНД -БУХАРА",
+   "date": "30.12.2026",
+   "time_local": "12:50",
+   "platform": null,
+   "sold_out": false,
+   "planned": null,
    "deviation": null
   },
   {
@@ -617,16 +617,6 @@
  ],
  "urgench": [
   {
-   "number": "125Ф",
-   "route": "АНДИЖОН 1 - ХИВА",
-   "date": "29.12.2026",
-   "time_local": "12:55",
-   "platform": null,
-   "sold_out": false,
-   "planned": "12:55",
-   "deviation": null
-  },
-  {
    "number": "126Ф",
    "route": "ХИВА - АНДИЖОН 1",
    "date": "29.12.2026",
@@ -654,6 +644,16 @@
    "platform": null,
    "sold_out": false,
    "planned": "12:12",
+   "deviation": null
+  },
+  {
+   "number": "125Ф",
+   "route": "АНДИЖОН 1 - ХИВА",
+   "date": "30.12.2026",
+   "time_local": "12:55",
+   "platform": null,
+   "sold_out": false,
+   "planned": "12:55",
    "deviation": null
   },
   {
@@ -814,7 +814,7 @@
    "date": "30.12.2026",
    "time_local": "06:32",
    "platform": null,
-   "sold_out": true,
+   "sold_out": false,
    "planned": "06:32",
    "deviation": null
   },
