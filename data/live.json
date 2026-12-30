@@ -405,6 +405,16 @@
    "deviation": null
   },
   {
+   "number": "764Ф",
+   "route": "САМАРКАНД - КАРШИ",
+   "date": "31.12.2026",
+   "time_local": "08:56",
+   "platform": null,
+   "sold_out": false,
+   "planned": "08:56",
+   "deviation": null
+  },
+  {
    "number": "150Ф",
    "route": "САМАРКАНД - АСТРАХАНЬ1",
    "date": "31.12.2026",
@@ -435,7 +445,7 @@
    "deviation": null
   },
   {
-   "number": "126Ч",
+   "number": "128Ф",
    "route": "САМАРКАНД - АНДИЖОН 1",
    "date": "01.01.2027",
    "time_local": "02:00",
@@ -445,7 +455,7 @@
    "deviation": null
   },
   {
-   "number": "128Ф",
+   "number": "126Ч",
    "route": "САМАРКАНД - АНДИЖОН 1",
    "date": "01.01.2027",
    "time_local": "02:00",
