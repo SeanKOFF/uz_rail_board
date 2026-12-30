@@ -320,7 +320,7 @@
    "date": "31.12.2026",
    "time_local": "01:58",
    "platform": null,
-   "sold_out": true,
+   "sold_out": false,
    "planned": "01:58",
    "deviation": null
   },
