@@ -587,16 +587,6 @@
  ],
  "urgench": [
   {
-   "number": "125Ф",
-   "route": "АНДИЖОН 1 - ХИВА",
-   "date": "30.12.2026",
-   "time_local": "12:55",
-   "platform": null,
-   "sold_out": false,
-   "planned": "12:55",
-   "deviation": null
-  },
-  {
    "number": "124Ф",
    "route": "ТОШКЕНТ-ШИ - ВОЛЖСКИЙ",
    "date": "30.12.2026",
@@ -714,6 +704,16 @@
    "platform": null,
    "sold_out": false,
    "planned": "19:37",
+   "deviation": null
+  },
+  {
+   "number": "125Ф",
+   "route": "АНДИЖОН 1 - ХИВА",
+   "date": "02.01.2027",
+   "time_local": "12:55",
+   "platform": null,
+   "sold_out": false,
+   "planned": "12:55",
    "deviation": null
   },
   {
