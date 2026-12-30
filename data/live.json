@@ -330,7 +330,7 @@
    "date": "31.12.2026",
    "time_local": "01:58",
    "platform": null,
-   "sold_out": true,
+   "sold_out": false,
    "planned": "01:58",
    "deviation": null
   },
@@ -607,26 +607,6 @@
  ],
  "urgench": [
   {
-   "number": "155Ф",
-   "route": "УРГАНЧ - ТОШКЕНТ ЖА",
-   "date": "30.12.2026",
-   "time_local": "16:35",
-   "platform": null,
-   "sold_out": false,
-   "planned": "16:35",
-   "deviation": null
-  },
-  {
-   "number": "126Ф",
-   "route": "ХИВА - АНДИЖОН 1",
-   "date": "30.12.2026",
-   "time_local": "16:35",
-   "platform": null,
-   "sold_out": false,
-   "planned": "16:35",
-   "deviation": null
-  },
-  {
    "number": "056Ж",
    "route": "ХИВА - ТОШКЕНТ ЖА",
    "date": "30.12.2026",
@@ -717,6 +697,16 @@
    "deviation": null
   },
   {
+   "number": "076Ф",
+   "route": "ТОШКЕНТ ЖА - ХИВА",
+   "date": "02.01.2027",
+   "time_local": "12:55",
+   "platform": null,
+   "sold_out": false,
+   "planned": "12:55",
+   "deviation": null
+  },
+  {
    "number": "125Ф",
    "route": "АНДИЖОН 1 - ХИВА",
    "date": "02.01.2027",
@@ -727,13 +717,13 @@
    "deviation": null
   },
   {
-   "number": "076Ф",
-   "route": "ТОШКЕНТ ЖА - ХИВА",
+   "number": "126Ф",
+   "route": "ХИВА - АНДИЖОН 1",
    "date": "02.01.2027",
-   "time_local": "12:55",
+   "time_local": "16:35",
    "platform": null,
    "sold_out": false,
-   "planned": "12:55",
+   "planned": "16:35",
    "deviation": null
   },
   {
@@ -1033,16 +1023,6 @@
  ],
  "andijan": [
   {
-   "number": "129Ф",
-   "route": "ANDIJON - TOSHKENT",
-   "date": "30.12.2026",
-   "time_local": "16:30",
-   "platform": "1",
-   "sold_out": false,
-   "planned": "16:23",
-   "deviation": 7
-  },
-  {
    "number": "127Ф",
    "route": "ANDIJON - TOSHKENT",
    "date": "30.12.2026",
@@ -1061,6 +1041,16 @@
    "sold_out": false,
    "planned": "15:37",
    "deviation": -1
+  },
+  {
+   "number": "129Ф",
+   "route": "ANDIJON - TOSHKENT",
+   "date": "31.12.2026",
+   "time_local": "16:30",
+   "platform": "1",
+   "sold_out": false,
+   "planned": "16:23",
+   "deviation": 7
   }
  ]
 }
