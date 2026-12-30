@@ -163,26 +163,6 @@
  ],
  "tashkent-south": [
   {
-   "number": "127Ф",
-   "route": "ТАШКЕНТ ЮЖ -КУНГИРОТ",
-   "date": "30.12.2026",
-   "time_local": "23:15",
-   "platform": null,
-   "sold_out": false,
-   "planned": "23:15",
-   "deviation": null
-  },
-  {
-   "number": "129Ф",
-   "route": "ТАШКЕНТ ЮЖ -ТЕРМИЗ",
-   "date": "30.12.2026",
-   "time_local": "23:15",
-   "platform": null,
-   "sold_out": false,
-   "planned": "23:15",
-   "deviation": null
-  },
-  {
    "number": "126Ф",
    "route": "ТАШКЕНТ ЮЖ -АНДИЖОН 1",
    "date": "31.12.2026",
@@ -243,7 +223,7 @@
    "deviation": null
   },
   {
-   "number": "126Ч",
+   "number": "128Ф",
    "route": "ТАШКЕНТ ЮЖ -АНДИЖОН 1",
    "date": "01.01.2027",
    "time_local": "06:42",
@@ -253,7 +233,7 @@
    "deviation": null
   },
   {
-   "number": "128Ф",
+   "number": "126Ч",
    "route": "ТАШКЕНТ ЮЖ -АНДИЖОН 1",
    "date": "01.01.2027",
    "time_local": "06:42",
@@ -270,6 +250,26 @@
    "platform": null,
    "sold_out": true,
    "planned": "22:42",
+   "deviation": null
+  },
+  {
+   "number": "129Ф",
+   "route": "ТАШКЕНТ ЮЖ -ТЕРМИЗ",
+   "date": "01.01.2027",
+   "time_local": "23:15",
+   "platform": null,
+   "sold_out": false,
+   "planned": "23:15",
+   "deviation": null
+  },
+  {
+   "number": "127Ф",
+   "route": "ТАШКЕНТ ЮЖ -КУНГИРОТ",
+   "date": "02.01.2027",
+   "time_local": "23:15",
+   "platform": null,
+   "sold_out": false,
+   "planned": "23:15",
    "deviation": null
   }
  ],
