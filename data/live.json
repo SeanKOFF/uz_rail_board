@@ -1,16 +1,6 @@
 {
  "tashkent-central": [
   {
-   "number": "732З",
-   "route": "ТОШКЕНТ СЕВЕРНЫЙ - АНДИЖАН",
-   "date": "31.12.2026",
-   "time_local": "18:40",
-   "platform": "3",
-   "sold_out": false,
-   "planned": "18:40",
-   "deviation": null
-  },
-  {
    "number": "772Ф",
    "route": "TАШКЕНТ - САМАРКАНД-БУХАРА",
    "date": "31.12.2026",
@@ -128,6 +118,16 @@
    "platform": null,
    "sold_out": false,
    "planned": "14:41",
+   "deviation": null
+  },
+  {
+   "number": "732З",
+   "route": "ТОШКЕНТ СЕВЕРНЫЙ - АНДИЖАН",
+   "date": "01.01.2027",
+   "time_local": "18:40",
+   "platform": null,
+   "sold_out": false,
+   "planned": "18:40",
    "deviation": null
   },
   {
@@ -265,26 +265,6 @@
  ],
  "samarkand": [
   {
-   "number": "765Ф",
-   "route": "САМАРКАНД - ТОШКЕНТ-ШИ",
-   "date": "31.12.2026",
-   "time_local": "18:15",
-   "platform": null,
-   "sold_out": false,
-   "planned": "18:15",
-   "deviation": null
-  },
-  {
-   "number": "763Ф",
-   "route": "САМАРКАНД - ТОШКЕНТ-ШИ",
-   "date": "31.12.2026",
-   "time_local": "18:49",
-   "platform": null,
-   "sold_out": false,
-   "planned": "18:49",
-   "deviation": null
-  },
-  {
    "number": "761М",
    "route": "САМАРКАНД - ТОШКЕНТ-ШИ",
    "date": "31.12.2026",
@@ -345,8 +325,8 @@
    "deviation": null
   },
   {
-   "number": "125Ч",
-   "route": "САМАРКАНД - УРГАНЧ",
+   "number": "072Ф",
+   "route": "САМАРКАНД - ОЛОТ",
    "date": "01.01.2027",
    "time_local": "02:58",
    "platform": null,
@@ -355,8 +335,8 @@
    "deviation": null
   },
   {
-   "number": "072Ф",
-   "route": "САМАРКАНД - ОЛОТ",
+   "number": "125Ч",
+   "route": "САМАРКАНД - УРГАНЧ",
    "date": "01.01.2027",
    "time_local": "02:58",
    "platform": null,
@@ -392,6 +372,16 @@
    "platform": null,
    "sold_out": false,
    "planned": "08:56",
+   "deviation": null
+  },
+  {
+   "number": "763Ф",
+   "route": "САМАРКАНД - ТОШКЕНТ-ШИ",
+   "date": "01.01.2027",
+   "time_local": "18:49",
+   "platform": null,
+   "sold_out": false,
+   "planned": "18:49",
    "deviation": null
   },
   {
