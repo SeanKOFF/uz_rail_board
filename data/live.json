@@ -1,16 +1,6 @@
 {
  "tashkent-central": [
   {
-   "number": "772Ф",
-   "route": "TАШКЕНТ - САМАРКАНД-БУХАРА",
-   "date": "31.12.2026",
-   "time_local": "19:48",
-   "platform": "1",
-   "sold_out": false,
-   "planned": "19:48",
-   "deviation": null
-  },
-  {
    "number": "712Ф",
    "route": "ТАШКЕНТ -САМАРКАНД-КАРШИ -БУХАРА",
    "date": "31.12.2026",
@@ -128,6 +118,16 @@
    "platform": null,
    "sold_out": false,
    "planned": "18:40",
+   "deviation": null
+  },
+  {
+   "number": "772Ф",
+   "route": "TАШКЕНТ - САМАРКАНД-БУХАРА",
+   "date": "01.01.2027",
+   "time_local": "19:48",
+   "platform": null,
+   "sold_out": false,
+   "planned": "19:48",
    "deviation": null
   },
   {
@@ -264,16 +264,6 @@
   }
  ],
  "samarkand": [
-  {
-   "number": "761М",
-   "route": "САМАРКАНД - ТОШКЕНТ-ШИ",
-   "date": "31.12.2026",
-   "time_local": "20:01",
-   "platform": null,
-   "sold_out": false,
-   "planned": "20:01",
-   "deviation": null
-  },
   {
    "number": "150Ф",
    "route": "САМАРКАНД - АСТРАХАНЬ1",
@@ -557,26 +547,6 @@
  ],
  "urgench": [
   {
-   "number": "056Ж",
-   "route": "ХИВА - ТОШКЕНТ ЖА",
-   "date": "31.12.2026",
-   "time_local": "19:37",
-   "platform": null,
-   "sold_out": false,
-   "planned": "19:37",
-   "deviation": null
-  },
-  {
-   "number": "653М",
-   "route": "УРГАНЧ - БЕЙНЕУ",
-   "date": "31.12.2026",
-   "time_local": "20:00",
-   "platform": null,
-   "sold_out": false,
-   "planned": null,
-   "deviation": null
-  },
-  {
    "number": "654Х",
    "route": "БЕЙНЕУ - УРГАНЧ",
    "date": "31.12.2026",
@@ -637,8 +607,8 @@
    "deviation": null
   },
   {
-   "number": "125Ф",
-   "route": "АНДИЖОН 1 - ХИВА",
+   "number": "076Ф",
+   "route": "ТОШКЕНТ ЖА - ХИВА",
    "date": "02.01.2027",
    "time_local": "12:55",
    "platform": null,
@@ -647,8 +617,8 @@
    "deviation": null
   },
   {
-   "number": "076Ф",
-   "route": "ТОШКЕНТ ЖА - ХИВА",
+   "number": "125Ф",
+   "route": "АНДИЖОН 1 - ХИВА",
    "date": "02.01.2027",
    "time_local": "12:55",
    "platform": null,
@@ -674,6 +644,16 @@
    "platform": null,
    "sold_out": false,
    "planned": "16:35",
+   "deviation": null
+  },
+  {
+   "number": "056Ж",
+   "route": "ХИВА - ТОШКЕНТ ЖА",
+   "date": "02.01.2027",
+   "time_local": "19:37",
+   "platform": null,
+   "sold_out": false,
+   "planned": "19:37",
    "deviation": null
   },
   {
@@ -704,6 +684,16 @@
    "platform": null,
    "sold_out": false,
    "planned": "15:40",
+   "deviation": null
+  },
+  {
+   "number": "653М",
+   "route": "УРГАНЧ - БЕЙНЕУ",
+   "date": "07.01.2027",
+   "time_local": "20:00",
+   "platform": null,
+   "sold_out": false,
+   "planned": null,
    "deviation": null
   }
  ],
