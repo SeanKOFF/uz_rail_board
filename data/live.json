@@ -1,16 +1,6 @@
 {
  "tashkent-central": [
   {
-   "number": "768Ф",
-   "route": "ТАШКЕНТ --САМАРКАНД-БУХАРА",
-   "date": "31.12.2026",
-   "time_local": "07:55",
-   "platform": "1",
-   "sold_out": false,
-   "planned": "07:55",
-   "deviation": null
-  },
-  {
    "number": "770Ф",
    "route": "ТАШКЕНТ -САМАРКАНД -БУХАРА",
    "date": "31.12.2026",
@@ -148,6 +138,16 @@
    "platform": null,
    "sold_out": false,
    "planned": "07:30",
+   "deviation": null
+  },
+  {
+   "number": "768Ф",
+   "route": "ТАШКЕНТ --САМАРКАНД-БУХАРА",
+   "date": "01.01.2027",
+   "time_local": "07:55",
+   "platform": null,
+   "sold_out": false,
+   "planned": "07:55",
    "deviation": null
   },
   {
