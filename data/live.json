@@ -1,16 +1,6 @@
 {
  "tashkent-central": [
   {
-   "number": "305 Ф",
-   "route": "ТАШКЕНТ - МОСКВА",
-   "date": "01.01.2027",
-   "time_local": "00:32",
-   "platform": "3",
-   "sold_out": false,
-   "planned": "00:32",
-   "deviation": null
-  },
-  {
    "number": "764Ф",
    "route": "ТАШКЕНТ-САМАРКАНД-КАРШИ",
    "date": "01.01.2027",
@@ -138,6 +128,16 @@
    "platform": "1",
    "sold_out": false,
    "planned": "14:48",
+   "deviation": null
+  },
+  {
+   "number": "305 Ф",
+   "route": "ТАШКЕНТ - МОСКВА",
+   "date": "06.01.2027",
+   "time_local": "00:32",
+   "platform": null,
+   "sold_out": false,
+   "planned": "00:32",
    "deviation": null
   },
   {
@@ -274,16 +274,6 @@
   }
  ],
  "samarkand": [
-  {
-   "number": "123Ф",
-   "route": "САМАРКАНД - ТОШКЕНТ-ШИ",
-   "date": "01.01.2027",
-   "time_local": "00:40",
-   "platform": null,
-   "sold_out": false,
-   "planned": "00:40",
-   "deviation": null
-  },
   {
    "number": "058З",
    "route": "САМАРКАНД - ШОВОТ",
@@ -692,7 +682,7 @@
    "date": "07.01.2027",
    "time_local": "20:00",
    "platform": null,
-   "sold_out": true,
+   "sold_out": false,
    "planned": null,
    "deviation": null
   },
