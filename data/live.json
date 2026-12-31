@@ -153,16 +153,6 @@
  ],
  "tashkent-south": [
   {
-   "number": "054",
-   "route": "ТАШКЕНТ-КУНГИРАД",
-   "date": "31.12.2026",
-   "time_local": "16:00",
-   "platform": "3",
-   "sold_out": false,
-   "planned": "16:00",
-   "deviation": null
-  },
-  {
    "number": "082Ф",
    "route": "ТАШКЕНТ ЮЖ-САРИОСИЙО",
    "date": "31.12.2026",
@@ -220,6 +210,16 @@
    "platform": null,
    "sold_out": false,
    "planned": "08:10",
+   "deviation": null
+  },
+  {
+   "number": "054",
+   "route": "ТАШКЕНТ-КУНГИРАД",
+   "date": "01.01.2027",
+   "time_local": "16:00",
+   "platform": "3",
+   "sold_out": false,
+   "planned": "16:00",
    "deviation": null
   },
   {
@@ -567,16 +567,6 @@
  ],
  "urgench": [
   {
-   "number": "123Ф",
-   "route": "ВОЛГОГР 1 - ТОШКЕНТ-ШИ",
-   "date": "31.12.2026",
-   "time_local": "15:40",
-   "platform": null,
-   "sold_out": false,
-   "planned": "15:40",
-   "deviation": null
-  },
-  {
    "number": "056Ж",
    "route": "ХИВА - ТОШКЕНТ ЖА",
    "date": "31.12.2026",
@@ -627,6 +617,16 @@
    "deviation": null
   },
   {
+   "number": "125Ч",
+   "route": "АНДИЖОН 1 - УРГАНЧ",
+   "date": "01.01.2027",
+   "time_local": "15:37",
+   "platform": null,
+   "sold_out": false,
+   "planned": null,
+   "deviation": null
+  },
+  {
    "number": "058Ь",
    "route": "ШОВОТ - ТОШКЕНТ ЖА",
    "date": "01.01.2027",
@@ -667,6 +667,16 @@
    "deviation": null
   },
   {
+   "number": "076Ж",
+   "route": "ХИВА - ТОШКЕНТ ЖА",
+   "date": "02.01.2027",
+   "time_local": "16:35",
+   "platform": null,
+   "sold_out": false,
+   "planned": "16:35",
+   "deviation": null
+  },
+  {
    "number": "126Ф",
    "route": "ХИВА - АНДИЖОН 1",
    "date": "02.01.2027",
@@ -677,13 +687,13 @@
    "deviation": null
   },
   {
-   "number": "076Ж",
-   "route": "ХИВА - ТОШКЕНТ ЖА",
-   "date": "02.01.2027",
-   "time_local": "16:35",
+   "number": "123Ф",
+   "route": "ВОЛГОГР 1 - ТОШКЕНТ-ШИ",
+   "date": "03.01.2027",
+   "time_local": "15:40",
    "platform": null,
    "sold_out": false,
-   "planned": "16:35",
+   "planned": "15:40",
    "deviation": null
   },
   {
