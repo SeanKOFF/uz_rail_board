@@ -153,26 +153,6 @@
  ],
  "tashkent-south": [
   {
-   "number": "082Ф",
-   "route": "ТАШКЕНТ ЮЖ-САРИОСИЙО",
-   "date": "31.12.2026",
-   "time_local": "21:12",
-   "platform": "1",
-   "sold_out": false,
-   "planned": "21:12",
-   "deviation": null
-  },
-  {
-   "number": "080Ф",
-   "route": "ТАШКЕНТ ЮЖ-ТЕРМИЗ",
-   "date": "31.12.2026",
-   "time_local": "21:13",
-   "platform": "1",
-   "sold_out": false,
-   "planned": "21:13",
-   "deviation": null
-  },
-  {
    "number": "125Ч",
    "route": "ТАШКЕНТ ЮЖ -УРГАНЧ",
    "date": "31.12.2026",
@@ -220,6 +200,26 @@
    "platform": "3",
    "sold_out": false,
    "planned": "16:00",
+   "deviation": null
+  },
+  {
+   "number": "082Ф",
+   "route": "ТАШКЕНТ ЮЖ-САРИОСИЙО",
+   "date": "01.01.2027",
+   "time_local": "21:12",
+   "platform": "1",
+   "sold_out": false,
+   "planned": "21:12",
+   "deviation": null
+  },
+  {
+   "number": "080Ф",
+   "route": "ТАШКЕНТ ЮЖ-ТЕРМИЗ",
+   "date": "01.01.2027",
+   "time_local": "21:13",
+   "platform": "1",
+   "sold_out": false,
+   "planned": "21:13",
    "deviation": null
   },
   {
@@ -699,17 +699,7 @@
  ],
  "bukhara": [
   {
-   "number": "123Ф",
-   "route": "БУХАРА -ТОШКЕНТ-ШИ",
-   "date": "31.12.2026",
-   "time_local": "21:35",
-   "platform": null,
-   "sold_out": false,
-   "planned": "21:35",
-   "deviation": null
-  },
-  {
-   "number": "126Ч",
+   "number": "128Ф",
    "route": "БУХАРА -АНДИЖОН 1",
    "date": "31.12.2026",
    "time_local": "22:32",
@@ -719,7 +709,7 @@
    "deviation": null
   },
   {
-   "number": "128Ф",
+   "number": "126Ч",
    "route": "БУХАРА -АНДИЖОН 1",
    "date": "31.12.2026",
    "time_local": "22:32",
@@ -749,8 +739,8 @@
    "deviation": null
   },
   {
-   "number": "058З",
-   "route": "БУХАРА -ШОВОТ",
+   "number": "056Ч",
+   "route": "БУХАРА -ХИВА",
    "date": "01.01.2027",
    "time_local": "05:30",
    "platform": null,
@@ -759,8 +749,8 @@
    "deviation": null
   },
   {
-   "number": "056Ч",
-   "route": "БУХАРА -ХИВА",
+   "number": "058З",
+   "route": "БУХАРА -ШОВОТ",
    "date": "01.01.2027",
    "time_local": "05:30",
    "platform": null,
@@ -906,6 +896,16 @@
    "platform": null,
    "sold_out": true,
    "planned": null,
+   "deviation": null
+  },
+  {
+   "number": "123Ф",
+   "route": "БУХАРА -ТОШКЕНТ-ШИ",
+   "date": "03.01.2027",
+   "time_local": "21:35",
+   "platform": null,
+   "sold_out": false,
+   "planned": "21:35",
    "deviation": null
   },
   {
