@@ -275,16 +275,6 @@
  ],
  "samarkand": [
   {
-   "number": "058Ь",
-   "route": "САМАРКАНД - ТОШКЕНТ ЖА",
-   "date": "02.01.2027",
-   "time_local": "04:12",
-   "platform": null,
-   "sold_out": false,
-   "planned": "04:12",
-   "deviation": null
-  },
-  {
    "number": "764Ф",
    "route": "САМАРКАНД - КАРШИ",
    "date": "02.01.2027",
