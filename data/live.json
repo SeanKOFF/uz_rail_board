@@ -577,16 +577,6 @@
  ],
  "urgench": [
   {
-   "number": "058З",
-   "route": "ТОШКЕНТ ЖА - ШОВОТ",
-   "date": "01.01.2027",
-   "time_local": "11:50",
-   "platform": null,
-   "sold_out": false,
-   "planned": "11:50",
-   "deviation": null
-  },
-  {
    "number": "126Ч",
    "route": "УРГАНЧ - АНДИЖОН 1",
    "date": "01.01.2027",
