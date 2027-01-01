@@ -5,7 +5,7 @@
    "route": "ТОШКЕНТ СЕВЕРНЫЙ - АНДИЖАН",
    "date": "01.01.2027",
    "time_local": "18:40",
-   "platform": "3",
+   "platform": "2",
    "sold_out": false,
    "planned": "18:40",
    "deviation": null
@@ -1013,7 +1013,7 @@
   {
    "number": "763Ф",
    "route": "КАРШИ - ТОШКЕНТ-ШИ",
-   "date": "01.01.2027",
+   "date": "02.01.2027",
    "time_local": "17:29",
    "platform": null,
    "sold_out": true,
@@ -1022,16 +1022,6 @@
   }
  ],
  "andijan": [
-  {
-   "number": "127Ф",
-   "route": "ANDIJON - TOSHKENT",
-   "date": "01.01.2027",
-   "time_local": "17:20",
-   "platform": "1",
-   "sold_out": false,
-   "planned": "16:24",
-   "deviation": 56
-  },
   {
    "number": "125Ч",
    "route": "ANDIJON - TOSHKENT",
@@ -1051,6 +1041,16 @@
    "sold_out": false,
    "planned": "16:23",
    "deviation": 7
+  },
+  {
+   "number": "127Ф",
+   "route": "ANDIJON - TOSHKENT",
+   "date": "02.01.2027",
+   "time_local": "17:20",
+   "platform": "1",
+   "sold_out": false,
+   "planned": "16:24",
+   "deviation": 56
   }
  ]
 }
