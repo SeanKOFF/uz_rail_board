@@ -295,16 +295,6 @@
  ],
  "samarkand": [
   {
-   "number": "766Ф",
-   "route": "САМАРКАНД - БУХОРО 1",
-   "date": "02.01.2027",
-   "time_local": "09:53",
-   "platform": null,
-   "sold_out": false,
-   "planned": "09:53",
-   "deviation": null
-  },
-  {
    "number": "765Ф",
    "route": "САМАРКАНД - ТОШКЕНТ-ШИ",
    "date": "02.01.2027",
@@ -335,8 +325,8 @@
    "deviation": null
   },
   {
-   "number": "126Ф",
-   "route": "САМАРКАНД - АНДИЖОН 1",
+   "number": "076Ж",
+   "route": "САМАРКАНД - ТОШКЕНТ ЖА",
    "date": "03.01.2027",
    "time_local": "02:00",
    "platform": null,
@@ -345,8 +335,8 @@
    "deviation": null
   },
   {
-   "number": "076Ж",
-   "route": "САМАРКАНД - ТОШКЕНТ ЖА",
+   "number": "126Ф",
+   "route": "САМАРКАНД - АНДИЖОН 1",
    "date": "03.01.2027",
    "time_local": "02:00",
    "platform": null,
@@ -425,6 +415,16 @@
    "deviation": null
   },
   {
+   "number": "766Ф",
+   "route": "САМАРКАНД - БУХОРО 1",
+   "date": "03.01.2027",
+   "time_local": "09:53",
+   "platform": null,
+   "sold_out": false,
+   "planned": "09:53",
+   "deviation": null
+  },
+  {
    "number": "773Ф",
    "route": "САМАРКАНД - ТОШКЕНТ-ШИ",
    "date": "03.01.2027",
@@ -455,8 +455,8 @@
    "deviation": null
   },
   {
-   "number": "072Ф",
-   "route": "САМАРКАНД - ОЛОТ",
+   "number": "125Ч",
+   "route": "САМАРКАНД - УРГАНЧ",
    "date": "04.01.2027",
    "time_local": "02:58",
    "platform": null,
@@ -465,8 +465,8 @@
    "deviation": null
   },
   {
-   "number": "125Ч",
-   "route": "САМАРКАНД - УРГАНЧ",
+   "number": "072Ф",
+   "route": "САМАРКАНД - ОЛОТ",
    "date": "04.01.2027",
    "time_local": "02:58",
    "platform": null,
