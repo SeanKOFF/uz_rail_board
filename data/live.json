@@ -258,7 +258,7 @@
    "date": "04.01.2027",
    "time_local": "22:42",
    "platform": null,
-   "sold_out": false,
+   "sold_out": true,
    "planned": "22:42",
    "deviation": null
   },
@@ -607,26 +607,6 @@
  ],
  "urgench": [
   {
-   "number": "126Ф",
-   "route": "ХИВА - АНДИЖОН 1",
-   "date": "02.01.2027",
-   "time_local": "16:35",
-   "platform": null,
-   "sold_out": false,
-   "planned": "16:35",
-   "deviation": null
-  },
-  {
-   "number": "076Ж",
-   "route": "ХИВА - ТОШКЕНТ ЖА",
-   "date": "02.01.2027",
-   "time_local": "16:35",
-   "platform": null,
-   "sold_out": false,
-   "planned": "16:35",
-   "deviation": null
-  },
-  {
    "number": "056Ж",
    "route": "ХИВА - ТОШКЕНТ ЖА",
    "date": "02.01.2027",
@@ -647,8 +627,8 @@
    "deviation": null
   },
   {
-   "number": "076Ф",
-   "route": "ТОШКЕНТ ЖА - ХИВА",
+   "number": "125Ф",
+   "route": "АНДИЖОН 1 - ХИВА",
    "date": "03.01.2027",
    "time_local": "12:55",
    "platform": null,
@@ -657,8 +637,8 @@
    "deviation": null
   },
   {
-   "number": "125Ф",
-   "route": "АНДИЖОН 1 - ХИВА",
+   "number": "076Ф",
+   "route": "ТОШКЕНТ ЖА - ХИВА",
    "date": "03.01.2027",
    "time_local": "12:55",
    "platform": null,
@@ -684,6 +664,26 @@
    "platform": null,
    "sold_out": false,
    "planned": "15:42",
+   "deviation": null
+  },
+  {
+   "number": "076Ж",
+   "route": "ХИВА - ТОШКЕНТ ЖА",
+   "date": "03.01.2027",
+   "time_local": "16:35",
+   "platform": null,
+   "sold_out": false,
+   "planned": "16:35",
+   "deviation": null
+  },
+  {
+   "number": "126Ф",
+   "route": "ХИВА - АНДИЖОН 1",
+   "date": "03.01.2027",
+   "time_local": "16:35",
+   "platform": null,
+   "sold_out": false,
+   "planned": "16:35",
    "deviation": null
   },
   {
@@ -1013,16 +1013,6 @@
  ],
  "andijan": [
   {
-   "number": "129Ф",
-   "route": "ANDIJON - TOSHKENT",
-   "date": "02.01.2027",
-   "time_local": "16:30",
-   "platform": "1",
-   "sold_out": false,
-   "planned": "16:23",
-   "deviation": 7
-  },
-  {
    "number": "127Ф",
    "route": "ANDIJON - TOSHKENT",
    "date": "02.01.2027",
@@ -1041,6 +1031,16 @@
    "sold_out": false,
    "planned": "15:37",
    "deviation": -1
+  },
+  {
+   "number": "129Ф",
+   "route": "ANDIJON - TOSHKENT",
+   "date": "03.01.2027",
+   "time_local": "16:30",
+   "platform": "1",
+   "sold_out": false,
+   "planned": "16:23",
+   "deviation": 7
   }
  ]
 }
